@@ -14,6 +14,13 @@
     "redirectionUrl": "https://timesofmalta.com/article/twoyearold-boy-reported-missing.1137855"
   },
   {
+    "uid": "urn:uuid:400f87b1-6e69-52dc-b8f0-8dc38028b586",
+    "updateDate": "2026-11-28T16:07:00.0Z",
+    "titleText": "Government announces new fireworks laws to be implemented next year",
+    "mainText": "From MaltaToday: Government announces new fireworks laws to be implemented next year. Fireworks in Malta will be governed by a new set of laws expected to come into force next year, Home Affairs Minister Glenn Bedingfield announced.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146037/government_announces_new_fireworks_laws_to_be_implemented_next_year"
+  },
+  {
     "uid": "urn:uuid:a7345b16-e0f7-5f3f-b6d5-b311ecb870fc",
     "updateDate": "2026-11-28T15:01:00.0Z",
     "titleText": "Over 2,000 people in Malta receiving treatment for Parkinson's Disease",
@@ -26,12 +33,5 @@
     "titleText": "Stop-works order issued after reports of man operating excavator in mid-air",
     "mainText": "From MaltaToday: Stop-works order issued after reports of man operating excavator in mid-air. Authorities have issued a stop-work order following footage of a man operating an excavator while suspended in the air in Santa Venera.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146012/stopworks_order_issued_after_reports_of_man_operating_excavator_in_midair"
-  },
-  {
-    "uid": "urn:uuid:847a0b20-da0c-58e6-b152-550d95bd8347",
-    "updateDate": "2026-11-28T12:51:00.0Z",
-    "titleText": "Refurbished hall inaugurated at Mikiel Anton Vassalli College in Ħamrun",
-    "mainText": "From The Malta Independent: Refurbished hall inaugurated at Mikiel Anton Vassalli College in Ħamrun. Minister for Education and Sport Byron Camilleri inaugurated the newly refurbished hall at Mikiel Anton Vassalli College in Ħamrun following extensive modernization works carried out under the EDU Infrastructure programme, the government said Saturday.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-28/local-news/Refurbished-hall-inaugurated-at-Mikiel-Anton-Vassalli-College-in-Hamrun-6736295070"
   }
 ]
