@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:7bde9528-3f32-5cdb-8596-86cf876ccac6",
+    "updateDate": "2026-11-28T17:24:00.0Z",
+    "titleText": "London-based tech entrepreneur named Worker of the Year",
+    "mainText": "From Times of Malta: London-based tech entrepreneur named Worker of the Year. Fr Hilary Tagliaferro honoured with lifetime achievement award",
+    "redirectionUrl": "https://timesofmalta.com/article/londonbased-tech-entrepreneur-named-worker-year.1137850"
+  },
+  {
     "uid": "urn:uuid:2d626317-cee2-5ad5-8e0e-2ad85a23c90b",
     "updateDate": "2026-11-28T16:28:00.0Z",
     "titleText": "New fireworks law to come into force next year",
     "mainText": "From Times of Malta: New fireworks law to come into force next year. Reform aims to improve safety standards and clarify responsibilities of fireworks factory operators",
     "redirectionUrl": "https://timesofmalta.com/article/new-fireworks-law-come-force-next-year.1137844"
-  },
-  {
-    "uid": "urn:uuid:8c3b404e-c5e2-59c0-8fbe-51812536fb84",
-    "updateDate": "2026-11-28T16:10:00.0Z",
-    "titleText": "Volunteers to receive legal protection for first time under proposed law",
-    "mainText": "From Times of Malta: Volunteers to receive legal protection for first time under proposed law. Reform aims to cut bureaucracy and ease reporting requirements for voluntary organisations",
-    "redirectionUrl": "https://timesofmalta.com/article/volunteers-receive-legal-protection-first-time-proposed-law.1137842"
   },
   {
     "uid": "urn:uuid:a7345b16-e0f7-5f3f-b6d5-b311ecb870fc",
@@ -21,17 +21,17 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-28/local-news/Over-2-000-people-in-Malta-receiving-treatment-for-Parkinson-s-Disease-6736295071"
   },
   {
+    "uid": "urn:uuid:244113e4-930d-5f40-9f30-62c23b502b8f",
+    "updateDate": "2026-11-28T13:03:00.0Z",
+    "titleText": "Stop-works order issued after reports of man operating excavator in mid-air",
+    "mainText": "From MaltaToday: Stop-works order issued after reports of man operating excavator in mid-air. Authorities have issued a stop-work order following footage of a man operating an excavator while suspended in the air in Santa Venera.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146012/stopworks_order_issued_after_reports_of_man_operating_excavator_in_midair"
+  },
+  {
     "uid": "urn:uuid:847a0b20-da0c-58e6-b152-550d95bd8347",
     "updateDate": "2026-11-28T12:51:00.0Z",
     "titleText": "Refurbished hall inaugurated at Mikiel Anton Vassalli College in Ħamrun",
     "mainText": "From The Malta Independent: Refurbished hall inaugurated at Mikiel Anton Vassalli College in Ħamrun. Minister for Education and Sport Byron Camilleri inaugurated the newly refurbished hall at Mikiel Anton Vassalli College in Ħamrun following extensive modernization works carried out under the EDU Infrastructure programme, the government said Saturday.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-28/local-news/Refurbished-hall-inaugurated-at-Mikiel-Anton-Vassalli-College-in-Hamrun-6736295070"
-  },
-  {
-    "uid": "urn:uuid:c7983284-4c20-58c5-b7eb-d09648b60882",
-    "updateDate": "2026-11-28T11:54:00.0Z",
-    "titleText": "PL President believes budget measures unintentionally stirred anti-foreigner sentiment",
-    "mainText": "From MaltaToday: PL President believes budget measures unintentionally stirred anti-foreigner sentiment. Labour Party President Alex Sciberras believes government’s controversial budget measures targeting non-EU workers have “unintentionally” spread anti-foreigner sentiment.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146011/pl_president_believes_budget_measures_unintentionally_stirred_antiforeigner_sentiment"
   }
 ]
