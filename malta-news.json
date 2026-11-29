@@ -1,5 +1,26 @@
 [
   {
+    "uid": "urn:uuid:bb1957bb-a946-5998-a462-1f424d3c3a97",
+    "updateDate": "2026-11-29T06:38:00.0Z",
+    "titleText": "Maltese man held without charge in Libya released after 28 months",
+    "mainText": "From Times of Malta: Maltese man held without charge in Libya released after 28 months. He is on a flight back to Malta",
+    "redirectionUrl": "https://timesofmalta.com/article/maltese-man-held-charge-libya-released-28-months.1137861"
+  },
+  {
+    "uid": "urn:uuid:f5d4b06f-701d-50b2-a099-234e06f822d9",
+    "updateDate": "2026-11-29T06:30:00.0Z",
+    "titleText": "Offer training to jurors, Giglio suggests, as he opposes jury being told to give reasons for verdict",
+    "mainText": "From The Malta Independent: Offer training to jurors, Giglio suggests, as he opposes jury being told to give reasons for verdict. Nationalist Party MP and Shadow Minister for justice Joe Giglio has suggested that jurors are offered training on basic legal principles before they have to go through a trial, while opposing an idea for jurors to be made to give reasons for the verdict that they reach on a trial.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-29/local-news/Offer-training-to-jurors-Giglio-suggests-as-he-opposes-jury-being-told-to-give-reasons-for-verdict-6736295047"
+  },
+  {
+    "uid": "urn:uuid:af769ab0-9352-5920-8f30-b1d621f48a87",
+    "updateDate": "2026-11-29T05:49:00.0Z",
+    "titleText": "Pharmacies open today 9am to 12pm & 4 to 7pm",
+    "mainText": "From The Malta Independent: Pharmacies open today 9am to 12pm & 4 to 7pm.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-29/local-news/Pharmacies-open-today-9am-to-12pm-4-to-7pm-6736295077"
+  },
+  {
     "uid": "urn:uuid:fd614d5d-ca15-564e-ac95-260ad0983e88",
     "updateDate": "2026-11-29T05:46:00.0Z",
     "titleText": "‘Explosion’ in sightings of dangerous jellyfish off Malta",
@@ -7,31 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/explosion-sightings-dangerous-jellyfish-off-malta.1137845"
   },
   {
-    "uid": "urn:uuid:7acc33f5-2d1d-59d7-9608-befa548cf25a",
-    "updateDate": "2026-11-29T05:40:00.0Z",
-    "titleText": "Criminal probe conclusions on minister’s phantom job ‘stalled’",
-    "mainText": "From Times of Malta: Criminal probe conclusions on minister’s phantom job ‘stalled’. Rosianne Cutajar says she has fully cooperated with the process",
-    "redirectionUrl": "https://timesofmalta.com/article/criminal-probe-conclusions-minister-phantom-job-stalled.1137846"
-  },
-  {
     "uid": "urn:uuid:400f87b1-6e69-52dc-b8f0-8dc38028b586",
     "updateDate": "2026-11-28T16:07:00.0Z",
     "titleText": "Government announces new fireworks laws to be implemented next year",
     "mainText": "From MaltaToday: Government announces new fireworks laws to be implemented next year. Fireworks in Malta will be governed by a new set of laws expected to come into force next year, Home Affairs Minister Glenn Bedingfield announced.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146037/government_announces_new_fireworks_laws_to_be_implemented_next_year"
-  },
-  {
-    "uid": "urn:uuid:a7345b16-e0f7-5f3f-b6d5-b311ecb870fc",
-    "updateDate": "2026-11-28T15:01:00.0Z",
-    "titleText": "Over 2,000 people in Malta receiving treatment for Parkinson's Disease",
-    "mainText": "From The Malta Independent: Over 2,000 people in Malta receiving treatment for Parkinson's Disease. More than 2,000 people in Malta are currently registered as receiving treatment for Parkinson's disease, Deputy Prime Minister and Minister for Health Ian Borg announced at the opening of the Advances and Challenges in Parkinson's Disease conference.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-28/local-news/Over-2-000-people-in-Malta-receiving-treatment-for-Parkinson-s-Disease-6736295071"
-  },
-  {
-    "uid": "urn:uuid:244113e4-930d-5f40-9f30-62c23b502b8f",
-    "updateDate": "2026-11-28T13:03:00.0Z",
-    "titleText": "Stop-works order issued after reports of man operating excavator in mid-air",
-    "mainText": "From MaltaToday: Stop-works order issued after reports of man operating excavator in mid-air. Authorities have issued a stop-work order following footage of a man operating an excavator while suspended in the air in Santa Venera.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146012/stopworks_order_issued_after_reports_of_man_operating_excavator_in_midair"
   }
 ]
