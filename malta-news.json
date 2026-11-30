@@ -1,5 +1,26 @@
 [
   {
+    "uid": "urn:uuid:9e689308-16f4-5fd8-8981-a5465d36896f",
+    "updateDate": "2026-11-30T18:50:00.0Z",
+    "titleText": "Works on new commercial court building to cost €3 million",
+    "mainText": "From Times of Malta: Works on new commercial court building to cost €3 million. The new building is expected to be completed by December 2028",
+    "redirectionUrl": "https://timesofmalta.com/article/works-new-commercial-court-building-cost-3-million.1137918"
+  },
+  {
+    "uid": "urn:uuid:1b2d7aa3-8e0d-53bc-a8f6-1d4d872c645a",
+    "updateDate": "2026-11-30T18:30:00.0Z",
+    "titleText": "‘Within the EU, stability can currently only be found in our country’ – Abela",
+    "mainText": "From The Malta Independent: ‘Within the EU, stability can currently only be found in our country’ – Abela. Prime Minister Robert Abela has described Malta as the only source of stability within the European Union, highlighting the country's economic performance, investment levels and stable energy prices.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-30/local-news/Within-the-EU-stability-can-currently-only-be-found-in-our-country-Abela-6736295117"
+  },
+  {
+    "uid": "urn:uuid:d30d11b0-38bd-57db-847c-c32c1dfc4a4d",
+    "updateDate": "2026-11-30T17:47:00.0Z",
+    "titleText": "Aġenzija Sapport seeks to strengthen support for independent living for persons with disabilities",
+    "mainText": "From The Malta Independent: Aġenzija Sapport seeks to strengthen support for independent living for persons with disabilities. Persons with disabilities should be given the choice and necessary support to live within the community, make decisions about their own lives and participate fully in society, a conference organised by Aġenzija Sapport heard.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-30/local-news/Agenzija-Sapport-seeks-to-strengthen-support-for-independent-living-for-persons-with-disabilities-6736295116"
+  },
+  {
     "uid": "urn:uuid:88148728-925b-577f-85f0-eecb3d84a88b",
     "updateDate": "2026-11-30T17:15:00.0Z",
     "titleText": "Project Green's Cospicua garden plans were hit by court appeal, minister says",
@@ -7,29 +28,8 @@
     "redirectionUrl": "https://timesofmalta.com/article/project-green-cospicua-garden-project-halted-legal-challenge.1137914"
   },
   {
-    "uid": "urn:uuid:45660549-6ea8-509f-8c1d-ae8ba8712a76",
-    "updateDate": "2026-11-30T16:20:00.0Z",
-    "titleText": "Caruana says PM never pressured him to implement policies he disagreed with",
-    "mainText": "From Times of Malta: Caruana says PM never pressured him to implement policies he disagreed with. PN MP Adrian Delia asks if the Finance Minister will call for a new population report",
-    "redirectionUrl": "https://timesofmalta.com/article/caruana-says-pm-never-pressured-implement-policies-disagreed.1137912"
-  },
-  {
-    "uid": "urn:uuid:3e36e3e4-a677-5cb2-9577-992ae96bb3d3",
-    "updateDate": "2026-11-30T15:44:00.0Z",
-    "titleText": "NAO finds €118,000 error in valuation of Mellieħa land granted for €151,212 annual rent",
-    "mainText": "From The Malta Independent: NAO finds €118,000 error in valuation of Mellieħa land granted for €151,212 annual rent. The National Audit Office (NAO) has identified an error of around €118,000 in the valuation of government-owned land at Tas-Salib, Mellieħa, which was granted under a perpetual revisable emphyteusis for an annual ground rent of €151,212.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-30/local-news/NAO-finds-118-000-error-in-valuation-of-Mellieha-land-granted-for-151-212-annual-rent-6736295109"
-  },
-  {
-    "uid": "urn:uuid:26b9a85d-2033-5f64-b645-7af4a832048d",
-    "updateDate": "2026-11-30T15:11:00.0Z",
-    "titleText": "Caruana defends Budget measures on TCNs: ‘Maltese shouldn't subsidise their use of public services'",
-    "mainText": "From The Malta Independent: Caruana defends Budget measures on TCNs: ‘Maltese shouldn't subsidise their use of public services'. Finance Minister Clyde Caruana defended the government's Budget 2027 measures affecting third-country nationals, arguing that they are a matter of fairness rather than discrimination, and insisting that Maltese workers should not be expected to subsidise the use of public services by foreign…",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-30/local-news/Caruana-defends-Budget-measures-on-TCNs-Maltese-shouldn-t-subsidise-their-use-of-public-services-6736295108"
-  },
-  {
     "uid": "urn:uuid:70b64f32-4c45-5ac7-87c8-b04d3b4b9755",
-    "updateDate": "2026-11-30T14:56:00.0Z",
+    "updateDate": "2026-11-30T15:56:00.0Z",
     "titleText": "PN says PL ignored Clyde Caruana's population report for eight years",
     "mainText": "From MaltaToday: PN says PL ignored Clyde Caruana's population report for eight years. The Nationalist Party has questioned why two Labour governments ignored the findings in Finance Minister Clyde Caruana’s report on Malta’s population.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146056/pn_says_pl_ignored_clyde_caruanas_population_report_for_eight_years"
