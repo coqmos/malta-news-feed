@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:3dac2406-6907-5a94-a719-01382595ff00",
+    "updateDate": "2026-11-30T20:50:00.0Z",
+    "titleText": "'I'm not racist. I'm economically just': Caruana defends TCN budget measures",
+    "mainText": "From Times of Malta: 'I'm not racist. I'm economically just': Caruana defends TCN budget measures. Finance Minister convinced more people will understand measures, now that 2018 report is out",
+    "redirectionUrl": "https://timesofmalta.com/article/caruana-continues-defend-tcn-measure-convinced-understand.1137922"
+  },
+  {
     "uid": "urn:uuid:6d096d56-b63b-5fb7-87d0-ac304dcf85eb",
     "updateDate": "2026-11-30T19:00:00.0Z",
     "titleText": "Ten EU states back Malta's position on the Emissions Trading Scheme",
     "mainText": "From Times of Malta: Ten EU states back Malta's position on the Emissions Trading Scheme. Among others, Malta received support from Spain, Portugal, Croatia, Bulgaria, Romania, and Estonia",
     "redirectionUrl": "https://timesofmalta.com/article/ten-eu-states-back-malta-position-emissions-trading-scheme.1137919"
-  },
-  {
-    "uid": "urn:uuid:9e689308-16f4-5fd8-8981-a5465d36896f",
-    "updateDate": "2026-11-30T18:50:00.0Z",
-    "titleText": "Works on new commercial court building to cost €3 million",
-    "mainText": "From Times of Malta: Works on new commercial court building to cost €3 million. The new building is expected to be completed by December 2028",
-    "redirectionUrl": "https://timesofmalta.com/article/works-new-commercial-court-building-cost-3-million.1137918"
   },
   {
     "uid": "urn:uuid:1b2d7aa3-8e0d-53bc-a8f6-1d4d872c645a",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-30/local-news/Agenzija-Sapport-seeks-to-strengthen-support-for-independent-living-for-persons-with-disabilities-6736295116"
   },
   {
-    "uid": "urn:uuid:70b64f32-4c45-5ac7-87c8-b04d3b4b9755",
-    "updateDate": "2026-11-30T15:56:00.0Z",
-    "titleText": "PN says PL ignored Clyde Caruana's population report for eight years",
-    "mainText": "From MaltaToday: PN says PL ignored Clyde Caruana's population report for eight years. The Nationalist Party has questioned why two Labour governments ignored the findings in Finance Minister Clyde Caruana’s report on Malta’s population.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146056/pn_says_pl_ignored_clyde_caruanas_population_report_for_eight_years"
+    "uid": "urn:uuid:c633ea6a-de9c-5ef6-a11d-1f731c378365",
+    "updateDate": "2026-11-30T16:13:00.0Z",
+    "titleText": "Four people died by suicide in August",
+    "mainText": "From MaltaToday: Four people died by suicide in August. Four people died by suicide during August 2026, bringing the total number of recorded suicides during July and August to 11. The figures were provided by Home Affairs Minister Glenn Bedingfield in response to a parliamentary question tabled by Opposition MP Ivan Bartolo.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146058/four_people_died_by_suicide_in_august_bringing_twomonth_total_to_11"
   }
 ]
