@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:ffe91c85-0377-5914-a098-8ccf20ce1a8a",
-    "updateDate": "2026-12-01T11:07:00.0Z",
-    "titleText": "Aquaculture industry had total output value of €246.8m last year",
-    "mainText": "From Times of Malta: Aquaculture industry had total output value of €246.8m last year. Total weight of farmed fish declines, but value rises",
-    "redirectionUrl": "https://timesofmalta.com/article/aquaculture-industry-total-output-value-2468m-last-year.1137937"
+    "uid": "urn:uuid:4b3fb3fe-0939-55f4-b9b3-9a37fa4ca068",
+    "updateDate": "2026-12-01T12:00:00.0Z",
+    "titleText": "Swatar blast had earthquake-equivalent magnitude of 1.3",
+    "mainText": "From Times of Malta: Swatar blast had earthquake-equivalent magnitude of 1.3. Explosion recorded on three seismic monitoring instruments",
+    "redirectionUrl": "https://timesofmalta.com/article/swatar-blast-earthquakeequivalent-magnitude-13.1137945"
   },
   {
-    "uid": "urn:uuid:44ef1fd7-0619-58f9-bc2b-1a4aca219b3c",
-    "updateDate": "2026-12-01T10:58:00.0Z",
-    "titleText": "Terrified Swatar residents left with cuts after blast showered them with glass",
-    "mainText": "From Times of Malta: Terrified Swatar residents left with cuts after blast showered them with glass. People living above the shop where the explosion happened share their experiences",
-    "redirectionUrl": "https://timesofmalta.com/article/we-helpless-swatar-residents-recall-shower-glass-blast.1137931"
+    "uid": "urn:uuid:de4b7fdb-e318-51cd-8400-1ae3ac7ed28e",
+    "updateDate": "2026-12-01T11:45:00.0Z",
+    "titleText": "Hotel room blaze causes brief evacuation",
+    "mainText": "From Times of Malta: Hotel room blaze causes brief evacuation. Fire believed to have stemmed from an electric kettle",
+    "redirectionUrl": "https://timesofmalta.com/article/hotel-room-blaze-causes-brief-evacuation.1137943"
+  },
+  {
+    "uid": "urn:uuid:ba758d38-2967-5747-ac1a-57cf116eeb20",
+    "updateDate": "2026-12-01T09:08:00.0Z",
+    "titleText": "Cleansing and Maintenance Division to be restructured",
+    "mainText": "From MaltaToday: Cleansing and Maintenance Division to be restructured. Malta will be divided into four sections and 16 operational zones as part of a restructuring of the Cleansing and Maintenance Division, Public Works Minister Alison Zerafa Civelli announced.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146070/cleansing_and_maintenance_division_to_be_restructured_"
+  },
+  {
+    "uid": "urn:uuid:287dafef-d757-53c3-b995-54724e56462c",
+    "updateDate": "2026-12-01T08:50:00.0Z",
+    "titleText": "Survey finds support for more nature reserves in Malta",
+    "mainText": "From MaltaToday: Survey finds support for more nature reserves in Malta. A survey has found that people who linked BirdLife Malta to nature reserves wanted more reserves across Malta and Gozo.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146066/survey_finds_support_for_more_nature_reserves_in_malta"
   },
   {
     "uid": "urn:uuid:3dcafe2a-941e-51bf-9360-50f5f50ced93",
@@ -19,19 +33,5 @@
     "titleText": "Malta’s future depends on more people having children, Clyde Caruana says",
     "mainText": "From The Malta Independent: Malta’s future depends on more people having children, Clyde Caruana says. Finance Minister Clyde Caruana has warned that Malta's future workforce and the sustainability of its pension system depend on more people having children, defending the government's decision to introduce substantial income tax cuts for parents with dependent children.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-30/local-news/Malta-s-future-depends-on-more-people-having-children-Clyde-Caruana-says-6736295118"
-  },
-  {
-    "uid": "urn:uuid:1b2d7aa3-8e0d-53bc-a8f6-1d4d872c645a",
-    "updateDate": "2026-11-30T18:30:00.0Z",
-    "titleText": "‘Within the EU, stability can currently only be found in our country’ – Abela",
-    "mainText": "From The Malta Independent: ‘Within the EU, stability can currently only be found in our country’ – Abela. Prime Minister Robert Abela has described Malta as the only source of stability within the European Union, highlighting the country's economic performance, investment levels and stable energy prices.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-30/local-news/Within-the-EU-stability-can-currently-only-be-found-in-our-country-Abela-6736295117"
-  },
-  {
-    "uid": "urn:uuid:f9286856-3d7c-5174-8b91-77dcb2322b7b",
-    "updateDate": "2026-11-30T18:18:00.0Z",
-    "titleText": "No personal or government data shared through AI4ALL scheme, minister insists",
-    "mainText": "From MaltaToday: No personal or government data shared through AI4ALL scheme, minister insists. Strategic Projects Minister Silvio Schembri insisted that no personal or government data is shared with artificial intelligence platforms through the AI4ALL scheme.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146061/no_personal_or_government_data_shared_through_ai4all_scheme_minister_insists"
   }
 ]
