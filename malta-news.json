@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:e24e3ae3-9a9b-56e9-b7b1-ab7d0706cf47",
+    "updateDate": "2026-12-01T05:07:00.0Z",
+    "titleText": "Explosion reported in Swatar area",
+    "mainText": "From Times of Malta: Explosion reported in Swatar area. The blast was heard in several localities",
+    "redirectionUrl": "https://timesofmalta.com/article/explosion-reported-swatar-area.1137923"
+  },
+  {
     "uid": "urn:uuid:3dac2406-6907-5a94-a719-01382595ff00",
     "updateDate": "2026-11-30T20:50:00.0Z",
     "titleText": "'I'm not racist. I'm economically just': Caruana defends TCN budget measures",
@@ -12,13 +19,6 @@
     "titleText": "Malta’s future depends on more people having children, Clyde Caruana says",
     "mainText": "From The Malta Independent: Malta’s future depends on more people having children, Clyde Caruana says. Finance Minister Clyde Caruana has warned that Malta's future workforce and the sustainability of its pension system depend on more people having children, defending the government's decision to introduce substantial income tax cuts for parents with dependent children.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-11-30/local-news/Malta-s-future-depends-on-more-people-having-children-Clyde-Caruana-says-6736295118"
-  },
-  {
-    "uid": "urn:uuid:6d096d56-b63b-5fb7-87d0-ac304dcf85eb",
-    "updateDate": "2026-11-30T19:00:00.0Z",
-    "titleText": "Ten EU states back Malta's position on the Emissions Trading Scheme",
-    "mainText": "From Times of Malta: Ten EU states back Malta's position on the Emissions Trading Scheme. Among others, Malta received support from Spain, Portugal, Croatia, Bulgaria, Romania, and Estonia",
-    "redirectionUrl": "https://timesofmalta.com/article/ten-eu-states-back-malta-position-emissions-trading-scheme.1137919"
   },
   {
     "uid": "urn:uuid:1b2d7aa3-8e0d-53bc-a8f6-1d4d872c645a",
