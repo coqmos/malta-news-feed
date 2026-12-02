@@ -1,5 +1,26 @@
 [
   {
+    "uid": "urn:uuid:bb3d180e-61f5-52ba-9f88-217a6e84b9b9",
+    "updateDate": "2026-12-02T22:00:00.0Z",
+    "titleText": "Those who use cannabis around children could soon be fined €1k",
+    "mainText": "From Times of Malta: Those who use cannabis around children could soon be fined €1k. Penalties to increase even for those who use drug around children in private settings",
+    "redirectionUrl": "https://timesofmalta.com/article/use-cannabis-around-children-soon-fined-1k.1138024"
+  },
+  {
+    "uid": "urn:uuid:0da20b8a-6bb5-5962-bf4e-ed1e2ac35386",
+    "updateDate": "2026-12-02T21:50:00.0Z",
+    "titleText": "PN General Council kicks off",
+    "mainText": "From Times of Malta: PN General Council kicks off. A new statute, which will be presented at the council, provides for two deputy leaders",
+    "redirectionUrl": "https://timesofmalta.com/article/pn-general-council-kicks-off.1138025"
+  },
+  {
+    "uid": "urn:uuid:45a37235-7ec4-5458-be78-07eabbc355b0",
+    "updateDate": "2026-12-02T19:15:00.0Z",
+    "titleText": "Siggiewi fireworks factory blast rocks Malta, leaving three injured",
+    "mainText": "From The Malta Independent: Siggiewi fireworks factory blast rocks Malta, leaving three injured. A massive explosion at a fireworks factory in Siggiewi rocked the western side of Malta on Wednesday night, with three people suffering injuries in the blast.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-02/local-news/Massive-explosion-rocks-Zebbug-Siggiewi-6736295180"
+  },
+  {
     "uid": "urn:uuid:cb558b6c-7419-52e9-ad54-8a4d1318d00b",
     "updateDate": "2026-12-02T19:08:00.0Z",
     "titleText": "Massive explosion rattles the west of Malta, two injured in San Nikola fireworks factory blast",
@@ -7,31 +28,10 @@
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146122/massive_explosion_rattles_the_west_of_malta"
   },
   {
-    "uid": "urn:uuid:2be85c3c-c10b-5470-89cc-08aa3052cd7e",
-    "updateDate": "2026-12-02T19:00:00.0Z",
-    "titleText": "Three injured, one critically, in San Nikola fireworks factory explosion",
-    "mainText": "From Times of Malta: Three injured, one critically, in San Nikola fireworks factory explosion. Blasts continued to be felt in Siġġiewi and Żebbuġ one hour after the explosion, motorists urged to avoid the area",
-    "redirectionUrl": "https://timesofmalta.com/article/three-injured-one-critically-san-nikola-fireworks-factory-explosion.1138018"
-  },
-  {
-    "uid": "urn:uuid:76bacf59-e9b7-52dc-935b-008a8c14b294",
-    "updateDate": "2026-12-02T19:00:00.0Z",
-    "titleText": "Blast rocks Siġġiewi and Żebbuġ, followed by fire in valley",
-    "mainText": "From Times of Malta: Blast rocks Siġġiewi and Żebbuġ, followed by fire in valley. Firefighters are on their way to the site of the explosion",
-    "redirectionUrl": "https://timesofmalta.com/article/blast-rocks-siggiewi-zebbug-followed-fire-valley.1138018"
-  },
-  {
-    "uid": "urn:uuid:da83c618-2030-564f-bb07-da536f19758c",
-    "updateDate": "2026-12-02T18:45:00.0Z",
-    "titleText": "PN general council convenes to discuss new party statute",
-    "mainText": "From MaltaToday: PN general council convenes to discuss new party statute. The Nationalist Party’s general council convened on Wednesday evening to discuss and approve a new party statute which would provide for the appointment of a second deputy leader.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146120/pn_general_council_convenes_to_discuss_new_party_statute"
-  },
-  {
-    "uid": "urn:uuid:931886b5-9ce1-559b-ae63-f1e5d3a81349",
-    "updateDate": "2026-12-02T18:30:00.0Z",
-    "titleText": "Health ministry to address shortcomings flagged in NAO report on emergency outsourcing",
-    "mainText": "From MaltaToday: Health ministry to address shortcomings flagged in NAO report on emergency outsourcing. The health ministry pledged to address shortcomings in its outsourcing of emergency services to private hospitals after a National Audit Office flagged planning failures and inadequate financial oversight.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146119/health_ministry_to_address_shortcomings_flagged_in_nao_report_on_emergency_outsourcing"
+    "uid": "urn:uuid:5a32f207-5016-511c-b2a0-bbffd4dc1262",
+    "updateDate": "2026-12-02T18:58:00.0Z",
+    "titleText": "Works start on project to strengthen electricity network in San Ġwann, Iklin, Ibragg and Swieqi",
+    "mainText": "From The Malta Independent: Works start on project to strengthen electricity network in San Ġwann, Iklin, Ibragg and Swieqi. Enemalta has commenced works on a major medium voltage, electricity network project that will create a powerful new 11kV link between Ibragg and Iklin, significantly strengthening the distribution system serving San Ġwann, Iklin, Ibragg and Swieqi.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-02/local-news/Works-start-on-project-to-strengthen-electricity-network-in-San-Gwann-Iklin-Ibragg-and-Swieqi-6736295179"
   }
 ]
