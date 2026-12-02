@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:170df7ad-3ac6-56ef-a4aa-46300f81062a",
-    "updateDate": "2026-12-02T05:22:00.0Z",
-    "titleText": "Cab fleet says TM suspended it before deadline expired",
-    "mainText": "From Times of Malta: Cab fleet says TM suspended it before deadline expired. My Planet insists suspension was disproportionate, seeks to keep remaining 76 vehicles on the road",
-    "redirectionUrl": "https://timesofmalta.com/article/cab-fleet-says-tm-suspended-halfway-deadline.1137966"
+    "uid": "urn:uuid:26770a58-753c-54db-8835-43d02d162455",
+    "updateDate": "2026-12-02T08:49:00.0Z",
+    "titleText": "Former policeman gets suspended sentence, fine, for threatening MP",
+    "mainText": "From Times of Malta: Former policeman gets suspended sentence, fine, for threatening MP. The 59-year-old admitted the charges",
+    "redirectionUrl": "https://timesofmalta.com/article/former-policeman-gets-suspended-sentence-fine-threatening-mp.1137977"
   },
   {
-    "uid": "urn:uuid:9667fad7-9886-5017-8921-b4c1b72fffa3",
-    "updateDate": "2026-12-02T05:16:00.0Z",
-    "titleText": "Security service among organisations to assess ‘threats to life’ in new bill",
-    "mainText": "From Times of Malta: Security service among organisations to assess ‘threats to life’ in new bill. Justice minister outlines plans for new legislation aimed at protecting journalists and citizens",
-    "redirectionUrl": "https://timesofmalta.com/article/security-service-among-organisations-assess-threats-life-new-bill.1137957"
+    "uid": "urn:uuid:7634cbba-72de-5eae-aa6d-0def62dd7bfa",
+    "updateDate": "2026-12-02T08:27:00.0Z",
+    "titleText": "Residents allowed to pick up belongings from devastated Swatar apartment block",
+    "mainText": "From Times of Malta: Residents allowed to pick up belongings from devastated Swatar apartment block. The safety of the apartment block is still being assessed",
+    "redirectionUrl": "https://timesofmalta.com/article/residents-allowed-pick-belongings-devastated-swatar-apartment-block.1137975"
+  },
+  {
+    "uid": "urn:uuid:ed4edd70-0679-5219-a027-fb8c814a46be",
+    "updateDate": "2026-12-02T08:09:00.0Z",
+    "titleText": "Poacher caught red-handed shooting Golden Plovers at night",
+    "mainText": "From Times of Malta: Poacher caught red-handed shooting Golden Plovers at night. He was arrested after a short chase",
+    "redirectionUrl": "https://timesofmalta.com/article/poacher-caught-redhanded-shooting-golden-plovers-night.1137973"
+  },
+  {
+    "uid": "urn:uuid:df7168b2-b9fd-502d-a4e0-af71270e6110",
+    "updateDate": "2026-12-02T05:00:00.0Z",
+    "titleText": "The 2018 alarm: Malta’s growth outran its infrastructure",
+    "mainText": "From MaltaToday: The 2018 alarm: Malta’s growth outran its infrastructure. Clyde Caruana’s population report had predicted in 2018 that until 2022 the number of housing units would have had to increase by between 24,000 and 32,000. The predicted increase was greater than the total number of units in St Paul’s Bay in 2021.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146094/the_2018_alarm_maltas_growth_outran_its_infrastructure"
   },
   {
     "uid": "urn:uuid:a5afd9fc-9696-56e3-b501-c7c1ba9bd703",
@@ -19,19 +33,5 @@
     "titleText": "Emergency works paused as Swatar building left severely damaged by explosion, Bedingfield says",
     "mainText": "From MaltaToday: Emergency works paused as Swatar building left severely damaged by explosion, Bedingfield says. The Swatar building damaged in Tuesday morning’s explosion was left so structurally unstable that Civil Protection Department personnel spent the entire day working to stabilise it, Security Minister Glenn Bedingfield said.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146093/emergency_works_paused_as_swatar_building_left_severely_damaged_by_explosion_bedingfield_says"
-  },
-  {
-    "uid": "urn:uuid:83dec483-fc32-5642-a067-cb5c1ec758bc",
-    "updateDate": "2026-12-01T17:59:00.0Z",
-    "titleText": "Work made entirely by AI should lose copyright protection, MP proposes",
-    "mainText": "From Times of Malta: Work made entirely by AI should lose copyright protection, MP proposes. Government MP John Grech also proposed a voluntary register where artists can record their work and say whether AI was used",
-    "redirectionUrl": "https://timesofmalta.com/article/work-made-entirely-ai-lose-copyright-protection-mp-proposes.1137964"
-  },
-  {
-    "uid": "urn:uuid:f1d30f29-22a4-53d7-ae85-fedf7c8e54b5",
-    "updateDate": "2026-12-01T17:11:00.0Z",
-    "titleText": "Abela again avoids saying whether annual population growth of 14,000 is sustainable",
-    "mainText": "From MaltaToday: Abela again avoids saying whether annual population growth of 14,000 is sustainable. Prime Minister Robert Abela once again avoided saying whether an annual population increase of 14,000 people is sustainable when questioned in parliament.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146091/abela_again_avoids_saying_whether_annual_population_growth_of_14000_is_sustainable"
   }
 ]
