@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:170df7ad-3ac6-56ef-a4aa-46300f81062a",
+    "updateDate": "2026-12-02T05:22:00.0Z",
+    "titleText": "Cab fleet says TM suspended it before deadline expired",
+    "mainText": "From Times of Malta: Cab fleet says TM suspended it before deadline expired. My Planet insists suspension was disproportionate, seeks to keep remaining 76 vehicles on the road",
+    "redirectionUrl": "https://timesofmalta.com/article/cab-fleet-says-tm-suspended-halfway-deadline.1137966"
+  },
+  {
     "uid": "urn:uuid:9667fad7-9886-5017-8921-b4c1b72fffa3",
     "updateDate": "2026-12-02T05:16:00.0Z",
     "titleText": "Security service among organisations to assess ‘threats to life’ in new bill",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/work-made-entirely-ai-lose-copyright-protection-mp-proposes.1137964"
   },
   {
-    "uid": "urn:uuid:248bc1e0-8357-56fa-8596-1908c8a672d0",
-    "updateDate": "2026-12-01T17:10:00.0Z",
-    "titleText": "Swatar blast building is in 'dangerous state', Bedingfield says",
-    "mainText": "From Times of Malta: Swatar blast building is in 'dangerous state', Bedingfield says. Residents cannot even go in to retrieve belongings and alternative accommodation is being sought for some of them, he said",
-    "redirectionUrl": "https://timesofmalta.com/article/swatar-blast-building-dangerous-state-glenn-bedingfield-says.1137963"
-  },
-  {
-    "uid": "urn:uuid:eccdef26-a633-5055-83bd-d8bee0e6faa2",
-    "updateDate": "2026-12-01T16:15:00.0Z",
-    "titleText": "Local councils will not receive eco-tax revenue directly, Clyde Caruana says",
-    "mainText": "From MaltaToday: Local councils will not receive eco-tax revenue directly, Clyde Caruana says. Funds collected through the eco-tax will not be allocated directly to local councils, Finance Minister Clyde Caruana said in parliament on Tuesday, despite an earlier government pledge to do so.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146090/local_councils_will_not_receive_ecotax_revenue_directly_clyde_caruana_says"
+    "uid": "urn:uuid:f1d30f29-22a4-53d7-ae85-fedf7c8e54b5",
+    "updateDate": "2026-12-01T17:11:00.0Z",
+    "titleText": "Abela again avoids saying whether annual population growth of 14,000 is sustainable",
+    "mainText": "From MaltaToday: Abela again avoids saying whether annual population growth of 14,000 is sustainable. Prime Minister Robert Abela once again avoided saying whether an annual population increase of 14,000 people is sustainable when questioned in parliament.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146091/abela_again_avoids_saying_whether_annual_population_growth_of_14000_is_sustainable"
   }
 ]
