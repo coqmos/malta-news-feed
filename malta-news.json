@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:ff5bfb5c-2014-5bcc-9c77-f67924567c1b",
+    "updateDate": "2026-12-02T17:55:00.0Z",
+    "titleText": "‘Where we can find compromises, we’ll do so’ Abela on EU tobacco tax",
+    "mainText": "From Times of Malta: ‘Where we can find compromises, we’ll do so’ Abela on EU tobacco tax. EU’s tax commissioner will travel to Malta on Thursday",
+    "redirectionUrl": "https://timesofmalta.com/article/where-find-compromises-so-abela-eu-tobacco-tax.1138020"
+  },
+  {
     "uid": "urn:uuid:dc01e085-93d9-5ece-b077-74ffec9adb17",
     "updateDate": "2026-12-02T16:25:00.0Z",
     "titleText": "Sean Buhagiar to step down as Teatru Malta artistic director",
@@ -14,24 +21,17 @@
     "redirectionUrl": "https://timesofmalta.com/article/new-therapeutic-garden-children-adolescents-young-people-unit.1138012"
   },
   {
-    "uid": "urn:uuid:1f15ca1b-c8c6-59ec-9a5e-5bbdbf15ad06",
-    "updateDate": "2026-12-02T15:40:00.0Z",
-    "titleText": "Missing man found",
-    "mainText": "From Times of Malta: Missing man found. Salah Sabar is wanted by order of a magistrate in connection with a pending court case",
-    "redirectionUrl": "https://timesofmalta.com/article/seen-man.1138011"
+    "uid": "urn:uuid:1718d8f0-cebe-5c7f-81a2-1075aba11136",
+    "updateDate": "2026-12-02T14:20:00.0Z",
+    "titleText": "PN says councils are still waiting for promised share of tourist eco-contribution",
+    "mainText": "From MaltaToday: PN says councils are still waiting for promised share of tourist eco-contribution. The Nationalist Party has urged the government to give local councils their promised share of the tourist eco-contribution, saying they were still waiting five months after payments were due to begin.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146111/pn_says_councils_are_still_waiting_for_promised_share_of_tourist_ecocontribution"
   },
   {
-    "uid": "urn:uuid:7d5c16c1-0450-5531-83db-3d855bddbd45",
-    "updateDate": "2026-12-02T12:17:00.0Z",
-    "titleText": "Flawed planning, transparency issues, cost overruns in emergency outsourcing flagged in scathing report",
-    "mainText": "From MaltaToday: Flawed planning, transparency issues, cost overruns in emergency outsourcing flagged in scathing report. Key points Mater Dei Hospital's Emergency Department outsourcing was not supported by sufficient studies Rationale underpinning need to outsource was result of urgent internal meetings NAO questions justification of urgency to outsource emergency services Payment of non-surgical procedures were…",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146106/nao_flags_lack_of_planning_transparency_issues_cost_overruns_in_emergency_outsourcing"
-  },
-  {
-    "uid": "urn:uuid:390a0523-2f68-59c6-a79e-45115bac7008",
-    "updateDate": "2026-12-02T12:10:00.0Z",
-    "titleText": "PN leader Alex Borg urges government to review tourist tax rise impact in Gozo",
-    "mainText": "From MaltaToday: PN leader Alex Borg urges government to review tourist tax rise impact in Gozo. Opposition leader Alex Borg has urged the government to review how it introduces the tourist tax rise in Gozo, warning it could deter visitors who booked apartments in advance.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146105/pn_leader_alex_borg_urges_government_to_review_tourist_tax_rise_impact_in_gozo"
+    "uid": "urn:uuid:1472a2c5-53b1-5151-9de8-27eb1daf802b",
+    "updateDate": "2026-12-02T12:30:00.0Z",
+    "titleText": "WATCH | Government omnibus bill targets media, whistleblowing and asset declaration reforms",
+    "mainText": "From MaltaToday: WATCH | Government omnibus bill targets media, whistleblowing and asset declaration reforms. An omnibus bill presented by government will strengthen the protection of journalists, widen the parameters for whistleblowing and create a single, more comprehensive asset declaration for MPs.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146108/government_omnibus_bill_targets_media_whistleblowing_and_asset_declaration_reforms"
   }
 ]
