@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:9667fad7-9886-5017-8921-b4c1b72fffa3",
+    "updateDate": "2026-12-02T05:16:00.0Z",
+    "titleText": "Security service among organisations to assess ‘threats to life’ in new bill",
+    "mainText": "From Times of Malta: Security service among organisations to assess ‘threats to life’ in new bill. Justice minister outlines plans for new legislation aimed at protecting journalists and citizens",
+    "redirectionUrl": "https://timesofmalta.com/article/security-service-among-organisations-assess-threats-life-new-bill.1137957"
+  },
+  {
+    "uid": "urn:uuid:a5afd9fc-9696-56e3-b501-c7c1ba9bd703",
+    "updateDate": "2026-12-01T18:43:00.0Z",
+    "titleText": "Emergency works paused as Swatar building left severely damaged by explosion, Bedingfield says",
+    "mainText": "From MaltaToday: Emergency works paused as Swatar building left severely damaged by explosion, Bedingfield says. The Swatar building damaged in Tuesday morning’s explosion was left so structurally unstable that Civil Protection Department personnel spent the entire day working to stabilise it, Security Minister Glenn Bedingfield said.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146093/emergency_works_paused_as_swatar_building_left_severely_damaged_by_explosion_bedingfield_says"
+  },
+  {
     "uid": "urn:uuid:83dec483-fc32-5642-a067-cb5c1ec758bc",
     "updateDate": "2026-12-01T17:59:00.0Z",
     "titleText": "Work made entirely by AI should lose copyright protection, MP proposes",
@@ -19,19 +33,5 @@
     "titleText": "Local councils will not receive eco-tax revenue directly, Clyde Caruana says",
     "mainText": "From MaltaToday: Local councils will not receive eco-tax revenue directly, Clyde Caruana says. Funds collected through the eco-tax will not be allocated directly to local councils, Finance Minister Clyde Caruana said in parliament on Tuesday, despite an earlier government pledge to do so.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146090/local_councils_will_not_receive_ecotax_revenue_directly_clyde_caruana_says"
-  },
-  {
-    "uid": "urn:uuid:d101a915-10d2-5940-936a-9ec95c9ecef2",
-    "updateDate": "2026-12-01T16:09:00.0Z",
-    "titleText": "Malta condemns attacks on West Bank churches",
-    "mainText": "From MaltaToday: Malta condemns attacks on West Bank churches. Foreign Affairs Minister Chris Fearne has condemned overnight attacks on churches in two villages in the occupied West Bank, “We call on the relevant authorities to act immediately,” Fearne said in a post on X. He also condemned settler violence across the West Bank, describing it as “one more…",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146089/malta_condemns_attacks_on_west_bank_churches"
-  },
-  {
-    "uid": "urn:uuid:d0ba3751-73f9-5de7-8886-fbac3aadd594",
-    "updateDate": "2026-12-01T15:10:00.0Z",
-    "titleText": "Man admits to insulting magistrate in Cospicua",
-    "mainText": "From Times of Malta: Man admits to insulting magistrate in Cospicua. The accused apologised and said he holds \"full respect\" for the magistrate",
-    "redirectionUrl": "https://timesofmalta.com/article/man-admits-insulting-magistrate-cospicua.1137955"
   }
 ]
