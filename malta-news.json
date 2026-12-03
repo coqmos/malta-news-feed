@@ -1,5 +1,26 @@
 [
   {
+    "uid": "urn:uuid:fdc585d6-fd12-56b5-96ca-b7ece011d356",
+    "updateDate": "2026-12-03T09:33:00.0Z",
+    "titleText": "Equality Minister says she will be pushing to criminalise fake social media profiles",
+    "mainText": "From The Malta Independent: Equality Minister says she will be pushing to criminalise fake social media profiles. The Minister for Equality and Civil Rights, Rosianne Cutajar, told Parliament on Wednesday evening that she will be pushing for fake social media profiles to be made illegal. She also plans on raising fines for the illegal consumption of cannabis.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Equality-Minister-says-she-will-be-pushing-to-criminalise-fake-social-media-profiles-6736295198"
+  },
+  {
+    "uid": "urn:uuid:279510b7-93c0-58b6-8ebd-b31f8e24349d",
+    "updateDate": "2026-12-03T09:28:00.0Z",
+    "titleText": "Watch: Brownie the dog rescued from fireworks factory – only to run back",
+    "mainText": "From Times of Malta: Watch: Brownie the dog rescued from fireworks factory – only to run back. Dog lives on the site of the San Nikola fireworks factory",
+    "redirectionUrl": "https://timesofmalta.com/article/watch-brownie-rescued-fireworks-factory-run-back.1138037"
+  },
+  {
+    "uid": "urn:uuid:19cfee24-e612-5e5a-97db-c47bdf1a4087",
+    "updateDate": "2026-12-03T09:02:00.0Z",
+    "titleText": "Bedingfield warns Siggiewi blasts site remains dangerous; says legislative changes must happen",
+    "mainText": "From The Malta Independent: Bedingfield warns Siggiewi blasts site remains dangerous; says legislative changes must happen. The site of Wednesday evening’s explosion at a fireworks factory in Siggiewi remains dangerous, with fires still burning in parts of the building, Home Affairs Minister Glenn Bedingfield warned on Thursday morning as he urged the public to stay away.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Bedingfield-warns-Siggiewi-blasts-site-remains-dangerous-says-legislative-changes-must-happen-6736295197"
+  },
+  {
     "uid": "urn:uuid:53e4244f-4aa7-523b-afac-9875302a58fb",
     "updateDate": "2026-12-03T08:20:00.0Z",
     "titleText": "Siġġiewi explosion victim Ian Muscat remains in critical condition",
@@ -7,31 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/siggiewi-explosion-victim-ian-muscat-remains-critical-condition.1138036"
   },
   {
-    "uid": "urn:uuid:dec4a2ec-b40c-5f52-ab71-88eb95fd0376",
-    "updateDate": "2026-12-03T07:20:00.0Z",
-    "titleText": "'We need to change the law': Pyrotechnics committee meets after Siġġiewi blast",
-    "mainText": "From Times of Malta: 'We need to change the law': Pyrotechnics committee meets after Siġġiewi blast. The San Nikola explosion was the twelfth factory blast in as many years",
-    "redirectionUrl": "https://timesofmalta.com/article/pyrotechnics-committee-convenes-fireworks-blast-injured-three.1138027"
-  },
-  {
     "uid": "urn:uuid:24bb7e52-f4e2-5129-a977-57df0ba98fb4",
     "updateDate": "2026-12-03T05:47:00.0Z",
     "titleText": "Academic calls for ‘fundamental rethink’ of prison system",
     "mainText": "From MaltaToday: Academic calls for ‘fundamental rethink’ of prison system. Malta needs to fundamentally rethink its prison system, with stronger independent oversight, improved living conditions and greater emphasis on rehabilitation rather than punishment, academic Andrew Azzopardi is proposing.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146026/academic_calls_for_fundamental_rethink_of_prison_system"
-  },
-  {
-    "uid": "urn:uuid:45a37235-7ec4-5458-be78-07eabbc355b0",
-    "updateDate": "2026-12-02T19:15:00.0Z",
-    "titleText": "Siggiewi fireworks factory blast rocks Malta, leaving three injured",
-    "mainText": "From The Malta Independent: Siggiewi fireworks factory blast rocks Malta, leaving three injured. A massive explosion at a fireworks factory in Siggiewi rocked the western side of Malta on Wednesday night, with three people suffering injuries in the blast.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-02/local-news/Massive-explosion-rocks-Zebbug-Siggiewi-6736295180"
-  },
-  {
-    "uid": "urn:uuid:cb558b6c-7419-52e9-ad54-8a4d1318d00b",
-    "updateDate": "2026-12-02T19:08:00.0Z",
-    "titleText": "Massive explosion rattles the west of Malta, two injured in San Nikola fireworks factory blast",
-    "mainText": "From MaltaToday: Massive explosion rattles the west of Malta, two injured in San Nikola fireworks factory blast. A loud explosion was heard across the west of Malta, rattling houses in the region on Wednesday evening after the San Nikola fireworks factory exploded. A police spokesperson said the explosion came from a fireworks factory in the limits of Siġġiewi, in the area known as Wied Ħesri.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146122/massive_explosion_rattles_the_west_of_malta"
   }
 ]
