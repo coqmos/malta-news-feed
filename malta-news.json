@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:8a4ae174-523d-5105-9c27-a3429cf93124",
-    "updateDate": "2026-12-03T17:54:00.0Z",
-    "titleText": "Nine in 10 Maltese are happy, but a third struggle with stress",
-    "mainText": "From Times of Malta: Nine in 10 Maltese are happy, but a third struggle with stress. Cost of living and traffic cited as major concerns in wellbeing survey",
-    "redirectionUrl": "https://timesofmalta.com/article/nine-10-maltese-happy-third-struggle-stress.1138081"
+    "uid": "urn:uuid:4bc8a636-5768-5a62-b399-3b413564048f",
+    "updateDate": "2026-12-03T19:03:00.0Z",
+    "titleText": "Christmas gift collection for children returns to Castille Square",
+    "mainText": "From Times of Malta: Christmas gift collection for children returns to Castille Square. Rigal bi Mħabba for children in need to be collected from December 11",
+    "redirectionUrl": "https://timesofmalta.com/article/christmas-gift-collection-children-returns-castille-square.1138083"
   },
   {
-    "uid": "urn:uuid:2e05c355-3da4-5d9a-ac16-273227f4d51f",
-    "updateDate": "2026-12-03T17:35:00.0Z",
-    "titleText": "Rosianne Cutajar accuses PN of hypocrisy over racism and foreign workers",
-    "mainText": "From Times of Malta: Rosianne Cutajar accuses PN of hypocrisy over racism and foreign workers. Minister claims Opposition changed its rhetoric on foreign workers following the Budget",
-    "redirectionUrl": "https://timesofmalta.com/article/cutajar-accuses-pn-hypocrisy-racism-foreign-workers.1138079"
+    "uid": "urn:uuid:a1c6edc3-8d2f-5bc3-8613-1207b44a5be4",
+    "updateDate": "2026-12-03T18:47:00.0Z",
+    "titleText": "Seventh edition of ‘Rigal bi Mħabba’ launched, gift collection to begin on 11 December",
+    "mainText": "From The Malta Independent: Seventh edition of ‘Rigal bi Mħabba’ launched, gift collection to begin on 11 December. The seventh edition of the 'Rigal bi Mħabba' initiative has been launched, with the public invited to leave gifts for children facing various challenges in their lives under the Christmas tree in Castille Square between 11 and 21 December.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Seventh-edition-of-Rigal-bi-Mhabba-launched-gift-collection-to-begin-on-11-December-6736295225"
+  },
+  {
+    "uid": "urn:uuid:ec86f63f-74f4-5732-9578-6eaebe7fa38f",
+    "updateDate": "2026-12-03T18:24:00.0Z",
+    "titleText": "UN officials in Malta to help tackle Oriental hornet threat",
+    "mainText": "From Times of Malta: UN officials in Malta to help tackle Oriental hornet threat. Technical visit forms part of €1 million national action plan to protect bees and support beekeepers",
+    "redirectionUrl": "https://timesofmalta.com/article/un-officials-malta-help-tackle-oriental-hornet-threat.1138082"
+  },
+  {
+    "uid": "urn:uuid:8b61bfac-fdb1-5d27-ab75-b6d1e32431a0",
+    "updateDate": "2026-12-03T17:21:00.0Z",
+    "titleText": "Ukrainian woman admits to deepfake cryptocurrency scam featuring Robert Abela",
+    "mainText": "From The Malta Independent: Ukrainian woman admits to deepfake cryptocurrency scam featuring Robert Abela. A 24-year-old Ukrainian woman has admitted to charges on Thursday morning, including fraudulent gain, money laundering and participation in organised crime, following an investigation into a cryptocurrency scam involving an AI-generated video of Prime Minister Robert Abela.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Ukrainian-woman-admits-to-deepfake-cryptocurrency-scam-featuring-Robert-Abela-6736295224"
   },
   {
     "uid": "urn:uuid:a016a54a-eb24-5812-8d58-6d3101fd9ffa",
@@ -19,19 +33,5 @@
     "titleText": "BCA, Kamra tal-Periti reach agreement on compensation third-parties",
     "mainText": "From MaltaToday: BCA, Kamra tal-Periti reach agreement on compensation third-parties. The Building and Construction Authority (BCA) has reached an agreement with the Kamra tal-Periti (KTP) regarding compensation to third parties caused by construction.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146138/bca_kamra_talperiti_reach_agreement_on_compensation_thirdparties_"
-  },
-  {
-    "uid": "urn:uuid:3803e906-b7e5-5ae2-8215-699a00856171",
-    "updateDate": "2026-12-03T14:47:00.0Z",
-    "titleText": "Nine in ten people in Malta say they are happy – but a third are frequently stressed, study finds",
-    "mainText": "From The Malta Independent: Nine in ten people in Malta say they are happy – but a third are frequently stressed, study finds. Nine in ten people in Malta describe themselves as happy, yet a third say they have frequently felt stressed in recent weeks, while one in four report regularly experiencing anxiety, according to a nationwide study of wellbeing.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Nine-in-ten-people-in-Malta-say-they-are-happy-but-a-third-are-frequently-stressed-study-finds-6736295218"
-  },
-  {
-    "uid": "urn:uuid:50015c56-222b-5774-8910-3e2b4c334a1b",
-    "updateDate": "2026-12-03T13:49:00.0Z",
-    "titleText": "IĠM calls for independent review of government’s proposed media reforms",
-    "mainText": "From MaltaToday: IĠM calls for independent review of government’s proposed media reforms. The Institute of Maltese Journalists (IĠM) called for an independent review of government’s proposed media reforms by the OSCE, while noting that several recommendations stemming from the Daphne Caruana Galizia public inquiry remain unaddressed.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146136/im_calls_for_independent_review_of_governments_proposed_media_reforms"
   }
 ]
