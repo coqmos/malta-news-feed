@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:cb5c64b0-6fc6-595b-93b1-032a788a5434",
+    "updateDate": "2026-12-03T20:35:00.0Z",
+    "titleText": "Fireworks factory safety reform recommendations expected by January",
+    "mainText": "From Times of Malta: Fireworks factory safety reform recommendations expected by January. Bedingfield calls for overhaul of outdated laws following Siġġiewi explosion",
+    "redirectionUrl": "https://timesofmalta.com/article/fireworks-factory-safety-reform-recommendations-expected-january.1138084"
+  },
+  {
     "uid": "urn:uuid:4bc8a636-5768-5a62-b399-3b413564048f",
     "updateDate": "2026-12-03T19:03:00.0Z",
     "titleText": "Christmas gift collection for children returns to Castille Square",
@@ -14,13 +21,6 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Seventh-edition-of-Rigal-bi-Mhabba-launched-gift-collection-to-begin-on-11-December-6736295225"
   },
   {
-    "uid": "urn:uuid:ec86f63f-74f4-5732-9578-6eaebe7fa38f",
-    "updateDate": "2026-12-03T18:24:00.0Z",
-    "titleText": "UN officials in Malta to help tackle Oriental hornet threat",
-    "mainText": "From Times of Malta: UN officials in Malta to help tackle Oriental hornet threat. Technical visit forms part of €1 million national action plan to protect bees and support beekeepers",
-    "redirectionUrl": "https://timesofmalta.com/article/un-officials-malta-help-tackle-oriental-hornet-threat.1138082"
-  },
-  {
     "uid": "urn:uuid:8b61bfac-fdb1-5d27-ab75-b6d1e32431a0",
     "updateDate": "2026-12-03T17:21:00.0Z",
     "titleText": "Ukrainian woman admits to deepfake cryptocurrency scam featuring Robert Abela",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Ukrainian-woman-admits-to-deepfake-cryptocurrency-scam-featuring-Robert-Abela-6736295224"
   },
   {
-    "uid": "urn:uuid:a016a54a-eb24-5812-8d58-6d3101fd9ffa",
-    "updateDate": "2026-12-03T14:48:00.0Z",
-    "titleText": "BCA, Kamra tal-Periti reach agreement on compensation third-parties",
-    "mainText": "From MaltaToday: BCA, Kamra tal-Periti reach agreement on compensation third-parties. The Building and Construction Authority (BCA) has reached an agreement with the Kamra tal-Periti (KTP) regarding compensation to third parties caused by construction.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146138/bca_kamra_talperiti_reach_agreement_on_compensation_thirdparties_"
+    "uid": "urn:uuid:eac4b8dc-a7a7-5063-997c-411a06c7f793",
+    "updateDate": "2026-12-03T15:53:00.0Z",
+    "titleText": "Pyrotechnic Association urges public not to speculate over Siġġiewi explosion",
+    "mainText": "From MaltaToday: Pyrotechnic Association urges public not to speculate over Siġġiewi explosion. The Malta Pyrotechnic Association urged the public to refrain from speculating about the cause of Wednesday’s explosion at the San Nikola fireworks factory in Siġġiewi while investigations continue.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146140/pyrotechnic_association_urges_public_not_to_speculate_over_siiewi_explosion"
   }
 ]
