@@ -1,17 +1,24 @@
 [
   {
-    "uid": "urn:uuid:8764c798-6980-5015-a0c5-0fb03b7a976f",
-    "updateDate": "2026-12-03T17:01:00.0Z",
-    "titleText": "Malta’s 'infjorata' gains UNESCO recognition",
-    "mainText": "From Times of Malta: Malta’s 'infjorata' gains UNESCO recognition. Multinational nomination becomes Malta’s fourth entry on the intangible cultural heritage list",
-    "redirectionUrl": "https://timesofmalta.com/article/malta-infjorata-gains-unesco-recognition.1138078"
+    "uid": "urn:uuid:8a4ae174-523d-5105-9c27-a3429cf93124",
+    "updateDate": "2026-12-03T17:54:00.0Z",
+    "titleText": "Nine in 10 Maltese are happy, but a third struggle with stress",
+    "mainText": "From Times of Malta: Nine in 10 Maltese are happy, but a third struggle with stress. Cost of living and traffic cited as major concerns in wellbeing survey",
+    "redirectionUrl": "https://timesofmalta.com/article/nine-10-maltese-happy-third-struggle-stress.1138081"
   },
   {
-    "uid": "urn:uuid:6520d4fc-7237-5544-b5b7-53e285b1f5bc",
-    "updateDate": "2026-12-03T16:13:00.0Z",
-    "titleText": "Fourth orthopaedic ward to open at Mater Dei 'in coming hours'",
-    "mainText": "From Times of Malta: Fourth orthopaedic ward to open at Mater Dei 'in coming hours'. Ward will add a further 15 beds for patients requiring urgent orthopaedic care",
-    "redirectionUrl": "https://timesofmalta.com/article/fourth-orthopaedic-ward-open-mater-dei-in-coming-hours.1138077"
+    "uid": "urn:uuid:2e05c355-3da4-5d9a-ac16-273227f4d51f",
+    "updateDate": "2026-12-03T17:35:00.0Z",
+    "titleText": "Rosianne Cutajar accuses PN of hypocrisy over racism and foreign workers",
+    "mainText": "From Times of Malta: Rosianne Cutajar accuses PN of hypocrisy over racism and foreign workers. Minister claims Opposition changed its rhetoric on foreign workers following the Budget",
+    "redirectionUrl": "https://timesofmalta.com/article/cutajar-accuses-pn-hypocrisy-racism-foreign-workers.1138079"
+  },
+  {
+    "uid": "urn:uuid:a016a54a-eb24-5812-8d58-6d3101fd9ffa",
+    "updateDate": "2026-12-03T14:48:00.0Z",
+    "titleText": "BCA, Kamra tal-Periti reach agreement on compensation third-parties",
+    "mainText": "From MaltaToday: BCA, Kamra tal-Periti reach agreement on compensation third-parties. The Building and Construction Authority (BCA) has reached an agreement with the Kamra tal-Periti (KTP) regarding compensation to third parties caused by construction.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146138/bca_kamra_talperiti_reach_agreement_on_compensation_thirdparties_"
   },
   {
     "uid": "urn:uuid:3803e906-b7e5-5ae2-8215-699a00856171",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Nine-in-ten-people-in-Malta-say-they-are-happy-but-a-third-are-frequently-stressed-study-finds-6736295218"
   },
   {
-    "uid": "urn:uuid:40b510b3-5923-5dc6-bcd4-9ebeed8d37b8",
-    "updateDate": "2026-12-03T13:38:00.0Z",
-    "titleText": "BCA and KTP reach agreement on amended construction regulations",
-    "mainText": "From The Malta Independent: BCA and KTP reach agreement on amended construction regulations. The Building and Construction Authority (BCA) and the Kamra tal-Periti (KTP) have reached an agreement on amendment to regulations governing the prevention of damage to third-party properties during construction works, following further consultations between the two sides.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/BCA-and-KTP-reach-agreement-on-amended-construction-regulations-6736295215"
-  },
-  {
-    "uid": "urn:uuid:cbdac16f-0c03-52de-a3a9-cdc4a6d53f0f",
-    "updateDate": "2026-12-03T08:11:00.0Z",
-    "titleText": "Swatar explosion likely caused by concentration of gas that leaked from a cylinder",
-    "mainText": "From MaltaToday: Swatar explosion likely caused by concentration of gas that leaked from a cylinder. The explosion in a Swatar apartment block on Tuesday was likely to have been caused by a concentration of gas that leaked from a cylinder, MaltaToday has learnt.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146124/swatar_explosion_likely_caused_by_concentration_of_gas_that_leaked_from_a_cylinder"
+    "uid": "urn:uuid:50015c56-222b-5774-8910-3e2b4c334a1b",
+    "updateDate": "2026-12-03T13:49:00.0Z",
+    "titleText": "IĠM calls for independent review of government’s proposed media reforms",
+    "mainText": "From MaltaToday: IĠM calls for independent review of government’s proposed media reforms. The Institute of Maltese Journalists (IĠM) called for an independent review of government’s proposed media reforms by the OSCE, while noting that several recommendations stemming from the Daphne Caruana Galizia public inquiry remain unaddressed.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146136/im_calls_for_independent_review_of_governments_proposed_media_reforms"
   }
 ]
