@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:53e4244f-4aa7-523b-afac-9875302a58fb",
+    "updateDate": "2026-12-03T08:20:00.0Z",
+    "titleText": "Siġġiewi explosion victim Ian Muscat remains in critical condition",
+    "mainText": "From Times of Malta: Siġġiewi explosion victim Ian Muscat remains in critical condition. 40-year-old man from Siġġiewi was injured in blast on Wednesday",
+    "redirectionUrl": "https://timesofmalta.com/article/siggiewi-explosion-victim-ian-muscat-remains-critical-condition.1138036"
+  },
+  {
     "uid": "urn:uuid:dec4a2ec-b40c-5f52-ab71-88eb95fd0376",
     "updateDate": "2026-12-03T07:20:00.0Z",
     "titleText": "'We need to change the law': Pyrotechnics committee meets after Siġġiewi blast",
@@ -7,11 +14,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/pyrotechnics-committee-convenes-fireworks-blast-injured-three.1138027"
   },
   {
-    "uid": "urn:uuid:55286aca-e5d7-56c2-b7e5-a9745be6d6b6",
-    "updateDate": "2026-12-03T07:15:00.0Z",
-    "titleText": "A hairdresser was booked for all December. But a blast left her with no salon",
-    "mainText": "From Times of Malta: A hairdresser was booked for all December. But a blast left her with no salon. 'It's not easy seeing what you built destroyed overnight': funeral director also impacted by the Swatar explosion",
-    "redirectionUrl": "https://timesofmalta.com/article/hairdresser-booked-december-blast-left-no-salon.1138023"
+    "uid": "urn:uuid:24bb7e52-f4e2-5129-a977-57df0ba98fb4",
+    "updateDate": "2026-12-03T05:47:00.0Z",
+    "titleText": "Academic calls for ‘fundamental rethink’ of prison system",
+    "mainText": "From MaltaToday: Academic calls for ‘fundamental rethink’ of prison system. Malta needs to fundamentally rethink its prison system, with stronger independent oversight, improved living conditions and greater emphasis on rehabilitation rather than punishment, academic Andrew Azzopardi is proposing.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146026/academic_calls_for_fundamental_rethink_of_prison_system"
   },
   {
     "uid": "urn:uuid:45a37235-7ec4-5458-be78-07eabbc355b0",
@@ -26,12 +33,5 @@
     "titleText": "Massive explosion rattles the west of Malta, two injured in San Nikola fireworks factory blast",
     "mainText": "From MaltaToday: Massive explosion rattles the west of Malta, two injured in San Nikola fireworks factory blast. A loud explosion was heard across the west of Malta, rattling houses in the region on Wednesday evening after the San Nikola fireworks factory exploded. A police spokesperson said the explosion came from a fireworks factory in the limits of Siġġiewi, in the area known as Wied Ħesri.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146122/massive_explosion_rattles_the_west_of_malta"
-  },
-  {
-    "uid": "urn:uuid:5a32f207-5016-511c-b2a0-bbffd4dc1262",
-    "updateDate": "2026-12-02T18:58:00.0Z",
-    "titleText": "Works start on project to strengthen electricity network in San Ġwann, Iklin, Ibragg and Swieqi",
-    "mainText": "From The Malta Independent: Works start on project to strengthen electricity network in San Ġwann, Iklin, Ibragg and Swieqi. Enemalta has commenced works on a major medium voltage, electricity network project that will create a powerful new 11kV link between Ibragg and Iklin, significantly strengthening the distribution system serving San Ġwann, Iklin, Ibragg and Swieqi.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-02/local-news/Works-start-on-project-to-strengthen-electricity-network-in-San-Gwann-Iklin-Ibragg-and-Swieqi-6736295179"
   }
 ]
