@@ -1,17 +1,24 @@
 [
   {
+    "uid": "urn:uuid:4743f0bd-8a14-5bc2-a1a0-9410603f83d7",
+    "updateDate": "2026-12-04T08:30:00.0Z",
+    "titleText": "Robert Aquilina's wife reports PL 'persecutors' to Robert Abela",
+    "mainText": "From Times of Malta: Robert Aquilina's wife reports PL 'persecutors' to Robert Abela. Jeanette Aquilina urges Robert Abela and Ivan Falzon to stop the character assassination of her husband by PL loyalists",
+    "redirectionUrl": "https://timesofmalta.com/article/robert-aquilina-wife-reports-pl-persecutors-robert-abela.1138092"
+  },
+  {
+    "uid": "urn:uuid:8aea6672-77ae-5bb6-88ff-985479ef7b41",
+    "updateDate": "2026-12-04T07:57:00.0Z",
+    "titleText": "Call off Gafà, Stagno Navarra, Cuschieri and ONE News over my marriage – Jeanette Aquilina tells PM",
+    "mainText": "From MaltaToday: Call off Gafà, Stagno Navarra, Cuschieri and ONE News over my marriage – Jeanette Aquilina tells PM. Jeanette Aquilina, the wife of activist Robert Aquilina, has appealed to Prime Minister Robert Abela to intervene against what she describes as a campaign of political persecution against her husband, saying she and her children are also suffering as a result.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146145/call_off_gaf_stagno_navarra_cuschieri_and_one_news_over_my_marriage__jeanette_aquilina_tells_pm"
+  },
+  {
     "uid": "urn:uuid:ba416c99-dafd-5aeb-a87e-e1bfe5919ba8",
     "updateDate": "2026-12-04T07:30:00.0Z",
     "titleText": "Motorcyclist grievously injured on Xemxija bypass",
     "mainText": "From Times of Malta: Motorcyclist grievously injured on Xemxija bypass. The accident happened at around 11pm",
     "redirectionUrl": "https://timesofmalta.com/article/motorcyclist-grievously-injured-xemxija-bypass.1138089"
-  },
-  {
-    "uid": "urn:uuid:4e6251c8-b8db-5557-8b67-24ff3f06332d",
-    "updateDate": "2026-12-04T05:50:00.0Z",
-    "titleText": "From tiles to pastizzi: These young people are keeping Malta's traditions alive",
-    "mainText": "From Times of Malta: From tiles to pastizzi: These young people are keeping Malta's traditions alive. Nicole Meilak discovers how the next generation is finding ways to keep traditional skills alive",
-    "redirectionUrl": "https://timesofmalta.com/article/young-people-keeping-malta-traditions-alive.1137837"
   },
   {
     "uid": "urn:uuid:a1c6edc3-8d2f-5bc3-8613-1207b44a5be4",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Seventh-edition-of-Rigal-bi-Mhabba-launched-gift-collection-to-begin-on-11-December-6736295225"
   },
   {
-    "uid": "urn:uuid:8b61bfac-fdb1-5d27-ab75-b6d1e32431a0",
-    "updateDate": "2026-12-03T17:21:00.0Z",
-    "titleText": "Ukrainian woman admits to deepfake cryptocurrency scam featuring Robert Abela",
-    "mainText": "From The Malta Independent: Ukrainian woman admits to deepfake cryptocurrency scam featuring Robert Abela. A 24-year-old Ukrainian woman has admitted to charges on Thursday morning, including fraudulent gain, money laundering and participation in organised crime, following an investigation into a cryptocurrency scam involving an AI-generated video of Prime Minister Robert Abela.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Ukrainian-woman-admits-to-deepfake-cryptocurrency-scam-featuring-Robert-Abela-6736295224"
-  },
-  {
-    "uid": "urn:uuid:eac4b8dc-a7a7-5063-997c-411a06c7f793",
-    "updateDate": "2026-12-03T15:53:00.0Z",
-    "titleText": "Pyrotechnic Association urges public not to speculate over Siġġiewi explosion",
-    "mainText": "From MaltaToday: Pyrotechnic Association urges public not to speculate over Siġġiewi explosion. The Malta Pyrotechnic Association urged the public to refrain from speculating about the cause of Wednesday’s explosion at the San Nikola fireworks factory in Siġġiewi while investigations continue.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146140/pyrotechnic_association_urges_public_not_to_speculate_over_siiewi_explosion"
+    "uid": "urn:uuid:68e2e300-e18c-5f58-bcfa-b2a044328e58",
+    "updateDate": "2026-12-03T16:33:00.0Z",
+    "titleText": "UN experts join Malta’s fight against the Oriental hornet",
+    "mainText": "From MaltaToday: UN experts join Malta’s fight against the Oriental hornet. United Nations experts are assisting Malta in its efforts to combat the Oriental hornet as part of a €1 million national action plan to protect the country’s bee population.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146141/un_experts_join_maltas_fight_against_the_oriental_hornet"
   }
 ]
