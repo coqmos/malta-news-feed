@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:afc52142-a75f-5321-a21b-f92df8de5e6b",
+    "updateDate": "2026-12-04T18:40:00.0Z",
+    "titleText": "Controlled explosions at Siggiewi fireworks factory site to take place Saturday",
+    "mainText": "From The Malta Independent: Controlled explosions at Siggiewi fireworks factory site to take place Saturday. The Armed Forces of Malta said Friday that, in coordination with the Inquiring Magistrate, Dr Joe Mifsud, a number of controlled explosions are scheduled to take place at the site of the St Nicholas fireworks factory incident in Siġġiewi on Saturday, 5 December 2026, in the morning.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Controlled-explosions-at-Siggiewi-fireworks-factory-site-to-take-place-Saturday-6736295246"
+  },
+  {
+    "uid": "urn:uuid:f4978c38-2a91-59d1-a437-c0b75ae91d9c",
+    "updateDate": "2026-12-04T18:28:00.0Z",
+    "titleText": "Architects lift directive after agreement on construction regulations",
+    "mainText": "From Times of Malta: Architects lift directive after agreement on construction regulations. Amendments clarify developers’ responsibilities and extend deadline for settling damage claims",
+    "redirectionUrl": "https://timesofmalta.com/article/architects-lift-directive-agreement-construction-regulations.1138163"
+  },
+  {
     "uid": "urn:uuid:9e947aef-5ff5-5253-bfe0-1ad13cb42948",
     "updateDate": "2026-12-04T17:56:00.0Z",
     "titleText": "Robert Aquilina claims inspector told him police were behind information leak",
@@ -7,11 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/robert-aquilina-claims-inspector-told-police-behind-information-leak.1138162"
   },
   {
-    "uid": "urn:uuid:6d556962-d31d-5911-81f4-be67e57042b2",
-    "updateDate": "2026-12-04T16:50:00.0Z",
-    "titleText": "Airport cuts emissions from its own operations by 26% in a decade",
-    "mainText": "From Times of Malta: Airport cuts emissions from its own operations by 26% in a decade. Reduction achieved despite passenger numbers more than doubling between 2015 and 2025",
-    "redirectionUrl": "https://timesofmalta.com/article/airport-cuts-emissions-operations-26-decade.1138161"
+    "uid": "urn:uuid:ae2456d0-e0de-54e2-b554-f98a1af000fa",
+    "updateDate": "2026-12-04T16:24:00.0Z",
+    "titleText": "Do not eat this batch of Twistees, Food Safety and Security Authority warns",
+    "mainText": "From The Malta Independent: Do not eat this batch of Twistees, Food Safety and Security Authority warns. The Food Safety and Security Authority has issued a public warning advising consumers not to eat a batch of Twistees after official testing found potentially unauthorised and undeclared food colourings.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Do-not-eat-this-batch-of-Twistees-Food-Safety-and-Security-Authority-warns-6736295245"
   },
   {
     "uid": "urn:uuid:cd47ab50-563d-5600-83c3-4833f1478758",
@@ -19,19 +33,5 @@
     "titleText": "Public invited to weigh in on review of Malta’s planning policy",
     "mainText": "From MaltaToday: Public invited to weigh in on review of Malta’s planning policy. Government has initiated a review of the planning rules governing residential development, with building design, functionality and compatibility with surrounding streetscapes among its priorities.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146165/public_invited_to_weigh_in_on_review_of_maltas_planning_policy"
-  },
-  {
-    "uid": "urn:uuid:53219b59-57ff-5509-b261-f5add2608a48",
-    "updateDate": "2026-12-04T15:20:00.0Z",
-    "titleText": "First phase of public consultation on the review of DC15 Policy launched",
-    "mainText": "From The Malta Independent: First phase of public consultation on the review of DC15 Policy launched. The Ministry for Infrastructure, Planning and Employment, through the Planning Authority, is launching the first phase of a public consultation on the partial review of the Development Control Design Policy, commonly known as DC15.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/First-phase-of-public-consultation-on-the-review-of-DC15-Policy-launched-6736295244"
-  },
-  {
-    "uid": "urn:uuid:a74c5ddd-bf05-56cc-aa98-83a6324db9a6",
-    "updateDate": "2026-12-04T14:57:00.0Z",
-    "titleText": "Hotels and restaurants association warns against tourism price war",
-    "mainText": "From MaltaToday: Hotels and restaurants association warns against tourism price war. The Malta Hotels and Restaurants Association (MHRA) warned that government’s budget measures risk undermining the tourism industry’s competitiveness and profitability.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146164/hotels_and_restaurants_association_warns_against_tourism_price_war"
   }
 ]
