@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:9e947aef-5ff5-5253-bfe0-1ad13cb42948",
+    "updateDate": "2026-12-04T17:56:00.0Z",
+    "titleText": "Robert Aquilina claims inspector told him police were behind information leak",
+    "mainText": "From Times of Malta: Robert Aquilina claims inspector told him police were behind information leak. Repubblika co-founder to submit sworn statement following police denial",
+    "redirectionUrl": "https://timesofmalta.com/article/robert-aquilina-claims-inspector-told-police-behind-information-leak.1138162"
+  },
+  {
     "uid": "urn:uuid:6d556962-d31d-5911-81f4-be67e57042b2",
     "updateDate": "2026-12-04T16:50:00.0Z",
     "titleText": "Airport cuts emissions from its own operations by 26% in a decade",
@@ -7,11 +14,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/airport-cuts-emissions-operations-26-decade.1138161"
   },
   {
-    "uid": "urn:uuid:846f87bd-476f-5560-92c7-ea0d930069f2",
-    "updateDate": "2026-12-04T16:15:00.0Z",
-    "titleText": "Warning issued over batch of Twistees",
-    "mainText": "From Times of Malta: Warning issued over batch of Twistees. Popular cheesy snack may contain traces of unauthorised and undeclared food colourings",
-    "redirectionUrl": "https://timesofmalta.com/article/warning-issued-batch-twistees.1138158"
+    "uid": "urn:uuid:cd47ab50-563d-5600-83c3-4833f1478758",
+    "updateDate": "2026-12-04T15:32:00.0Z",
+    "titleText": "Public invited to weigh in on review of Malta’s planning policy",
+    "mainText": "From MaltaToday: Public invited to weigh in on review of Malta’s planning policy. Government has initiated a review of the planning rules governing residential development, with building design, functionality and compatibility with surrounding streetscapes among its priorities.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146165/public_invited_to_weigh_in_on_review_of_maltas_planning_policy"
   },
   {
     "uid": "urn:uuid:53219b59-57ff-5509-b261-f5add2608a48",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/First-phase-of-public-consultation-on-the-review-of-DC15-Policy-launched-6736295244"
   },
   {
-    "uid": "urn:uuid:a363d3c8-b375-5673-adcb-4beb97c1b058",
-    "updateDate": "2026-12-04T14:16:00.0Z",
-    "titleText": "Caronte & Tourist wins €7.66 million tender to replace Gozo Channel’s Nikolaos",
-    "mainText": "From The Malta Independent: Caronte & Tourist wins €7.66 million tender to replace Gozo Channel’s Nikolaos. Italian ferry operator Caronte & Tourist has won the tender to lease a fourth vessel for the Gozo Channel fleet, and is set to replace the Nikolaos, the Ministry for Gozo announced Friday.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Caronte-Tourist-wins-7-66-million-tender-to-replace-Gozo-Channel-s-Nikolaos-6736295243"
-  },
-  {
-    "uid": "urn:uuid:e702ee2d-cf14-5156-9144-716ba63d4d35",
-    "updateDate": "2026-12-04T12:52:00.0Z",
-    "titleText": "WATCH | Skipping school to play GTA VI: Equality minister questions effectiveness of online age restrictions",
-    "mainText": "From MaltaToday: WATCH | Skipping school to play GTA VI: Equality minister questions effectiveness of online age restrictions. Children have been skipping school to play Grand Theft Auto VI, according to Equality Minister Rosianne Cutajar, who raised concerns over minors’ access to age-restricted digital content.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146156/skipping_school_to_play_gta_vi_equality_minister_questions_effectiveness_of_online_age_restrictions"
+    "uid": "urn:uuid:a74c5ddd-bf05-56cc-aa98-83a6324db9a6",
+    "updateDate": "2026-12-04T14:57:00.0Z",
+    "titleText": "Hotels and restaurants association warns against tourism price war",
+    "mainText": "From MaltaToday: Hotels and restaurants association warns against tourism price war. The Malta Hotels and Restaurants Association (MHRA) warned that government’s budget measures risk undermining the tourism industry’s competitiveness and profitability.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146164/hotels_and_restaurants_association_warns_against_tourism_price_war"
   }
 ]
