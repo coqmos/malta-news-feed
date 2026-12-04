@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:1d09e1c0-f52b-5fcd-9be2-6d8772678d42",
-    "updateDate": "2026-12-04T10:52:00.0Z",
-    "titleText": "Plans for restaurant in protected Dwejra park spark alarm",
-    "mainText": "From Times of Malta: Plans for restaurant in protected Dwejra park spark alarm. NGO says the application is a 'non-starter'",
-    "redirectionUrl": "https://timesofmalta.com/article/unacceptable-alarm-raised-proposed-restaurant-dwejra.1138113"
+    "uid": "urn:uuid:ef4ebd23-8fb1-53ef-96e3-bc97b0317d2e",
+    "updateDate": "2026-12-04T11:30:00.0Z",
+    "titleText": "Number of Maltese youths allowed to study, work in UK capped at 500",
+    "mainText": "From Times of Malta: Number of Maltese youths allowed to study, work in UK capped at 500. Limit set as part of agreement between the UK and the EU, known as the youth mobility scheme",
+    "redirectionUrl": "https://timesofmalta.com/article/number-maltese-youths-allowed-study-work-uk-capped-500.1138109"
   },
   {
-    "uid": "urn:uuid:6020116c-1881-5833-8ba3-4180feedf7e2",
-    "updateDate": "2026-12-04T10:46:00.0Z",
-    "titleText": "Children are skipping school to play Grand Theft Auto VI, equality minister says",
-    "mainText": "From Times of Malta: Children are skipping school to play Grand Theft Auto VI, equality minister says. Rosianne Cutajar also spoke about EU plans to restrict social media for children",
-    "redirectionUrl": "https://timesofmalta.com/article/children-skipping-school-play-gta-equality-minister-says.1138110"
+    "uid": "urn:uuid:f4199e7f-0c45-5de6-9a2b-1558bbeee7fa",
+    "updateDate": "2026-12-04T11:27:00.0Z",
+    "titleText": "Malta must tap direct EU funds and better use funding mechanisms, MEPs say",
+    "mainText": "From Times of Malta: Malta must tap direct EU funds and better use funding mechanisms, MEPs say. MEPs Peter Agius and Thomas Bajada were taking part in a discussion on the upcoming EU budget",
+    "redirectionUrl": "https://timesofmalta.com/article/malta-tap-direct-eu-funds-better-use-funding-mechanisms-meps-say.1138118"
+  },
+  {
+    "uid": "urn:uuid:1050e0f2-be81-5819-b556-7d5a909a4421",
+    "updateDate": "2026-12-04T10:32:00.0Z",
+    "titleText": "Malta urged to treat marine monitoring as essential national infrastructure",
+    "mainText": "From MaltaToday: Malta urged to treat marine monitoring as essential national infrastructure. Malta needs a permanent national marine observing system and data centre to improve the monitoring and management of its waters, experts said during a meeting held at MCAST last week.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146151/malta_lacks_permanent_system_to_monitor_its_vast_marine_territory"
+  },
+  {
+    "uid": "urn:uuid:a471e01c-085d-5969-ab5d-22a2ed0856b3",
+    "updateDate": "2026-12-04T10:24:00.0Z",
+    "titleText": "Siġġiewi fireworks factory: Explosives expert to enter site on Friday to determine source of blast",
+    "mainText": "From MaltaToday: Siġġiewi fireworks factory: Explosives expert to enter site on Friday to determine source of blast. An explosives expert is set to begin investigating the San Nikola fireworks factory in Siġġiewi on Friday afternoon to determine what caused the blast, sources close to the investigation have told MaltaToday.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146150/siiewi_fireworks_factory_explosives_expert_to_enter_site_on_friday_to_determine_source_of_blast_"
   },
   {
     "uid": "urn:uuid:3e2733a0-5bbf-5289-82cf-8856820ad4c5",
@@ -19,19 +33,5 @@
     "titleText": "Robert Aquilina’s wife appeals to PM Abela to stop ‘political persecution’ of her husband",
     "mainText": "From The Malta Independent: Robert Aquilina’s wife appeals to PM Abela to stop ‘political persecution’ of her husband. Jeanette Aquilina, the wife of activist Robert Aquilina, has appealed to Prime Minister Robert Abela to intervene against what she describes as a campaign of political persecution against her husband, saying that she and their children are also suffering as a result.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Robert-Aquilina-s-wife-appeals-to-PM-Abela-to-stop-political-persecution-of-her-husband-6736295229"
-  },
-  {
-    "uid": "urn:uuid:8aea6672-77ae-5bb6-88ff-985479ef7b41",
-    "updateDate": "2026-12-04T07:57:00.0Z",
-    "titleText": "Call off Gafà, Stagno Navarra, Cuschieri and ONE News over my marriage – Jeanette Aquilina tells PM",
-    "mainText": "From MaltaToday: Call off Gafà, Stagno Navarra, Cuschieri and ONE News over my marriage – Jeanette Aquilina tells PM. Jeanette Aquilina, the wife of activist Robert Aquilina, has appealed to Prime Minister Robert Abela to intervene against what she describes as a campaign of political persecution against her husband, saying she and her children are also suffering as a result.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146145/call_off_gaf_stagno_navarra_cuschieri_and_one_news_over_my_marriage__jeanette_aquilina_tells_pm"
-  },
-  {
-    "uid": "urn:uuid:a1c6edc3-8d2f-5bc3-8613-1207b44a5be4",
-    "updateDate": "2026-12-03T18:47:00.0Z",
-    "titleText": "Seventh edition of ‘Rigal bi Mħabba’ launched, gift collection to begin on 11 December",
-    "mainText": "From The Malta Independent: Seventh edition of ‘Rigal bi Mħabba’ launched, gift collection to begin on 11 December. The seventh edition of the 'Rigal bi Mħabba' initiative has been launched, with the public invited to leave gifts for children facing various challenges in their lives under the Christmas tree in Castille Square between 11 and 21 December.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-03/local-news/Seventh-edition-of-Rigal-bi-Mhabba-launched-gift-collection-to-begin-on-11-December-6736295225"
   }
 ]
