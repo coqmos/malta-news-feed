@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:18067d10-3228-583b-a069-8e342ae140e3",
+    "updateDate": "2026-12-04T20:39:00.0Z",
+    "titleText": "Partly demolished building collapses in Paceville",
+    "mainText": "From Times of Malta: Partly demolished building collapses in Paceville. Rescuers searching site as scaffolding brought down into busy street",
+    "redirectionUrl": "https://timesofmalta.com/article/partly-demolished-building-collapses-paceville.1138166"
+  },
+  {
     "uid": "urn:uuid:82cd1e62-4692-5d80-a259-7b7a2aa5e03a",
     "updateDate": "2026-12-04T19:45:00.0Z",
     "titleText": "Poachers fined for using illegal bird callers in protected Mtaħleb area",
@@ -7,18 +14,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/poachers-fined-using-illegal-bird-callers-protected-mtahleb-area.1138165"
   },
   {
-    "uid": "urn:uuid:afc52142-a75f-5321-a21b-f92df8de5e6b",
+    "uid": "urn:uuid:2986e124-6180-5244-84f9-2911932148b8",
     "updateDate": "2026-12-04T18:40:00.0Z",
-    "titleText": "Controlled explosions at Siggiewi fireworks factory site to take place Saturday",
-    "mainText": "From The Malta Independent: Controlled explosions at Siggiewi fireworks factory site to take place Saturday. The Armed Forces of Malta said Friday that, in coordination with the Inquiring Magistrate, Dr Joe Mifsud, a number of controlled explosions are scheduled to take place at the site of the St Nicholas fireworks factory incident in Siġġiewi on Saturday, 5 December 2026, in the morning.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Controlled-explosions-at-Siggiewi-fireworks-factory-site-to-take-place-Saturday-6736295246"
-  },
-  {
-    "uid": "urn:uuid:f4978c38-2a91-59d1-a437-c0b75ae91d9c",
-    "updateDate": "2026-12-04T18:28:00.0Z",
-    "titleText": "Architects lift directive after agreement on construction regulations",
-    "mainText": "From Times of Malta: Architects lift directive after agreement on construction regulations. Amendments clarify developers’ responsibilities and extend deadline for settling damage claims",
-    "redirectionUrl": "https://timesofmalta.com/article/architects-lift-directive-agreement-construction-regulations.1138163"
+    "titleText": "AFM to carry out controlled explosions at Siġġiewi fireworks factory on Saturday",
+    "mainText": "From MaltaToday: AFM to carry out controlled explosions at Siġġiewi fireworks factory on Saturday. The Armed Forces will be carrying out a number of controlled explosions on the San Nikola fireworks factory in Siġġiewi in an effort to stabilize the site of the blast.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146150/siiewi_fireworks_factory_explosives_expert_to_enter_site_on_friday_to_determine_source_of_blast_1"
   },
   {
     "uid": "urn:uuid:ae2456d0-e0de-54e2-b554-f98a1af000fa",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Do-not-eat-this-batch-of-Twistees-Food-Safety-and-Security-Authority-warns-6736295245"
   },
   {
-    "uid": "urn:uuid:cd47ab50-563d-5600-83c3-4833f1478758",
-    "updateDate": "2026-12-04T15:32:00.0Z",
-    "titleText": "Public invited to weigh in on review of Malta’s planning policy",
-    "mainText": "From MaltaToday: Public invited to weigh in on review of Malta’s planning policy. Government has initiated a review of the planning rules governing residential development, with building design, functionality and compatibility with surrounding streetscapes among its priorities.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146165/public_invited_to_weigh_in_on_review_of_maltas_planning_policy"
+    "uid": "urn:uuid:1ba8f1bf-f2f7-53b4-8439-0681131d12f8",
+    "updateDate": "2026-12-04T16:12:00.0Z",
+    "titleText": "Twistees batch recalled over Sunset Yellow and undeclared tartrazine",
+    "mainText": "From MaltaToday: Twistees batch recalled over Sunset Yellow and undeclared tartrazine. A batch of cheesy flavoured Twistees was recalled by the Food Safety and Security Authority after being found to contain the yellow food colouring Sunset Yellow and traces of tartrazine.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146167/twistees_batch_recalled_over_sunset_yellow_and_undeclared_tartrazine"
   }
 ]
