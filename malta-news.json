@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:ef4ebd23-8fb1-53ef-96e3-bc97b0317d2e",
-    "updateDate": "2026-12-04T11:30:00.0Z",
-    "titleText": "Number of Maltese youths allowed to study, work in UK capped at 500",
-    "mainText": "From Times of Malta: Number of Maltese youths allowed to study, work in UK capped at 500. Limit set as part of agreement between the UK and the EU, known as the youth mobility scheme",
-    "redirectionUrl": "https://timesofmalta.com/article/number-maltese-youths-allowed-study-work-uk-capped-500.1138109"
+    "uid": "urn:uuid:39101e3a-248f-5420-8bc0-650cbe7b0d3b",
+    "updateDate": "2026-12-04T13:01:00.0Z",
+    "titleText": "Israeli-owned cruise liner greeted by pro-Palestine protesters",
+    "mainText": "From Times of Malta: Israeli-owned cruise liner greeted by pro-Palestine protesters. Protesters call on the Maltese government to cut all trade and economic ties with Israel",
+    "redirectionUrl": "https://timesofmalta.com/article/israeliowned-cruise-liner-greeted-propalestine-protesters.1138123"
   },
   {
-    "uid": "urn:uuid:f4199e7f-0c45-5de6-9a2b-1558bbeee7fa",
-    "updateDate": "2026-12-04T11:27:00.0Z",
-    "titleText": "Malta must tap direct EU funds and better use funding mechanisms, MEPs say",
-    "mainText": "From Times of Malta: Malta must tap direct EU funds and better use funding mechanisms, MEPs say. MEPs Peter Agius and Thomas Bajada were taking part in a discussion on the upcoming EU budget",
-    "redirectionUrl": "https://timesofmalta.com/article/malta-tap-direct-eu-funds-better-use-funding-mechanisms-meps-say.1138118"
+    "uid": "urn:uuid:ab1c6e59-653d-5560-bf50-a4053f80f533",
+    "updateDate": "2026-12-04T12:55:00.0Z",
+    "titleText": "Ex-orchestra CEO appeals jail decision over harassment cover-up",
+    "mainText": "From Times of Malta: Ex-orchestra CEO appeals jail decision over harassment cover-up. Sigmund Mifsud had been jailed for six months",
+    "redirectionUrl": "https://timesofmalta.com/article/exorchestra-ceo-appeals-jail-decision-harassment-coverup.1138122"
+  },
+  {
+    "uid": "urn:uuid:8f13f555-6064-57cb-aa62-7869ffc2d707",
+    "updateDate": "2026-12-04T12:21:00.0Z",
+    "titleText": "Malta could secure up to €600 million in EU funding for national metro, Peter Agius says",
+    "mainText": "From The Malta Independent: Malta could secure up to €600 million in EU funding for national metro, Peter Agius says. Malta could bid for up to €600 million in direct European Union funding to help finance a national metro project, following amendments secured by MEP Peter Agius to the proposed Connecting Europe Facility (CEF) regulation.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Malta-could-secure-up-to-600-million-in-EU-funding-for-national-metro-Peter-Agius-says-6736295237"
+  },
+  {
+    "uid": "urn:uuid:e2201a4a-546a-5fc4-a65a-7b0c88655c60",
+    "updateDate": "2026-12-04T11:50:00.0Z",
+    "titleText": "Borg calls for dedicated maritime authority and national strategy",
+    "mainText": "From The Malta Independent: Borg calls for dedicated maritime authority and national strategy. Opposition leader Alex Borg has pledged to re-establish a Malta Maritime Authority, separate from Transport Malta, to give the maritime industry a dedicated regulatory body and a clear point of accountability.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Borg-calls-for-dedicated-maritime-authority-and-national-strategy-6736295236"
   },
   {
     "uid": "urn:uuid:1050e0f2-be81-5819-b556-7d5a909a4421",
@@ -19,19 +33,5 @@
     "titleText": "Malta urged to treat marine monitoring as essential national infrastructure",
     "mainText": "From MaltaToday: Malta urged to treat marine monitoring as essential national infrastructure. Malta needs a permanent national marine observing system and data centre to improve the monitoring and management of its waters, experts said during a meeting held at MCAST last week.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146151/malta_lacks_permanent_system_to_monitor_its_vast_marine_territory"
-  },
-  {
-    "uid": "urn:uuid:a471e01c-085d-5969-ab5d-22a2ed0856b3",
-    "updateDate": "2026-12-04T10:24:00.0Z",
-    "titleText": "Siġġiewi fireworks factory: Explosives expert to enter site on Friday to determine source of blast",
-    "mainText": "From MaltaToday: Siġġiewi fireworks factory: Explosives expert to enter site on Friday to determine source of blast. An explosives expert is set to begin investigating the San Nikola fireworks factory in Siġġiewi on Friday afternoon to determine what caused the blast, sources close to the investigation have told MaltaToday.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146150/siiewi_fireworks_factory_explosives_expert_to_enter_site_on_friday_to_determine_source_of_blast_"
-  },
-  {
-    "uid": "urn:uuid:3e2733a0-5bbf-5289-82cf-8856820ad4c5",
-    "updateDate": "2026-12-04T09:01:00.0Z",
-    "titleText": "Robert Aquilina’s wife appeals to PM Abela to stop ‘political persecution’ of her husband",
-    "mainText": "From The Malta Independent: Robert Aquilina’s wife appeals to PM Abela to stop ‘political persecution’ of her husband. Jeanette Aquilina, the wife of activist Robert Aquilina, has appealed to Prime Minister Robert Abela to intervene against what she describes as a campaign of political persecution against her husband, saying that she and their children are also suffering as a result.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Robert-Aquilina-s-wife-appeals-to-PM-Abela-to-stop-political-persecution-of-her-husband-6736295229"
   }
 ]
