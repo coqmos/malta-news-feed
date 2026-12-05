@@ -1,17 +1,24 @@
 [
   {
-    "uid": "urn:uuid:18067d10-3228-583b-a069-8e342ae140e3",
-    "updateDate": "2026-12-04T20:39:00.0Z",
-    "titleText": "Partly demolished building collapses in Paceville",
-    "mainText": "From Times of Malta: Partly demolished building collapses in Paceville. No one was injured as scaffolding brought down into busy street; hotel residents evacuated",
-    "redirectionUrl": "https://timesofmalta.com/article/partly-demolished-building-collapses-paceville.1138166"
+    "uid": "urn:uuid:371418c6-20a9-5b98-9c5d-358d24a9e6ec",
+    "updateDate": "2026-12-05T05:00:00.0Z",
+    "titleText": "What it’s like aboard the €1 billion cruise ship bound for Malta",
+    "mainText": "From Times of Malta: What it’s like aboard the €1 billion cruise ship bound for Malta. A first look inside the MSC World Asia, ahead of its maiden voyage",
+    "redirectionUrl": "https://timesofmalta.com/article/life-aboard-world-tenthlargest-cruise-ship-bound-malta.1138126"
   },
   {
-    "uid": "urn:uuid:82cd1e62-4692-5d80-a259-7b7a2aa5e03a",
-    "updateDate": "2026-12-04T19:45:00.0Z",
-    "titleText": "Poachers fined for using illegal bird callers in protected Mtaħleb area",
-    "mainText": "From Times of Malta: Poachers fined for using illegal bird callers in protected Mtaħleb area. Rangers warn electronic callers are being used day and night and appeal for public assistance",
-    "redirectionUrl": "https://timesofmalta.com/article/poachers-fined-using-illegal-bird-callers-protected-mtahleb-area.1138165"
+    "uid": "urn:uuid:4b4c480d-8031-57fd-bed6-34fdf6609215",
+    "updateDate": "2026-12-05T05:00:00.0Z",
+    "titleText": "From artisan gifts to festive lights: A guide to Malta's Christmas markets",
+    "mainText": "From Times of Malta: From artisan gifts to festive lights: A guide to Malta's Christmas markets. A go-to list of the festive events happening throughout the month",
+    "redirectionUrl": "https://timesofmalta.com/article/artisan-gifts-festive-lights-guide-malta-christmas-markets.1138159"
+  },
+  {
+    "uid": "urn:uuid:7e671ee4-1e41-5a78-910b-9c4689bd9d20",
+    "updateDate": "2026-12-05T03:45:00.0Z",
+    "titleText": "No injuries reported as partly demolished building, scaffolding collapses in St Julian's",
+    "mainText": "From The Malta Independent: No injuries reported as partly demolished building, scaffolding collapses in St Julian's. No one was injured after scaffolding attached to a building undergoing demolition collapsed on Triq San Ġorġ in St Julian's late on Friday evening.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-05/local-news/No-injuries-reported-as-partly-demolished-building-scaffolding-collapses-in-St-Julian-s-6736295247"
   },
   {
     "uid": "urn:uuid:2986e124-6180-5244-84f9-2911932148b8",
@@ -26,12 +33,5 @@
     "titleText": "Do not eat this batch of Twistees, Food Safety and Security Authority warns",
     "mainText": "From The Malta Independent: Do not eat this batch of Twistees, Food Safety and Security Authority warns. The Food Safety and Security Authority has issued a public warning advising consumers not to eat a batch of Twistees after official testing found potentially unauthorised and undeclared food colourings.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Do-not-eat-this-batch-of-Twistees-Food-Safety-and-Security-Authority-warns-6736295245"
-  },
-  {
-    "uid": "urn:uuid:1ba8f1bf-f2f7-53b4-8439-0681131d12f8",
-    "updateDate": "2026-12-04T16:12:00.0Z",
-    "titleText": "Twistees batch recalled over Sunset Yellow and undeclared tartrazine",
-    "mainText": "From MaltaToday: Twistees batch recalled over Sunset Yellow and undeclared tartrazine. A batch of cheesy flavoured Twistees was recalled by the Food Safety and Security Authority after being found to contain the yellow food colouring Sunset Yellow and traces of tartrazine.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146167/twistees_batch_recalled_over_sunset_yellow_and_undeclared_tartrazine"
   }
 ]
