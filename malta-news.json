@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:bdcd6d74-55b4-5777-b10d-4c82ca1c0020",
+    "updateDate": "2026-12-05T08:41:00.0Z",
+    "titleText": "Momentum calls for urgent review of Malta's fire and industrial safety measures",
+    "mainText": "From The Malta Independent: Momentum calls for urgent review of Malta's fire and industrial safety measures. Momdenmtum has called for an urgent review of Malta's fire and industrial safety measures following a series of incidents experienced this year.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-05/local-news/Momentum-calls-for-urgent-review-of-Malta-s-fire-and-industrial-safety-measures-6736295266"
+  },
+  {
+    "uid": "urn:uuid:ffa50c8f-19ff-501f-b96c-1f82c7c3157a",
+    "updateDate": "2026-12-05T08:38:00.0Z",
+    "titleText": "Eco-tax serves the tourism industry instead of local communities, ADPD says",
+    "mainText": "From The Malta Independent: Eco-tax serves the tourism industry instead of local communities, ADPD says. The serious conflict of interest involving the Malta Hotels and Restaurants Association is shameful with regard to its involvement in the collection of eco-tax, the ADPD-Green Party said in a statement Saturday as it published the agreement the MHRA reached with the government.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-05/local-news/Eco-tax-serves-the-tourism-industry-instead-of-local-communities-ADPD-says-6736295265"
+  },
+  {
     "uid": "urn:uuid:d4dec693-df8f-5893-b82f-fa2b0baf61aa",
     "updateDate": "2026-12-05T08:34:00.0Z",
     "titleText": "ADPD publishes MHRA-MTA tourist eco-tax deal",
@@ -7,11 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/adpd-publishes-mhramta-tourist-ecotax-deal.1138172"
   },
   {
-    "uid": "urn:uuid:92427ad8-68cb-52e9-8aac-0cd657c0ed6f",
-    "updateDate": "2026-12-05T08:29:00.0Z",
-    "titleText": "Twelve NGOs demand outright refusal of Dwejra restaurant plan",
-    "mainText": "From Times of Malta: Twelve NGOs demand outright refusal of Dwejra restaurant plan. Coalition says proposal to convert Gozo building is 'non-starter' in protected Core Zone, flags planned Enemalta substation",
-    "redirectionUrl": "https://timesofmalta.com/article/twelve-ngos-demand-outright-refusal-dwejra-restaurant-plan.1138171"
+    "uid": "urn:uuid:0a1f7893-37e6-5ac4-87a9-2f92b93fcb50",
+    "updateDate": "2026-12-05T07:19:00.0Z",
+    "titleText": "Watch: Children witness hunters shoot protected Shelduck",
+    "mainText": "From Times of Malta: Watch: Children witness hunters shoot protected Shelduck. Conservation NGO urges Prime Minister not to soften penalties for illegal hunting",
+    "redirectionUrl": "https://timesofmalta.com/article/children-witness-hunters-shoot-protected-shelduck-birdlife-malta-says.1138170"
   },
   {
     "uid": "urn:uuid:7ac7dde5-22dd-5e3e-98d9-d25709e3171a",
@@ -19,19 +33,5 @@
     "titleText": "Robert Aquilina challenges police denial, claims inspector confirmed internal leak",
     "mainText": "From MaltaToday: Robert Aquilina challenges police denial, claims inspector confirmed internal leak. Activist Robert Aquilina accused the Police Force of covering up an illicit leak from within its own ranks, claiming that an investigating inspector had privately confirmed the source of the leak despite the force’s public denial on Friday.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146171/robert_aquilina_challenges_police_denial_claims_inspector_confirmed_internal_leak"
-  },
-  {
-    "uid": "urn:uuid:7e671ee4-1e41-5a78-910b-9c4689bd9d20",
-    "updateDate": "2026-12-05T03:45:00.0Z",
-    "titleText": "No injuries reported as partly demolished building, scaffolding collapses in St Julian's",
-    "mainText": "From The Malta Independent: No injuries reported as partly demolished building, scaffolding collapses in St Julian's. No one was injured after scaffolding attached to a building undergoing demolition collapsed on Triq San Ġorġ in St Julian's late on Friday evening.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-05/local-news/No-injuries-reported-as-partly-demolished-building-scaffolding-collapses-in-St-Julian-s-6736295247"
-  },
-  {
-    "uid": "urn:uuid:2986e124-6180-5244-84f9-2911932148b8",
-    "updateDate": "2026-12-04T18:40:00.0Z",
-    "titleText": "AFM to carry out controlled explosions at Siġġiewi fireworks factory on Saturday",
-    "mainText": "From MaltaToday: AFM to carry out controlled explosions at Siġġiewi fireworks factory on Saturday. The Armed Forces will be carrying out a number of controlled explosions on the San Nikola fireworks factory in Siġġiewi in an effort to stabilize the site of the blast.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146150/siiewi_fireworks_factory_explosives_expert_to_enter_site_on_friday_to_determine_source_of_blast_1"
   }
 ]
