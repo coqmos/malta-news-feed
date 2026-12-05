@@ -1,17 +1,24 @@
 [
   {
-    "uid": "urn:uuid:9a4d4d77-54fb-5173-8ca2-ff0d7392e2a3",
-    "updateDate": "2026-12-05T05:00:00.0Z",
-    "titleText": "Donia’s 40km challenge for mental health",
-    "mainText": "From Times of Malta: Donia’s 40km challenge for mental health. Turning a birthday milestone into a journey with purpose",
-    "redirectionUrl": "https://timesofmalta.com/article/donia-40km-challenge-mental-health.1138160"
+    "uid": "urn:uuid:dbde685e-69a3-5361-9680-e5231af800cc",
+    "updateDate": "2026-12-05T06:59:00.0Z",
+    "titleText": "Teenager grievously injured after Range Rover crashes into barriers in Marsa",
+    "mainText": "From Times of Malta: Teenager grievously injured after Range Rover crashes into barriers in Marsa. Police investigating after driver, 19, taken to Mater Dei",
+    "redirectionUrl": "https://timesofmalta.com/article/teenager-grievously-injured-range-rover-crashes-barriers-marsa.1138169"
   },
   {
-    "uid": "urn:uuid:4b4c480d-8031-57fd-bed6-34fdf6609215",
-    "updateDate": "2026-12-05T05:00:00.0Z",
-    "titleText": "From artisan gifts to festive lights: A guide to Malta's Christmas markets",
-    "mainText": "From Times of Malta: From artisan gifts to festive lights: A guide to Malta's Christmas markets. A go-to list of the festive events happening throughout the month",
-    "redirectionUrl": "https://timesofmalta.com/article/artisan-gifts-festive-lights-guide-malta-christmas-markets.1138159"
+    "uid": "urn:uuid:32301d0d-8bef-5c68-b0d4-4c591ee04d87",
+    "updateDate": "2026-12-05T06:39:00.0Z",
+    "titleText": "Watch: Footage shows immediate aftermath of Paceville building collapse",
+    "mainText": "From Times of Malta: Watch: Footage shows immediate aftermath of Paceville building collapse. Dust, rubble and fallen scaffolding cover St George's Street following Friday night's collapse",
+    "redirectionUrl": "https://timesofmalta.com/article/watch-footage-shows-immediate-aftermath-paceville-building-collapse.1138168"
+  },
+  {
+    "uid": "urn:uuid:3d74a25b-362d-5932-b116-d5aff63be0ec",
+    "updateDate": "2026-12-05T03:51:00.0Z",
+    "titleText": "Robert Aquilina claims police inspector confirmed leak originated within force",
+    "mainText": "From The Malta Independent: Robert Aquilina claims police inspector confirmed leak originated within force. Activist Robert Aquilina has challenged the Police Force's denial that information relating to his case was leaked from within its ranks, claiming that an investigating inspector had privately confirmed that the primary source of the leak was inside the force.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-05/local-news/Robert-Aquilina-claims-police-inspector-confirmed-leak-originated-within-force-6736295248"
   },
   {
     "uid": "urn:uuid:7e671ee4-1e41-5a78-910b-9c4689bd9d20",
@@ -26,12 +33,5 @@
     "titleText": "AFM to carry out controlled explosions at Siġġiewi fireworks factory on Saturday",
     "mainText": "From MaltaToday: AFM to carry out controlled explosions at Siġġiewi fireworks factory on Saturday. The Armed Forces will be carrying out a number of controlled explosions on the San Nikola fireworks factory in Siġġiewi in an effort to stabilize the site of the blast.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146150/siiewi_fireworks_factory_explosives_expert_to_enter_site_on_friday_to_determine_source_of_blast_1"
-  },
-  {
-    "uid": "urn:uuid:ae2456d0-e0de-54e2-b554-f98a1af000fa",
-    "updateDate": "2026-12-04T16:24:00.0Z",
-    "titleText": "Do not eat this batch of Twistees, Food Safety and Security Authority warns",
-    "mainText": "From The Malta Independent: Do not eat this batch of Twistees, Food Safety and Security Authority warns. The Food Safety and Security Authority has issued a public warning advising consumers not to eat a batch of Twistees after official testing found potentially unauthorised and undeclared food colourings.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-04/local-news/Do-not-eat-this-batch-of-Twistees-Food-Safety-and-Security-Authority-warns-6736295245"
   }
 ]
