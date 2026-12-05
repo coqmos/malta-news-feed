@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:622d29ea-356b-5da6-a74b-7d95061e2284",
+    "updateDate": "2026-12-05T17:51:00.0Z",
+    "titleText": "BCA halts works at all sites involving those behind collapsed Paceville building",
+    "mainText": "From Times of Malta: BCA halts works at all sites involving those behind collapsed Paceville building. Site sealed with concrete blocks and road reopened 24 hours after incident",
+    "redirectionUrl": "https://timesofmalta.com/article/bca-halts-works-sites-involving-behind-collapsed-paceville-building.1138196"
+  },
+  {
     "uid": "urn:uuid:afba75b4-e5e0-51d5-9187-abb8cc99e810",
     "updateDate": "2026-12-05T16:33:00.0Z",
     "titleText": "Disability NGO, veteran broadcaster honoured with Premju Mons. Mikiel Azzopardi",
     "mainText": "From Times of Malta: Disability NGO, veteran broadcaster honoured with Premju Mons. Mikiel Azzopardi. S.T.A.N.D. and Victor Formosa recognised for their contributions to the disability sector",
     "redirectionUrl": "https://timesofmalta.com/article/disability-ngo-veteran-broadcaster-premju-mons-mikiel-azzopardi.1138195"
-  },
-  {
-    "uid": "urn:uuid:58df2d8e-97c6-52a5-9b7a-794c423a8e0a",
-    "updateDate": "2026-12-05T16:12:00.0Z",
-    "titleText": "Volunteering centres record more than 2,000 bookings in 2026",
-    "mainText": "From Times of Malta: Volunteering centres record more than 2,000 bookings in 2026. Xewkija centre proves most popular as bookings surpass last year’s total",
-    "redirectionUrl": "https://timesofmalta.com/article/volunteering-centres-record-2000-bookings-2026.1138194"
   },
   {
     "uid": "urn:uuid:5f7edd85-7e69-5ea8-9dd6-980641a37e90",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-05/local-news/PN-hopes-arrival-of-new-Gozo-ferry-will-bring-tangible-improvements-6736295269"
   },
   {
-    "uid": "urn:uuid:bc8d6572-25b2-5644-bbb8-d96e4a397315",
-    "updateDate": "2026-12-05T09:03:00.0Z",
-    "titleText": "ADPD accuses MHRA of conflict of interest over eco-tax collection",
-    "mainText": "From MaltaToday: ADPD accuses MHRA of conflict of interest over eco-tax collection. The Malta Hotels and Restaurants Association (MHRA) will collect the eco-contribution not only from its own members but also from competing businesses, including operators renting out properties for short stays.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146177/adpd_accuses_mhra_of_conflict_of_interest_over_ecotax_collection"
+    "uid": "urn:uuid:3753c4fa-16e9-5ffc-95ef-2bbc10c617c9",
+    "updateDate": "2026-12-05T12:12:00.0Z",
+    "titleText": "Momentum calls for tougher safety oversight and compulsory insurance following series of fires and explosions",
+    "mainText": "From MaltaToday: Momentum calls for tougher safety oversight and compulsory insurance following series of fires and explosions. Momentum has raised concerns over a series of major fires and explosions at high-risk industrial facilities, waste-management sites and fireworks factories across Malta, calling for stronger regulatory oversight, more effective enforcement and compulsory third-party liability insurance for…",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146188/momentum_calls_for_tougher_safety_oversight_and_compulsory_insurance_following_series_of_fires_and_explosions"
   }
 ]
