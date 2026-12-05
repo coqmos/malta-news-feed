@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:21da7cfb-8606-57b8-8c7a-a8b8e4f02777",
+    "updateDate": "2026-12-05T15:02:00.0Z",
+    "titleText": "PN welcomes Nikolaos replacement but calls for long-term ferry strategy",
+    "mainText": "From Times of Malta: PN welcomes Nikolaos replacement but calls for long-term ferry strategy. Party questions when new Gozo Channel ferries will be delivered and calls for improved accessibility",
+    "redirectionUrl": "https://timesofmalta.com/article/pn-welcomes-nikolaos-replacement-calls-longterm-ferry-strategy.1138190"
+  },
+  {
     "uid": "urn:uuid:afc52142-a75f-5321-a21b-f92df8de5e6b",
     "updateDate": "2026-12-05T13:46:00.0Z",
     "titleText": "Controlled explosions at Siggiewi fireworks factory site to take place Saturday",
@@ -14,13 +21,6 @@
     "redirectionUrl": "https://timesofmalta.com/article/standard-working-day-film-crew-based-101-2027.1138186"
   },
   {
-    "uid": "urn:uuid:c3f8e699-c575-5f27-95df-17b343093031",
-    "updateDate": "2026-12-05T12:27:00.0Z",
-    "titleText": "Man wanted in connection with court case",
-    "mainText": "From Times of Malta: Man wanted in connection with court case. Police asking the public to help trace Juan Carlos Vieira Peixoto",
-    "redirectionUrl": "https://timesofmalta.com/article/man-wanted-connection-court-case.1138185"
-  },
-  {
     "uid": "urn:uuid:f98c878c-c0ed-546a-9556-c1b1cac931c4",
     "updateDate": "2026-12-05T10:41:00.0Z",
     "titleText": "ADPD says Caruana’s report exposes Labour’s economic model of exploitation and speculation",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-05/local-news/ADPD-says-Caruana-s-report-exposes-Labour-s-economic-model-of-exploitation-and-speculation-6736295267"
   },
   {
-    "uid": "urn:uuid:bcc7e67f-c7ae-5e7f-b8dc-ac630514fa52",
-    "updateDate": "2026-12-05T08:27:00.0Z",
-    "titleText": "Bedingfield insists no information was leaked in Aquilina case, says investigation backs his claims",
-    "mainText": "From MaltaToday: Bedingfield insists no information was leaked in Aquilina case, says investigation backs his claims. Home Affairs Minister Glenn Bedingfield has said he has investigation conclusions to believe that no information was leaked in the case involving notary Robert Aquilina and his wife, dismissing the allegations as untrue.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146175/bedingfield_insists_no_information_was_leaked_in_aquilina_case_says_investigation_backs_his_claims"
+    "uid": "urn:uuid:bc8d6572-25b2-5644-bbb8-d96e4a397315",
+    "updateDate": "2026-12-05T09:03:00.0Z",
+    "titleText": "ADPD accuses MHRA of conflict of interest over eco-tax collection",
+    "mainText": "From MaltaToday: ADPD accuses MHRA of conflict of interest over eco-tax collection. The Malta Hotels and Restaurants Association (MHRA) will collect the eco-contribution not only from its own members but also from competing businesses, including operators renting out properties for short stays.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146177/adpd_accuses_mhra_of_conflict_of_interest_over_ecotax_collection"
   }
 ]
