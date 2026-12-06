@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:1286750e-aa25-51ee-beb8-39efb156b90c",
+    "updateDate": "2026-12-06T08:29:00.0Z",
+    "titleText": "Momentum backs calls for justice reform after Chantelle Chetcuti murder case",
+    "mainText": "From Times of Malta: Momentum backs calls for justice reform after Chantelle Chetcuti murder case. Party says victims’ families should have a voice in plea bargaining and sentencing proceedings",
+    "redirectionUrl": "https://timesofmalta.com/article/momentum-backs-calls-justice-reform-chantelle-chetcuti-murder-case.1138203"
+  },
+  {
     "uid": "urn:uuid:2e57226f-1e93-5b12-a88a-da60edfb1355",
     "updateDate": "2026-12-06T06:30:00.0Z",
     "titleText": "'People are renting half a bed': Migrants Commission raises concern over workers' living conditions",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/lawyer-disputes-prison-records-yorgen-fenech-visit-switching-sides.1138193"
   },
   {
-    "uid": "urn:uuid:760922c0-5742-55d3-9bff-7a97fd314ab3",
-    "updateDate": "2026-12-06T05:30:00.0Z",
-    "titleText": "‘Who will give a home to these people?’: Swatar blast leaves 16 in limbo",
-    "mainText": "From Times of Malta: ‘Who will give a home to these people?’: Swatar blast leaves 16 in limbo. Investigators uncover illegal kitchen in building’s basement but source of suspected gas leak remains unclear",
-    "redirectionUrl": "https://timesofmalta.com/article/who-give-home-people-swatar-blast-leaves-16-limbo.1138199"
-  },
-  {
-    "uid": "urn:uuid:426acab7-055e-5f14-8077-0554b31644c2",
-    "updateDate": "2026-12-05T16:58:00.0Z",
-    "titleText": "Chantelle Chetcuti’s sister calls for legal reforms after 40-year murder sentence in letter to PM",
-    "mainText": "From MaltaToday: Chantelle Chetcuti’s sister calls for legal reforms after 40-year murder sentence in letter to PM. The sister of murdered woman Chantelle Chetcuti appealed to Prime Minister Robert Abela to consider changes to Malta’s laws governing voluntary homicide cases, following the sentencing of her sister’s killer to 40 years in prison.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146206/chantelle_chetcutis_sister_calls_for_legal_reforms_after_40year_murder_sentence"
+    "uid": "urn:uuid:7e445727-167c-5729-8ce0-3634b3d0b246",
+    "updateDate": "2026-12-06T05:15:00.0Z",
+    "titleText": "Brussels probing government’s TCN budget measures",
+    "mainText": "From MaltaToday: Brussels probing government’s TCN budget measures. The European Commission is probing Malta’s budget measures targeting third country nationals amid doubts over their conformity with the Single Permit Directive. Non-EU foreigners, who are not long-term residents, will no longer benefit from free public transport and childcare services from January.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146181/brussels_probing_governments_tcn_budget_measures_"
   }
 ]
