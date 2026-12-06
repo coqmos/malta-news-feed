@@ -1,10 +1,24 @@
 [
   {
-    "uid": "urn:uuid:760922c0-5742-55d3-9bff-7a97fd314ab3",
-    "updateDate": "2026-12-06T05:30:00.0Z",
-    "titleText": "‘Who will give a home to these people?’: Swatar blast leaves 16 in limbo",
-    "mainText": "From Times of Malta: ‘Who will give a home to these people?’: Swatar blast leaves 16 in limbo. Investigators uncover illegal kitchen in building’s basement but source of suspected gas leak remains unclear",
-    "redirectionUrl": "https://timesofmalta.com/article/who-give-home-people-swatar-blast-leaves-16-limbo.1138199"
+    "uid": "urn:uuid:2e57226f-1e93-5b12-a88a-da60edfb1355",
+    "updateDate": "2026-12-06T06:30:00.0Z",
+    "titleText": "'People are renting half a bed': Migrants Commission raises concern over workers' living conditions",
+    "mainText": "From The Malta Independent: 'People are renting half a bed': Migrants Commission raises concern over workers' living conditions. Malta's soaring rental costs are increasingly forcing migrants to live in overcrowded and inadequate accommodations, director of the Migrants Commission Fr Jesmond Schembri has said.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-06/local-news/People-are-renting-half-a-bed-Migrants-Commission-raises-concern-over-workers-living-conditions-6736295261"
+  },
+  {
+    "uid": "urn:uuid:40b58eab-bbb7-523f-943e-049733be89fd",
+    "updateDate": "2026-12-06T06:08:00.0Z",
+    "titleText": "Pharmacies open today 9am to 12pm & 4 to 7pm",
+    "mainText": "From The Malta Independent: Pharmacies open today 9am to 12pm & 4 to 7pm. Valletta Chemimart Pharmacy, 20/21, Triq ir-Repubblika; Ħamrun Fra Diego Dispensary, 94, Triq Villambrosa; Żebbuġ Brown's Pharmacy, 47, Vjal il-Ħelsien; Birkirkara Honest Pharmacy, 5B-71, Triq Brared; San Ġwann Lourdes Pharmacy, Triq in-Naxxar; Pembroke San Giorgio Pharmacy, Triq Manwel Buhagiar…",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-06/local-news/Pharmacies-open-today-9am-to-12pm-4-to-7pm-6736295260"
+  },
+  {
+    "uid": "urn:uuid:d9b708f3-b4be-5f44-81d6-24e4629095f3",
+    "updateDate": "2026-12-06T06:00:00.0Z",
+    "titleText": "Lawyer disputes prison records of Yorgen Fenech visit before switching sides",
+    "mainText": "From Times of Malta: Lawyer disputes prison records of Yorgen Fenech visit before switching sides. Court documents indicate lawyer Charles Mercieca visited Fenech before resigning from AG Office",
+    "redirectionUrl": "https://timesofmalta.com/article/lawyer-disputes-prison-records-yorgen-fenech-visit-switching-sides.1138193"
   },
   {
     "uid": "urn:uuid:00c8fae4-f11c-557e-9e0e-d49688cb074c",
@@ -19,19 +33,5 @@
     "titleText": "Chantelle Chetcuti’s sister calls for legal reforms after 40-year murder sentence in letter to PM",
     "mainText": "From MaltaToday: Chantelle Chetcuti’s sister calls for legal reforms after 40-year murder sentence in letter to PM. The sister of murdered woman Chantelle Chetcuti appealed to Prime Minister Robert Abela to consider changes to Malta’s laws governing voluntary homicide cases, following the sentencing of her sister’s killer to 40 years in prison.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146206/chantelle_chetcutis_sister_calls_for_legal_reforms_after_40year_murder_sentence"
-  },
-  {
-    "uid": "urn:uuid:5f7edd85-7e69-5ea8-9dd6-980641a37e90",
-    "updateDate": "2026-12-05T14:33:00.0Z",
-    "titleText": "MCVS volunteer centres booked over 2,000 times in 2026",
-    "mainText": "From The Malta Independent: MCVS volunteer centres booked over 2,000 times in 2026. Volunteer centres operated by the Malta Council for the Voluntary Sector (MCVS) have been booked 2,015 times between the start of 2026 and early November, already surpassing the 1,897 bookings recorded throughout the entire year of 2025.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-05/local-news/MCVS-volunteer-centres-booked-over-2-000-times-in-2026-6736295270"
-  },
-  {
-    "uid": "urn:uuid:e7eac6e1-76bd-5995-86a0-2af529ff5660",
-    "updateDate": "2026-12-05T13:26:00.0Z",
-    "titleText": "Nationalist Party welcomes withdrawal of MV Nikolaos from Gozo ferry service",
-    "mainText": "From MaltaToday: Nationalist Party welcomes withdrawal of MV Nikolaos from Gozo ferry service. The Nationalist Party has welcomed the decision to withdraw the MV Nikolaos from the Gozo Channel ferry service, saying it hopes the arrival of a replacement vessel will bring tangible improvements for passengers.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146204/nationalist_party_welcomes_withdrawal_of_mv_nikolaos_from_gozo_ferry_service"
   }
 ]
