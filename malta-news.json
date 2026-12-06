@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:b7a2cad4-1b02-526c-a784-6f004c123b1a",
+    "updateDate": "2026-12-06T15:55:00.0Z",
+    "titleText": "A pedestrian and motorcyclist grievously injured in two traffic accidents",
+    "mainText": "From Times of Malta: A pedestrian and motorcyclist grievously injured in two traffic accidents. The accidents happened in Marsascala and Naxxar",
+    "redirectionUrl": "https://timesofmalta.com/article/pedestrian-motorcyclist-grievously-injured-two-traffic-accidents.1138215"
+  },
+  {
     "uid": "urn:uuid:345fac8c-9c32-56b6-ad4a-4857b9d1eca0",
     "updateDate": "2026-12-06T12:29:00.0Z",
     "titleText": "PN’s Ħal Safi club to be renamed after Pietru Pawl Busuttil",
@@ -12,13 +19,6 @@
     "titleText": "Abela accuses PN of trying to scare off foreign investment",
     "mainText": "From The Malta Independent: Abela accuses PN of trying to scare off foreign investment. Prime Minister Robert Abela accused the Nationalist Party and its Shadow Finance Minister Adrian Delia in particular of attempting to scare foreign investment off from the country.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-06/local-news/Abela-accuses-PN-of-trying-to-scare-off-foreign-investment-6736295285"
-  },
-  {
-    "uid": "urn:uuid:e6a144b3-45c8-57da-a6c9-f47b01471a09",
-    "updateDate": "2026-12-06T11:29:00.0Z",
-    "titleText": "Delia trying to scare off foreign investors by questioning incentives - PM",
-    "mainText": "From Times of Malta: Delia trying to scare off foreign investors by questioning incentives - PM. PM says it is not in the national interest for information about fiscal incentives to be given to Delia",
-    "redirectionUrl": "https://timesofmalta.com/article/delia-trying-scare-off-foreign-investors-questioning-incentives-pm.1138207"
   },
   {
     "uid": "urn:uuid:060b822b-2158-5c0c-aa1e-9e0ee900d5b4",
