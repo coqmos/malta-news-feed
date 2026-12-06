@@ -1,10 +1,17 @@
 [
   {
-    "uid": "urn:uuid:619975ad-824b-5626-81d2-c0b9462047a8",
-    "updateDate": "2026-12-06T09:25:00.0Z",
-    "titleText": "Resident says he reported Paceville demolition site to authorities weeks ago",
-    "mainText": "From Times of Malta: Resident says he reported Paceville demolition site to authorities weeks ago. Partly demolished building collapsed onto St George's Street on Friday night; no one was hurt",
-    "redirectionUrl": "https://timesofmalta.com/article/resident-says-reported-paceville-site-authorities-weeks-ago.1138204"
+    "uid": "urn:uuid:345fac8c-9c32-56b6-ad4a-4857b9d1eca0",
+    "updateDate": "2026-12-06T11:56:00.0Z",
+    "titleText": "PN’s Ħal Safi club to be renamed after Pietru Pawl Busuttil",
+    "mainText": "From Times of Malta: PN’s Ħal Safi club to be renamed after Pietru Pawl Busuttil. Opposition to table omnibus bill in parliament on Thursday",
+    "redirectionUrl": "https://timesofmalta.com/article/pn-hal-safi-club-renamed-pietru-pawl-busuttil.1138208"
+  },
+  {
+    "uid": "urn:uuid:e6a144b3-45c8-57da-a6c9-f47b01471a09",
+    "updateDate": "2026-12-06T11:29:00.0Z",
+    "titleText": "Delia trying to scare off foreign investors by questioning incentives - PM",
+    "mainText": "From Times of Malta: Delia trying to scare off foreign investors by questioning incentives - PM. PM says it is not in the national interest for information about fiscal incentives to be given to Delia",
+    "redirectionUrl": "https://timesofmalta.com/article/delia-trying-scare-off-foreign-investors-questioning-incentives-pm.1138207"
   },
   {
     "uid": "urn:uuid:3e414e4c-4a93-5c38-a9c4-33b6b79776df",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-06/local-news/Momentum-urges-government-to-reform-criminal-justice-system-following-Chantelle-Chetcuti-case-6736295283"
   },
   {
-    "uid": "urn:uuid:1286750e-aa25-51ee-beb8-39efb156b90c",
-    "updateDate": "2026-12-06T08:29:00.0Z",
-    "titleText": "Momentum backs calls for justice reform after Chantelle Chetcuti murder case",
-    "mainText": "From Times of Malta: Momentum backs calls for justice reform after Chantelle Chetcuti murder case. Party says victims’ families should have a voice in plea bargaining and sentencing proceedings",
-    "redirectionUrl": "https://timesofmalta.com/article/momentum-backs-calls-justice-reform-chantelle-chetcuti-murder-case.1138203"
-  },
-  {
-    "uid": "urn:uuid:7e445727-167c-5729-8ce0-3634b3d0b246",
-    "updateDate": "2026-12-06T05:15:00.0Z",
-    "titleText": "Brussels probing government’s TCN budget measures",
-    "mainText": "From MaltaToday: Brussels probing government’s TCN budget measures. The European Commission is probing Malta’s budget measures targeting third country nationals amid doubts over their conformity with the Single Permit Directive. Non-EU foreigners, who are not long-term residents, will no longer benefit from free public transport and childcare services from January.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146181/brussels_probing_governments_tcn_budget_measures_"
+    "uid": "urn:uuid:bc5fc425-e9aa-5cc2-b147-e3ef00a75770",
+    "updateDate": "2026-12-06T08:49:00.0Z",
+    "titleText": "Paceville construction site secured and road reopened within 24 hours of collapse",
+    "mainText": "From MaltaToday: Paceville construction site secured and road reopened within 24 hours of collapse. Authorities have secured the Paceville construction site and safely reopened Triq San Ġorġ to the public and traffic less than 24 hours after Friday's building collapse. \"The BCA will release sites that are not in the demolition or excavation phases.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146207/paceville_construction_site_secured_and_road_reopened_within_24_hours_of_collapse"
   }
 ]
