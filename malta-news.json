@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:49d1c9f6-a227-5331-9ab9-7642f5142421",
+    "updateDate": "2026-12-06T17:23:00.0Z",
+    "titleText": "Two injured in separate traffic incidents",
+    "mainText": "From The Malta Independent: Two injured in separate traffic incidents. Two men were taken to Mater Dei Hospital after being injured in separate traffic accidents earlier today, the police said Sunday..",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-06/local-news/Two-injured-in-separate-traffic-incidents-6736295289"
+  },
+  {
     "uid": "urn:uuid:b7a2cad4-1b02-526c-a784-6f004c123b1a",
     "updateDate": "2026-12-06T15:55:00.0Z",
     "titleText": "A pedestrian and motorcyclist grievously injured in two traffic accidents",
@@ -26,12 +33,5 @@
     "titleText": "Malta records its driest November in over a decade",
     "mainText": "From MaltaToday: Malta records its driest November in over a decade. Malta has recorded its driest November in over a decade after the Meteorological Office at Malta International Airport measured just 25.2 mm of rain. “November registered just six rainy days, compared to the climatic norm of 12 days,” the Met Office said.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146209/malta_records_its_driest_november_in_over_a_decade"
-  },
-  {
-    "uid": "urn:uuid:3e414e4c-4a93-5c38-a9c4-33b6b79776df",
-    "updateDate": "2026-12-06T09:12:00.0Z",
-    "titleText": "Repubblika announces programme for Civic Constitutional Convention",
-    "mainText": "From The Malta Independent: Repubblika announces programme for Civic Constitutional Convention. Repubblika has announced the programme for its Civic Constitutional Convention, inviting members of the public to take part in a discussion on Malta’s Constitution, democratic institutions and the future of the country’s governance.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-06/local-news/Repubblika-announces-programme-for-Civic-Constitutional-Convention-6736295284"
   }
 ]
