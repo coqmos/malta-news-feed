@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:632d3a0b-145c-54ef-ac9c-7338fc3bb327",
+    "updateDate": "2026-12-07T14:11:00.0Z",
+    "titleText": "Probation for thief who pleaded guilty after jeweller recognised stolen ring",
+    "mainText": "From Times of Malta: Probation for thief who pleaded guilty after jeweller recognised stolen ring. One of the victims took a photo of the thief's van as she left home, considering it as suspicious",
+    "redirectionUrl": "https://timesofmalta.com/article/probation-thief-pleaded-guilty-jeweller-recognised-stolen-ring.1138258"
+  },
+  {
     "uid": "urn:uuid:863f4379-3a16-515a-b964-f5575f681d4b",
     "updateDate": "2026-12-07T12:56:00.0Z",
     "titleText": "Man charged with string of aggravated thefts in three localities",
     "mainText": "From Times of Malta: Man charged with string of aggravated thefts in three localities. Accused spotted approaching stolen motorbike on Sunday night",
     "redirectionUrl": "https://timesofmalta.com/article/man-charged-string-aggravated-thefts-three-localities.1138251"
-  },
-  {
-    "uid": "urn:uuid:f49b57da-9272-56f1-a576-04b14e72eaa8",
-    "updateDate": "2026-12-07T12:38:00.0Z",
-    "titleText": "Enemalta installs 253 new electricity feeders in 11 months",
-    "mainText": "From Times of Malta: Enemalta installs 253 new electricity feeders in 11 months. €1.1 million investment in Marsascala to strengthen electricity distribution network",
-    "redirectionUrl": "https://timesofmalta.com/article/enemalta-installs-253-new-electricity-feeders-11-months.1138250"
   },
   {
     "uid": "urn:uuid:96e32880-347d-5d6a-9fbf-6d43c67aaec2",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-07/local-news/Helen-Keller-School-delivers-a-message-of-inclusion-and-unity-through-its-Christmas-celebration-6736295309"
   },
   {
-    "uid": "urn:uuid:daffb8b2-08dc-55e6-b064-0f99952be4e6",
-    "updateDate": "2026-12-07T05:00:00.0Z",
-    "titleText": "Does Spain’s socialist defeat vindicate Labour’s shift to the right?",
-    "mainText": "From MaltaToday: Does Spain’s socialist defeat vindicate Labour’s shift to the right? Back in 2009, Joseph Muscat had justified the Labour Party’s hard line on immigration by pointing to the drift of Italian working-class voters towards the far-right Lega Nord. Muscat was in Opposition and his remarks were made during a candid interview with MaltaToday.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146187/does_spains_socialist_defeat_vindicate_labours_shift_to_the_right"
+    "uid": "urn:uuid:b4010ab6-0438-5a7f-90d3-bfdedc601b65",
+    "updateDate": "2026-12-07T09:56:00.0Z",
+    "titleText": "Artist lobby hits back at Film Commissioner over mandatory crew rates",
+    "mainText": "From MaltaToday: Artist lobby hits back at Film Commissioner over mandatory crew rates. The Malta Entertainment Industry and Arts Association (MEIA) has hit back at Film Commissioner Johann Grech, rejecting claims that its criticism of mandatory crew rates amounts to opposition to fair pay.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146218/artists_association_hits_back_at_film_commissioner_over_mandatory_crew_rates"
   }
 ]
