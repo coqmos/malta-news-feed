@@ -1,24 +1,24 @@
 [
   {
+    "uid": "urn:uuid:86c244ba-3323-5b71-8e55-3d1f51939f03",
+    "updateDate": "2026-12-07T05:11:00.0Z",
+    "titleText": "‘I never asked magistrate to set up meeting with Neville Gafà’ Alex Borg says",
+    "mainText": "From Times of Malta: ‘I never asked magistrate to set up meeting with Neville Gafà’ Alex Borg says. PN leader says he did not contact judiciary standards commissioner to avoid influencing inquiry",
+    "redirectionUrl": "https://timesofmalta.com/article/i-never-asked-magistrate-set-meeting-neville-gafa-alex-borg-says.1138217"
+  },
+  {
+    "uid": "urn:uuid:ec7f4c63-9b5e-5885-b061-cfc4f51fb528",
+    "updateDate": "2026-12-07T05:03:00.0Z",
+    "titleText": "Probe into ex-minister Justyne Caruana quietly shelved as case now time-barred",
+    "mainText": "From Times of Malta: Probe into ex-minister Justyne Caruana quietly shelved as case now time-barred. Constitutional case against standards commissioner filed by Caruana is still ongoing",
+    "redirectionUrl": "https://timesofmalta.com/article/probe-exminister-justyne-caruana-quietly-shelved-case-now-timebarred.1138216"
+  },
+  {
     "uid": "urn:uuid:49d1c9f6-a227-5331-9ab9-7642f5142421",
     "updateDate": "2026-12-06T17:23:00.0Z",
     "titleText": "Two injured in separate traffic incidents",
     "mainText": "From The Malta Independent: Two injured in separate traffic incidents. Two men were taken to Mater Dei Hospital after being injured in separate traffic accidents earlier today, the police said Sunday..",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-06/local-news/Two-injured-in-separate-traffic-incidents-6736295289"
-  },
-  {
-    "uid": "urn:uuid:b7a2cad4-1b02-526c-a784-6f004c123b1a",
-    "updateDate": "2026-12-06T15:55:00.0Z",
-    "titleText": "A pedestrian and motorcyclist grievously injured in two traffic accidents",
-    "mainText": "From Times of Malta: A pedestrian and motorcyclist grievously injured in two traffic accidents. The accidents happened in Marsascala and Naxxar",
-    "redirectionUrl": "https://timesofmalta.com/article/pedestrian-motorcyclist-grievously-injured-two-traffic-accidents.1138215"
-  },
-  {
-    "uid": "urn:uuid:345fac8c-9c32-56b6-ad4a-4857b9d1eca0",
-    "updateDate": "2026-12-06T12:29:00.0Z",
-    "titleText": "PN’s Ħal Safi club to be renamed after Pietru Pawl Busuttil",
-    "mainText": "From Times of Malta: PN’s Ħal Safi club to be renamed after Pietru Pawl Busuttil. Opposition to table omnibus bill in parliament on Thursday",
-    "redirectionUrl": "https://timesofmalta.com/article/pn-hal-safi-club-renamed-pietru-pawl-busuttil.1138208"
   },
   {
     "uid": "urn:uuid:47b6123a-bf72-5aed-ba30-43e762e93c5e",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-06/local-news/Abela-accuses-PN-of-trying-to-scare-off-foreign-investment-6736295285"
   },
   {
-    "uid": "urn:uuid:060b822b-2158-5c0c-aa1e-9e0ee900d5b4",
-    "updateDate": "2026-12-06T10:23:00.0Z",
-    "titleText": "Malta records its driest November in over a decade",
-    "mainText": "From MaltaToday: Malta records its driest November in over a decade. Malta has recorded its driest November in over a decade after the Meteorological Office at Malta International Airport measured just 25.2 mm of rain. “November registered just six rainy days, compared to the climatic norm of 12 days,” the Met Office said.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146209/malta_records_its_driest_november_in_over_a_decade"
+    "uid": "urn:uuid:7adaabc8-cd48-5fb7-8700-fa389c4c938c",
+    "updateDate": "2026-12-06T11:41:00.0Z",
+    "titleText": "Abela expects rule-of-law bills to become law in early January",
+    "mainText": "From MaltaToday: Abela expects rule-of-law bills to become law in early January. The proposed rule-of-law bills are expected to be debated in parliament this coming week and aims to have them enacted in the first days of 2027, Prime Minister Robert Abela has said.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146212/abela_expects_ruleoflaw_bills_to_become_law_in_early_january"
   }
 ]
