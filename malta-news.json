@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:5b7a9ab7-9571-5f65-83d7-d0346f5796cc",
-    "updateDate": "2026-12-07T06:01:00.0Z",
-    "titleText": "Siġġiewi community gathers in prayer for fireworks factory explosion victim",
-    "mainText": "From Times of Malta: Siġġiewi community gathers in prayer for fireworks factory explosion victim. Ian Muscat remains in critical but stable condition after suffering extensive burns",
-    "redirectionUrl": "https://timesofmalta.com/article/siggiewi-community-gathers-prayer-fireworks-factory-explosion-victim.1138224"
+    "uid": "urn:uuid:dc775632-cdcb-5c49-b33c-c61545eaa19c",
+    "updateDate": "2026-12-07T09:06:00.0Z",
+    "titleText": "Jurors can see ‘gruesome’ photos in Eleanor Mangion Walker murder trial",
+    "mainText": "From Times of Malta: Jurors can see ‘gruesome’ photos in Eleanor Mangion Walker murder trial. Court rejects accused’s bid to exclude photographs he claims could prejudice jurors",
+    "redirectionUrl": "https://timesofmalta.com/article/jurors-see-gruesome-photos-eleanor-mangion-walker-murder-trial.1138231"
   },
   {
-    "uid": "urn:uuid:86c244ba-3323-5b71-8e55-3d1f51939f03",
-    "updateDate": "2026-12-07T05:11:00.0Z",
-    "titleText": "‘I never asked magistrate to set up meeting with Neville Gafà’ Alex Borg says",
-    "mainText": "From Times of Malta: ‘I never asked magistrate to set up meeting with Neville Gafà’ Alex Borg says. PN leader says he did not contact judiciary standards commissioner to avoid influencing inquiry",
-    "redirectionUrl": "https://timesofmalta.com/article/i-never-asked-magistrate-set-meeting-neville-gafa-alex-borg-says.1138217"
+    "uid": "urn:uuid:5d8625a1-498d-5d91-b57d-7d19ed00a98f",
+    "updateDate": "2026-12-07T08:57:00.0Z",
+    "titleText": "Two broken fingers and another world record for Tony the Strongman",
+    "mainText": "From Times of Malta: Two broken fingers and another world record for Tony the Strongman. Tony Farrugia's latest feat is lifting a 48kg woman overhead using just one finger",
+    "redirectionUrl": "https://timesofmalta.com/article/first-breaks-little-fingers-world-record.1138221"
+  },
+  {
+    "uid": "urn:uuid:b5a37742-9fd5-5ad2-9ada-7a72216ae41e",
+    "updateDate": "2026-12-07T05:00:00.0Z",
+    "titleText": "The last of the socialists at the EU’s top table",
+    "mainText": "From MaltaToday: The last of the socialists at the EU’s top table. Robert Abela and Danish counterpart Mette Frederiksen are the last of the socialist leaders at the European Council after Spain’s Pedro Sanchez was voted out of power.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146189/the_last_of_the_socialists_at_the_eus_top_table"
+  },
+  {
+    "uid": "urn:uuid:daffb8b2-08dc-55e6-b064-0f99952be4e6",
+    "updateDate": "2026-12-07T05:00:00.0Z",
+    "titleText": "Does Spain’s socialist defeat vindicate Labour’s shift to the right?",
+    "mainText": "From MaltaToday: Does Spain’s socialist defeat vindicate Labour’s shift to the right? Back in 2009, Joseph Muscat had justified the Labour Party’s hard line on immigration by pointing to the drift of Italian working-class voters towards the far-right Lega Nord. Muscat was in Opposition and his remarks were made during a candid interview with MaltaToday.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146187/does_spains_socialist_defeat_vindicate_labours_shift_to_the_right"
   },
   {
     "uid": "urn:uuid:49d1c9f6-a227-5331-9ab9-7642f5142421",
@@ -19,19 +33,5 @@
     "titleText": "Two injured in separate traffic incidents",
     "mainText": "From The Malta Independent: Two injured in separate traffic incidents. Two men were taken to Mater Dei Hospital after being injured in separate traffic accidents earlier today, the police said Sunday..",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-06/local-news/Two-injured-in-separate-traffic-incidents-6736295289"
-  },
-  {
-    "uid": "urn:uuid:8d27419e-f5d2-5b90-b947-01a587303076",
-    "updateDate": "2026-12-06T12:24:00.0Z",
-    "titleText": "PN to table justice reform bill on Thursday",
-    "mainText": "From MaltaToday: PN to table justice reform bill on Thursday. The Nationalist Party will table its justice reform bill in parliament on Thursday to strengthen public institutions and tackle court delays, Opposition leader Alex Borg has said. “Justice delayed is justice denied,” Borg said at the PN club in Ħal Safi.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146213/pn_to_table_justice_reform_bill_on_thursday"
-  },
-  {
-    "uid": "urn:uuid:47b6123a-bf72-5aed-ba30-43e762e93c5e",
-    "updateDate": "2026-12-06T11:57:00.0Z",
-    "titleText": "Abela accuses PN of trying to scare off foreign investment",
-    "mainText": "From The Malta Independent: Abela accuses PN of trying to scare off foreign investment. Prime Minister Robert Abela accused the Nationalist Party and its Shadow Finance Minister Adrian Delia in particular of attempting to scare foreign investment off from the country.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-06/local-news/Abela-accuses-PN-of-trying-to-scare-off-foreign-investment-6736295285"
   }
 ]
