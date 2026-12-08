@@ -1,9 +1,16 @@
 [
   {
+    "uid": "urn:uuid:69b0dade-6589-54d4-ba88-1a605426bea3",
+    "updateDate": "2026-12-08T05:35:00.0Z",
+    "titleText": "Malta sees EU’s biggest shift against higher humanitarian aid spending",
+    "mainText": "From Times of Malta: Malta sees EU’s biggest shift against higher humanitarian aid spending. Negative feelings towards the EU’s role as a humanitarian aid donor have more than tripled since 2023",
+    "redirectionUrl": "https://timesofmalta.com/article/malta-records-eu-sharpest-drop-support-increased-humanitarian-aid.1138273"
+  },
+  {
     "uid": "urn:uuid:88ae0618-5c29-557b-90ce-2e5b9b5ffc71",
     "updateDate": "2026-12-08T05:13:00.0Z",
-    "titleText": "Health minister backs tougher fines for smoking around children",
-    "mainText": "From Times of Malta: Health minister backs tougher fines for smoking around children. €50 penalty for smoking in cars with minors has remained unchanged since 2017",
+    "titleText": "Health minister backs tougher penalties for smoking around children",
+    "mainText": "From Times of Malta: Health minister backs tougher penalties for smoking around children. €50 fine for smoking in cars with minors has remained unchanged since 2017",
     "redirectionUrl": "https://timesofmalta.com/article/50-fine-smoking-cars-children-rise.1138269"
   },
   {
@@ -14,13 +21,6 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-07/local-news/Rosianne-Cutajar-visits-Victim-Support-Agency-as-16-Days-of-Activism-campaign-concludes-6736295319"
   },
   {
-    "uid": "urn:uuid:0f80cb49-299a-5dcb-a31f-c844de326275",
-    "updateDate": "2026-12-07T18:36:00.0Z",
-    "titleText": "'Change the laws,' Chantelle's sister pleads to the PM after murder proceedings",
-    "mainText": "From Times of Malta: 'Change the laws,' Chantelle's sister pleads to the PM after murder proceedings. 'Over time, instead of the pain diminishing, our anger and sense of injustice only continued to grow'",
-    "redirectionUrl": "https://timesofmalta.com/article/change-laws-chantelle-sister-pleads-pm-murder-proceedings.1138272"
-  },
-  {
     "uid": "urn:uuid:4e2bc98d-c26e-5a40-b26c-2a1574316310",
     "updateDate": "2026-12-07T18:24:00.0Z",
     "titleText": "Planning Appeals Law advances with constructive debate and amendments, PN says",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-07/local-news/Planning-Appeals-Law-advances-with-constructive-debate-and-amendments-PN-says-6736295318"
   },
   {
-    "uid": "urn:uuid:659e9506-fa21-54cb-bb6b-a6a7e14d9156",
-    "updateDate": "2026-12-07T13:01:00.0Z",
-    "titleText": "Uber needs a physical office in Malta, cab lobby insists",
-    "mainText": "From MaltaToday: Uber needs a physical office in Malta, cab lobby insists. Malta’s cab lobby is urging international ride-hailing giant Uber to open a physical office locally as drivers are encountering difficulties with the company through its automated systems.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146224/uber_needs_a_physical_office_in_malta_cab_lobby_insists"
+    "uid": "urn:uuid:a9393eb8-cc1e-5695-af57-4612259ac69c",
+    "updateDate": "2026-12-07T15:10:00.0Z",
+    "titleText": "NGOs and residents’ groups call for urgent publication of building codes after latest building collapse in Paceville",
+    "mainText": "From MaltaToday: NGOs and residents’ groups call for urgent publication of building codes after latest building collapse in Paceville. Updated at 6:05pm with MDA statement Two non-governmental organisations (NGOs), Flimkien għal Ambjent Aħjar and Il-Kollettiv, together with 13 residents’ groups, have expressed serious concern over yet another building collapse, warning that developer lobbying and a construction boom driven by a…",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146226/ngos_and_residents_groups_call_for_urgent_publication_of_building_codes_after_latest_building_collapse_in_paceville"
   }
 ]
