@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:91808080-b9ae-53b6-927d-95e1337322d8",
+    "updateDate": "2026-12-08T14:32:00.0Z",
+    "titleText": "Man accused of assaulting partner, causing facial fractures",
+    "mainText": "From Times of Malta: Man accused of assaulting partner, causing facial fractures. A woman was allegedly assaulted after asking her partner if he had taken cocaine",
+    "redirectionUrl": "https://timesofmalta.com/article/man-accused-assaulting-partner-causing-facial-fractures.1138297"
+  },
+  {
+    "uid": "urn:uuid:748be62c-81b7-58c8-997e-7bbdf787d18e",
+    "updateDate": "2026-12-08T14:06:00.0Z",
+    "titleText": "Green light for long-delayed restoration of Gozo’s Qbajjar Battery",
+    "mainText": "From Times of Malta: Green light for long-delayed restoration of Gozo’s Qbajjar Battery. Planning Commission unanimously grants Din l-Art Ħelwa permission to restore the 311-year-old fortification",
+    "redirectionUrl": "https://timesofmalta.com/article/green-light-restoration-gozo-qbajjar-battery.1138300"
+  },
+  {
     "uid": "urn:uuid:c064667a-5d33-5c74-89e0-266c2e5ef87f",
     "updateDate": "2026-12-08T12:24:00.0Z",
     "titleText": "Police suspend four licences of people tied to Salini fireworks blast",
@@ -12,20 +26,6 @@
     "titleText": "Two women evacuated from migrant rescue vessel, brought to Malta for medical treatment",
     "mainText": "From The Malta Independent: Two women evacuated from migrant rescue vessel, brought to Malta for medical treatment. Two women in need of medical attention were evacuated from the humanitarian rescue vessel Ocean Viking by the Armed Forces of Malta (AFM) and brought ashore at Ċirkewwa on Tuesday morning.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-08/local-news/Two-women-evacuated-from-migrant-rescue-vessel-brought-to-Malta-for-medical-treatment-6736295334"
-  },
-  {
-    "uid": "urn:uuid:568d8916-40aa-5094-9cad-ca6a3a030fcf",
-    "updateDate": "2026-12-08T11:22:00.0Z",
-    "titleText": "12 Days of Christmas giveaways launched by Times of Malta",
-    "mainText": "From Times of Malta: 12 Days of Christmas giveaways launched by Times of Malta. Dozens of prizes worth thousands of euros exclusively for Premium subscribers",
-    "redirectionUrl": "https://timesofmalta.com/article/12-days-christmas-giveaways-launched-times-malta.1138287"
-  },
-  {
-    "uid": "urn:uuid:da0d9f36-8f06-55fc-8815-63bccccc224b",
-    "updateDate": "2026-12-08T11:21:00.0Z",
-    "titleText": "Paola health hub to close overnight on 11 December for maintenance",
-    "mainText": "From The Malta Independent: Paola health hub to close overnight on 11 December for maintenance. The Ċensu Moran Regional Hub in Paola will temporarily close between 8pm on Friday, 11 December, and 7am on Saturday, 12 December, for essential maintenance works, the Health Ministry said in a statement.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-08/local-news/Paola-health-hub-to-close-overnight-on-11-December-for-maintenance-6736295331"
   },
   {
     "uid": "urn:uuid:d395299e-ce8d-543d-8093-1ae61ba4b2cd",
