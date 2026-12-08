@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:64929d19-1bac-5fa2-b0dc-a17da470031c",
-    "updateDate": "2026-12-08T08:07:00.0Z",
-    "titleText": "Man grievously injured in Gżira traffic accident",
-    "mainText": "From Times of Malta: Man grievously injured in Gżira traffic accident. Two others slightly injured in collision involving two cars",
-    "redirectionUrl": "https://timesofmalta.com/article/man-grievously-injured-gzira-traffic-accident.1138280"
+    "uid": "urn:uuid:fa6a0739-d507-55a7-8485-412bdedfb01f",
+    "updateDate": "2026-12-08T09:11:00.0Z",
+    "titleText": "Rescue ship carrying 32 migrants off Malta in rough seas",
+    "mainText": "From Times of Malta: Rescue ship carrying 32 migrants off Malta in rough seas. Migrants rescued from rubber dinghy on Monday had spent several days at sea",
+    "redirectionUrl": "https://timesofmalta.com/article/bad-weather-hampers-afm-evacuation-migrants-rescue-ship.1138283"
   },
   {
-    "uid": "urn:uuid:0efa2ca4-e6ea-522d-9b01-9b2657880d89",
-    "updateDate": "2026-12-08T08:02:00.0Z",
-    "titleText": "EU committee backs halving ETS charges on shipping to Malta",
-    "mainText": "From Times of Malta: EU committee backs halving ETS charges on shipping to Malta. Peter Agius hails ‘historic step’ but Thomas Bajada warns Gozo’s full exemption is under threat",
-    "redirectionUrl": "https://timesofmalta.com/article/eu-committee-backs-halving-ets-charges-shipping-malta.1138279"
+    "uid": "urn:uuid:62bf9d28-06ed-5170-ae72-4ec3418e3ca2",
+    "updateDate": "2026-12-08T08:40:00.0Z",
+    "titleText": "Eight-storey hotel proposed on narrow St Paul’s Bay street",
+    "mainText": "From Times of Malta: Eight-storey hotel proposed on narrow St Paul’s Bay street. Residents, council and Din l-Art Ħelwa raise concerns over traffic, building height",
+    "redirectionUrl": "https://timesofmalta.com/article/eightstorey-hotel-proposed-narrow-st-paul-bay-street.1137917"
+  },
+  {
+    "uid": "urn:uuid:54a19ed1-3e0f-5c26-8497-0595b3c13eeb",
+    "updateDate": "2026-12-08T05:30:00.0Z",
+    "titleText": "The Maltese weather saying behind the Feast of the Immaculate Conception",
+    "mainText": "From MaltaToday: The Maltese weather saying behind the Feast of the Immaculate Conception. “Jekk toħroġ is-seftura, toħroġ is-sinjura” (If the maidservant comes out, the lady will also come out) is a traditional Maltese saying associated with the Feast of the Immaculate Conception, a public holiday celebrated on 8 December.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146227/the_maltese_weather_saying_behind_the_feast_of_the_immaculate_conception"
+  },
+  {
+    "uid": "urn:uuid:9c1b23eb-7efe-5fc0-b1ea-dfbca8e7ae80",
+    "updateDate": "2026-12-08T04:59:00.0Z",
+    "titleText": "Malta has driverless road sweepers, but the law does not allow them to operate autonomously",
+    "mainText": "From MaltaToday: Malta has driverless road sweepers, but the law does not allow them to operate autonomously. Malta already has the technology to operate autonomous road sweepers, with 26 electric vehicles deployed across the country capable of functioning without a driver. However, the law does not currently allow them to do so.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146190/malta_has_driverless_road_sweepers_but_the_law_does_not_allow_them_to_operate_autonomously"
   },
   {
     "uid": "urn:uuid:57026122-0516-5872-b094-343bb670b4c9",
@@ -19,19 +33,5 @@
     "titleText": "Rosianne Cutajar visits Victim Support Agency as ‘16 Days of Activism’ campaign concludes",
     "mainText": "From The Malta Independent: Rosianne Cutajar visits Victim Support Agency as ‘16 Days of Activism’ campaign concludes. Minister for Equality and Civil Rights Rosianne Cutajar visited the offices of the Victim Support Agency (VSA), where she met with the team and received an update on the work being carried out to ensure that victims of crime receive the necessary information, support, and assistance, the ministry…",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-07/local-news/Rosianne-Cutajar-visits-Victim-Support-Agency-as-16-Days-of-Activism-campaign-concludes-6736295319"
-  },
-  {
-    "uid": "urn:uuid:4e2bc98d-c26e-5a40-b26c-2a1574316310",
-    "updateDate": "2026-12-07T18:24:00.0Z",
-    "titleText": "Planning Appeals Law advances with constructive debate and amendments, PN says",
-    "mainText": "From The Malta Independent: Planning Appeals Law advances with constructive debate and amendments, PN says. The Nationalist Party said that the long-awaited planning reforms governing planning appeals has been strengthened with amendments at committee stage before it is enacted into law by Parliament.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-07/local-news/Planning-Appeals-Law-advances-with-constructive-debate-and-amendments-PN-says-6736295318"
-  },
-  {
-    "uid": "urn:uuid:a9393eb8-cc1e-5695-af57-4612259ac69c",
-    "updateDate": "2026-12-07T15:10:00.0Z",
-    "titleText": "NGOs and residents’ groups call for urgent publication of building codes after latest building collapse in Paceville",
-    "mainText": "From MaltaToday: NGOs and residents’ groups call for urgent publication of building codes after latest building collapse in Paceville. Updated at 6:05pm with MDA statement Two non-governmental organisations (NGOs), Flimkien għal Ambjent Aħjar and Il-Kollettiv, together with 13 residents’ groups, have expressed serious concern over yet another building collapse, warning that developer lobbying and a construction boom driven by a…",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146226/ngos_and_residents_groups_call_for_urgent_publication_of_building_codes_after_latest_building_collapse_in_paceville"
   }
 ]
