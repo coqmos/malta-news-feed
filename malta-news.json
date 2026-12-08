@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:c064667a-5d33-5c74-89e0-266c2e5ef87f",
+    "updateDate": "2026-12-08T12:24:00.0Z",
+    "titleText": "Police suspend four licences of people tied to Salini fireworks blast",
+    "mainText": "From MaltaToday: Police suspend four licences of people tied to Salini fireworks blast. Four people tied to the Salini fireworks factory have had their licences suspended after this was recommended by the inquiring magistrate, sources told MaltaToday.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146232/police_suspend_four_licences_of_people_tied_to_salini_fireworks_blast"
+  },
+  {
+    "uid": "urn:uuid:8334f8f7-195f-503f-91aa-72de3a6aabc1",
+    "updateDate": "2026-12-08T11:30:00.0Z",
+    "titleText": "Two women evacuated from migrant rescue vessel, brought to Malta for medical treatment",
+    "mainText": "From The Malta Independent: Two women evacuated from migrant rescue vessel, brought to Malta for medical treatment. Two women in need of medical attention were evacuated from the humanitarian rescue vessel Ocean Viking by the Armed Forces of Malta (AFM) and brought ashore at Ċirkewwa on Tuesday morning.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-08/local-news/Two-women-evacuated-from-migrant-rescue-vessel-brought-to-Malta-for-medical-treatment-6736295334"
+  },
+  {
     "uid": "urn:uuid:568d8916-40aa-5094-9cad-ca6a3a030fcf",
     "updateDate": "2026-12-08T11:22:00.0Z",
     "titleText": "12 Days of Christmas giveaways launched by Times of Malta",
@@ -7,25 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/12-days-christmas-giveaways-launched-times-malta.1138287"
   },
   {
-    "uid": "urn:uuid:812ab0d5-487a-5e56-9c50-46ee7efc975b",
+    "uid": "urn:uuid:da0d9f36-8f06-55fc-8815-63bccccc224b",
     "updateDate": "2026-12-08T11:21:00.0Z",
-    "titleText": "Paola health hub to close overnight on Friday for maintenance",
-    "mainText": "From Times of Malta: Paola health hub to close overnight on Friday for maintenance. All services to be redirected to Floriana Health Centre between 8pm and 7am",
-    "redirectionUrl": "https://timesofmalta.com/article/paola-health-hub-close-overnight-friday-maintenance.1138289"
-  },
-  {
-    "uid": "urn:uuid:c064667a-5d33-5c74-89e0-266c2e5ef87f",
-    "updateDate": "2026-12-08T10:14:00.0Z",
-    "titleText": "Police suspend four licences of people tied to Salini fireworks blast",
-    "mainText": "From MaltaToday: Police suspend four licences of people tied to Salini fireworks blast. Four people tied to the Salini fireworks factory have had their licences suspended after this was recommended by the inquiring magistrate, sources told MaltaToday.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146232/police_suspend_four_licences_of_people_tied_to_salini_fireworks_blast"
-  },
-  {
-    "uid": "urn:uuid:7b6e84df-c676-552f-8dee-bf0d0b066804",
-    "updateDate": "2026-12-08T08:45:00.0Z",
-    "titleText": "Project Manager role in construction sector to be recognised and regulated in coming months",
-    "mainText": "From The Malta Independent: Project Manager role in construction sector to be recognised and regulated in coming months. Minister for Infrastructure, Planning and Employment Jonathan Attard said that, in the coming months, legislative amendments will be tabled in Parliament to formally recognise and regulate the profession of \"Project Manager\" on construction projects.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-08/local-news/Project-Manager-role-in-construction-sector-to-be-recognised-and-regulated-in-coming-months-6736295328"
+    "titleText": "Paola health hub to close overnight on 11 December for maintenance",
+    "mainText": "From The Malta Independent: Paola health hub to close overnight on 11 December for maintenance. The Ċensu Moran Regional Hub in Paola will temporarily close between 8pm on Friday, 11 December, and 7am on Saturday, 12 December, for essential maintenance works, the Health Ministry said in a statement.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-08/local-news/Paola-health-hub-to-close-overnight-on-11-December-for-maintenance-6736295331"
   },
   {
     "uid": "urn:uuid:d395299e-ce8d-543d-8093-1ae61ba4b2cd",
