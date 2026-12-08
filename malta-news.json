@@ -1,17 +1,31 @@
 [
   {
+    "uid": "urn:uuid:7b0be1f7-8df9-50b5-8fb3-4cc10b7738f1",
+    "updateDate": "2026-12-08T09:48:00.0Z",
+    "titleText": "Mariah Carey spotted in Valletta ahead of sold-out concert",
+    "mainText": "From Times of Malta: Mariah Carey spotted in Valletta ahead of sold-out concert. Everything concertgoers need to know before the show",
+    "redirectionUrl": "https://timesofmalta.com/article/queen-christmas-mariah-carey-spotted-valletta-ahead-concert.1138282"
+  },
+  {
     "uid": "urn:uuid:fa6a0739-d507-55a7-8485-412bdedfb01f",
     "updateDate": "2026-12-08T09:11:00.0Z",
-    "titleText": "Rescue ship carrying 32 migrants off Malta in rough seas",
-    "mainText": "From Times of Malta: Rescue ship carrying 32 migrants off Malta in rough seas. Migrants rescued from rubber dinghy on Monday had spent several days at sea",
+    "titleText": "AFM bring two migrants ashore from rescue ship off Malta",
+    "mainText": "From Times of Malta: AFM bring two migrants ashore from rescue ship off Malta. Ocean Viking rescued 32 people from a rubber dinghy in distress on Monday",
     "redirectionUrl": "https://timesofmalta.com/article/bad-weather-hampers-afm-evacuation-migrants-rescue-ship.1138283"
   },
   {
-    "uid": "urn:uuid:62bf9d28-06ed-5170-ae72-4ec3418e3ca2",
-    "updateDate": "2026-12-08T08:40:00.0Z",
-    "titleText": "Eight-storey hotel proposed on narrow St Paul’s Bay street",
-    "mainText": "From Times of Malta: Eight-storey hotel proposed on narrow St Paul’s Bay street. Residents, council and Din l-Art Ħelwa raise concerns over traffic, building height",
-    "redirectionUrl": "https://timesofmalta.com/article/eightstorey-hotel-proposed-narrow-st-paul-bay-street.1137917"
+    "uid": "urn:uuid:7b6e84df-c676-552f-8dee-bf0d0b066804",
+    "updateDate": "2026-12-08T08:45:00.0Z",
+    "titleText": "Project Manager role in construction sector to be recognised and regulated in coming months",
+    "mainText": "From The Malta Independent: Project Manager role in construction sector to be recognised and regulated in coming months. Minister for Infrastructure, Planning and Employment Jonathan Attard said that, in the coming months, legislative amendments will be tabled in Parliament to formally recognise and regulate the profession of \"Project Manager\" on construction projects.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-08/local-news/Project-Manager-role-in-construction-sector-to-be-recognised-and-regulated-in-coming-months-6736295328"
+  },
+  {
+    "uid": "urn:uuid:4866631a-a21a-581f-93d6-2f405a0b3a8c",
+    "updateDate": "2026-12-08T08:32:00.0Z",
+    "titleText": "Labour MEP to seek permanent ETS exemption for Malta-Gozo maritime transport",
+    "mainText": "From The Malta Independent: Labour MEP to seek permanent ETS exemption for Malta-Gozo maritime transport. Labour MEP Thomas Bajada will table an amendment in the European Parliament seeking to retain the full exemption from Emissions Trading System (ETS) charges for maritime transport between Malta and Gozo, the Labour Party said in a statement.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-08/local-news/Labour-MEP-to-seek-permanent-ETS-exemption-for-Malta-Gozo-maritime-transport-6736295327"
   },
   {
     "uid": "urn:uuid:54a19ed1-3e0f-5c26-8497-0595b3c13eeb",
@@ -19,19 +33,5 @@
     "titleText": "The Maltese weather saying behind the Feast of the Immaculate Conception",
     "mainText": "From MaltaToday: The Maltese weather saying behind the Feast of the Immaculate Conception. “Jekk toħroġ is-seftura, toħroġ is-sinjura” (If the maidservant comes out, the lady will also come out) is a traditional Maltese saying associated with the Feast of the Immaculate Conception, a public holiday celebrated on 8 December.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146227/the_maltese_weather_saying_behind_the_feast_of_the_immaculate_conception"
-  },
-  {
-    "uid": "urn:uuid:9c1b23eb-7efe-5fc0-b1ea-dfbca8e7ae80",
-    "updateDate": "2026-12-08T04:59:00.0Z",
-    "titleText": "Malta has driverless road sweepers, but the law does not allow them to operate autonomously",
-    "mainText": "From MaltaToday: Malta has driverless road sweepers, but the law does not allow them to operate autonomously. Malta already has the technology to operate autonomous road sweepers, with 26 electric vehicles deployed across the country capable of functioning without a driver. However, the law does not currently allow them to do so.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146190/malta_has_driverless_road_sweepers_but_the_law_does_not_allow_them_to_operate_autonomously"
-  },
-  {
-    "uid": "urn:uuid:57026122-0516-5872-b094-343bb670b4c9",
-    "updateDate": "2026-12-07T18:52:00.0Z",
-    "titleText": "Rosianne Cutajar visits Victim Support Agency as ‘16 Days of Activism’ campaign concludes",
-    "mainText": "From The Malta Independent: Rosianne Cutajar visits Victim Support Agency as ‘16 Days of Activism’ campaign concludes. Minister for Equality and Civil Rights Rosianne Cutajar visited the offices of the Victim Support Agency (VSA), where she met with the team and received an update on the work being carried out to ensure that victims of crime receive the necessary information, support, and assistance, the ministry…",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-07/local-news/Rosianne-Cutajar-visits-Victim-Support-Agency-as-16-Days-of-Activism-campaign-concludes-6736295319"
   }
 ]
