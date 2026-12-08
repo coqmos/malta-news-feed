@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:e756343d-3ee3-5f78-ab9a-7ad19f4919e9",
+    "updateDate": "2026-12-08T15:57:00.0Z",
+    "titleText": "SiGMA global restructuring affects six jobs in Malta",
+    "mainText": "From Times of Malta: SiGMA global restructuring affects six jobs in Malta. SiGMA is reshaping its global office structure in response to changing market conditions, but it still aims to expand its Malta office",
+    "redirectionUrl": "https://timesofmalta.com/article/sigma-restructuring-affects-108-roles-including-six-malta.1138305"
+  },
+  {
+    "uid": "urn:uuid:c064667a-5d33-5c74-89e0-266c2e5ef87f",
+    "updateDate": "2026-12-08T14:58:00.0Z",
+    "titleText": "Police suspend four licences of people tied to Salini fireworks blast",
+    "mainText": "From MaltaToday: Police suspend four licences of people tied to Salini fireworks blast. Four people tied to the Salini fireworks factory have had their licences suspended after this was recommended by the inquiring magistrate, sources told MaltaToday.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146232/police_suspend_four_licences_of_people_tied_to_salini_fireworks_blast"
+  },
+  {
     "uid": "urn:uuid:91808080-b9ae-53b6-927d-95e1337322d8",
     "updateDate": "2026-12-08T14:32:00.0Z",
     "titleText": "Man accused of assaulting partner, causing facial fractures",
@@ -7,24 +21,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/man-accused-assaulting-partner-causing-facial-fractures.1138297"
   },
   {
-    "uid": "urn:uuid:748be62c-81b7-58c8-997e-7bbdf787d18e",
-    "updateDate": "2026-12-08T14:06:00.0Z",
-    "titleText": "Green light for long-delayed restoration of Gozo’s Qbajjar Battery",
-    "mainText": "From Times of Malta: Green light for long-delayed restoration of Gozo’s Qbajjar Battery. Planning Commission unanimously grants Din l-Art Ħelwa permission to restore the 311-year-old fortification",
-    "redirectionUrl": "https://timesofmalta.com/article/green-light-restoration-gozo-qbajjar-battery.1138300"
-  },
-  {
-    "uid": "urn:uuid:c064667a-5d33-5c74-89e0-266c2e5ef87f",
-    "updateDate": "2026-12-08T12:24:00.0Z",
-    "titleText": "Police suspend four licences of people tied to Salini fireworks blast",
-    "mainText": "From MaltaToday: Police suspend four licences of people tied to Salini fireworks blast. Four people tied to the Salini fireworks factory have had their licences suspended after this was recommended by the inquiring magistrate, sources told MaltaToday.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146232/police_suspend_four_licences_of_people_tied_to_salini_fireworks_blast"
-  },
-  {
     "uid": "urn:uuid:8334f8f7-195f-503f-91aa-72de3a6aabc1",
     "updateDate": "2026-12-08T11:30:00.0Z",
     "titleText": "Two women evacuated from migrant rescue vessel, brought to Malta for medical treatment",
-    "mainText": "From The Malta Independent: Two women evacuated from migrant rescue vessel, brought to Malta for medical treatment. Two women in need of medical attention were evacuated from the humanitarian rescue vessel Ocean Viking by the Armed Forces of Malta (AFM) and brought ashore at Ċirkewwa on Tuesday morning.",
+    "mainText": "From The Malta Independent: Two women evacuated from migrant rescue vessel, brought to Malta for medical treatment. Two women in need of medical attention were evacuated from the humanitarian rescue vessel Ocean Viking by the Armed Forces of Malta (AFM) and brought ashore at Ċirkewwa on Tuesday morning. The Ministry for Home Affairs and Security stated that both women suffered burn injuries.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-08/local-news/Two-women-evacuated-from-migrant-rescue-vessel-brought-to-Malta-for-medical-treatment-6736295334"
   },
   {
