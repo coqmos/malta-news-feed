@@ -7,6 +7,20 @@
     "redirectionUrl": "https://timesofmalta.com/article/mariah-carey-brings-christmas-magic-malta.1138313"
   },
   {
+    "uid": "urn:uuid:9681420b-8017-5b91-a4d6-334e7cefd94d",
+    "updateDate": "2026-12-09T06:00:00.0Z",
+    "titleText": "96% of Maltese think EU funding should be conditional on government’s respect for rule of law",
+    "mainText": "From The Malta Independent: 96% of Maltese think EU funding should be conditional on government’s respect for rule of law. 96% of Maltese believe that the European Union should make the provision of EU funding conditional upon their government's respect for the rule of law and democratic principles.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-09/local-news/96-of-Maltese-think-EU-funding-should-be-conditional-on-government-s-respect-for-rule-of-law-6736295337"
+  },
+  {
+    "uid": "urn:uuid:ffdf233e-2a45-545c-a562-c95293d02c49",
+    "updateDate": "2026-12-09T05:32:00.0Z",
+    "titleText": "Group reinsurance and board accountability: The limits of centralised decision-making",
+    "mainText": "From The Malta Independent: Group reinsurance and board accountability: The limits of centralised decision-making. Reinsurance is an important part of how an insurance undertaking manages its risk. It can spread exposure, support underwriting capacity and strengthen an undertaking's financial resilience.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-09/local-news/Group-reinsurance-and-board-accountability-The-limits-of-centralised-decision-making-6736295338"
+  },
+  {
     "uid": "urn:uuid:6e209387-3c67-5cf8-9ac0-25474b34caf3",
     "updateDate": "2026-12-09T05:13:00.0Z",
     "titleText": "More Maltese expect standard of living to worsen than improve",
@@ -19,19 +33,5 @@
     "titleText": "Police suspend four licences of people tied to Salini fireworks blast",
     "mainText": "From MaltaToday: Police suspend four licences of people tied to Salini fireworks blast. Four people tied to the Salini fireworks factory have had their licences suspended after this was recommended by the inquiring magistrate, sources told MaltaToday.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146232/police_suspend_four_licences_of_people_tied_to_salini_fireworks_blast"
-  },
-  {
-    "uid": "urn:uuid:8334f8f7-195f-503f-91aa-72de3a6aabc1",
-    "updateDate": "2026-12-08T11:30:00.0Z",
-    "titleText": "Two women evacuated from migrant rescue vessel, brought to Malta for medical treatment",
-    "mainText": "From The Malta Independent: Two women evacuated from migrant rescue vessel, brought to Malta for medical treatment. Two women in need of medical attention were evacuated from the humanitarian rescue vessel Ocean Viking by the Armed Forces of Malta (AFM) and brought ashore at Ċirkewwa on Tuesday morning. The Ministry for Home Affairs and Security stated that both women suffered burn injuries.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-08/local-news/Two-women-evacuated-from-migrant-rescue-vessel-brought-to-Malta-for-medical-treatment-6736295334"
-  },
-  {
-    "uid": "urn:uuid:ca2e7706-c9ff-5741-a974-70cb284ec724",
-    "updateDate": "2026-12-08T11:19:00.0Z",
-    "titleText": "Two migrant women rescued from sea brought to hospital in Malta",
-    "mainText": "From MaltaToday: Two migrant women rescued from sea brought to hospital in Malta. Two women requiring medical attention were brought ashore at Ċirkewwa by the Armed Forces of Malta (AFM) after being evacuated from a humanitarian rescue vessel off the coast on Tuesday morning.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146234/two_migrant_women_rescued_from_sea_brought_to_hospital_in_malta"
   }
 ]
