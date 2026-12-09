@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:c897a49c-ceb9-5082-9a39-499013a1e657",
+    "updateDate": "2026-12-09T17:08:00.0Z",
+    "titleText": "NGO protests as conservation order for St Julian's property is revoked",
+    "mainText": "From Times of Malta: NGO protests as conservation order for St Julian's property is revoked. Planning Authority urged to explain",
+    "redirectionUrl": "https://timesofmalta.com/article/ngo-protests-conservation-order-st-julian-property-revoked.1138352"
+  },
+  {
     "uid": "urn:uuid:ebc650a6-987a-5f09-a8b1-ef9edfe3194b",
     "updateDate": "2026-12-09T16:34:00.0Z",
     "titleText": "PM broke no rules by telling ministers not to answer PQs, Speaker rules",
     "mainText": "From Times of Malta: PM broke no rules by telling ministers not to answer PQs, Speaker rules. Adrian Delia refuses to put forward further parliamentary questions in protest at the ruling",
     "redirectionUrl": "https://timesofmalta.com/article/speaker-rejects-delia-breach-privilege-complaint-pm.1138346"
-  },
-  {
-    "uid": "urn:uuid:b471b99c-6e53-5430-ae40-e9e6e107b3f4",
-    "updateDate": "2026-12-09T16:15:00.0Z",
-    "titleText": "Parents to pay for car vandalism caused by boys in Żejtun",
-    "mainText": "From Times of Malta: Parents to pay for car vandalism caused by boys in Żejtun. Video footage showed the boys throwing stones and damaging parked cars",
-    "redirectionUrl": "https://timesofmalta.com/article/parents-pay-car-vandalism-caused-boys-zejtun.1138349"
   },
   {
     "uid": "urn:uuid:c60f5dc8-c15b-5b98-8fc2-dea0e0d4e08c",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-09/local-news/Current-affairs-presenters-must-avoid-activities-that-could-compromise-PBS-image-CEO-tells-court-6736295356"
   },
   {
-    "uid": "urn:uuid:654f9994-8928-5370-9372-a22656f253af",
-    "updateDate": "2026-12-09T10:16:00.0Z",
-    "titleText": "Ahmadiyya Muslim community Malta visits YMCA shelter to support vulnerable families",
-    "mainText": "From MaltaToday: Ahmadiyya Muslim community Malta visits YMCA shelter to support vulnerable families. The Ahmadiyya Muslim Community Malta visited YMCA Malta’s Msida Shelter, Dar Niki Cassar, on Tuesday 8 December 2026, to show its support for homeless individuals and families receiving accommodation and assistance at the facility During the visit, the Community presented a donation of festive…",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146246/ahmadiyya_muslim_community_malta_visits_ymca_shelter_to_support_vulnerable_families"
+    "uid": "urn:uuid:6acfa811-0c2f-5628-aac1-3548019a1894",
+    "updateDate": "2026-12-09T12:37:00.0Z",
+    "titleText": "Experts enter Siġġiewi fireworks factory to investigate blast origins",
+    "mainText": "From MaltaToday: Experts enter Siġġiewi fireworks factory to investigate blast origins. Experts have entered the San Nikola fireworks factory in Siġġiewi to begin investigations into the explosion that rocked the site last week.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146248/experts_enter_siiewi_fireworks_factory_to_investigate_blast_origins_"
   }
 ]
