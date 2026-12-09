@@ -1,17 +1,24 @@
 [
   {
-    "uid": "urn:uuid:adc9fa31-afc5-5fdb-97c7-8371126c12e7",
-    "updateDate": "2026-12-09T14:15:00.0Z",
-    "titleText": "After 104 years, Tony's Bar in Sliema prepares to serve its last drink",
-    "mainText": "From Times of Malta: After 104 years, Tony's Bar in Sliema prepares to serve its last drink. The family-run bar will close in January, its owners announced",
-    "redirectionUrl": "https://timesofmalta.com/article/104-years-tony-bar-sliema-prepares-serve-last-drink.1138340"
+    "uid": "urn:uuid:89b3d9c2-236a-5635-8b10-1f6135d0f3d4",
+    "updateDate": "2026-12-09T14:56:00.0Z",
+    "titleText": "Siġġiewi fireworks site safe for experts to enter, one week after explosion",
+    "mainText": "From Times of Malta: Siġġiewi fireworks site safe for experts to enter, one week after explosion. Until Wednesday, experts had relied on robots, CCTV and drones to examine the site",
+    "redirectionUrl": "https://timesofmalta.com/article/siggiewi-fireworks-site-safe-experts-enter-one-week-explosion.1138341"
   },
   {
-    "uid": "urn:uuid:b9983139-226a-5ac7-a499-ab5ef5056cb1",
-    "updateDate": "2026-12-09T13:17:00.0Z",
-    "titleText": "Bedingfield discusses cooperation with French deputy home affairs minister",
-    "mainText": "From Times of Malta: Bedingfield discusses cooperation with French deputy home affairs minister. Closer cooperation on migration and civil protection discussed in Paris",
-    "redirectionUrl": "https://timesofmalta.com/article/bedingfield-discusses-cooperation-french-deputy-home-affairs-minister.1138336"
+    "uid": "urn:uuid:1b6dd8f6-f4a1-5554-9c54-f9d59c7451da",
+    "updateDate": "2026-12-09T14:55:00.0Z",
+    "titleText": "Extensive works save historic Salib tal-Għolja chapel",
+    "mainText": "From Times of Malta: Extensive works save historic Salib tal-Għolja chapel. The €1.4m project was handled by the government's Restoration Directorate",
+    "redirectionUrl": "https://timesofmalta.com/article/extensive-works-save-historic-salib-talgholja-chapel.1138343"
+  },
+  {
+    "uid": "urn:uuid:654f9994-8928-5370-9372-a22656f253af",
+    "updateDate": "2026-12-09T10:16:00.0Z",
+    "titleText": "Ahmadiyya Muslim community Malta visits YMCA shelter to support vulnerable families",
+    "mainText": "From MaltaToday: Ahmadiyya Muslim community Malta visits YMCA shelter to support vulnerable families. The Ahmadiyya Muslim Community Malta visited YMCA Malta’s Msida Shelter, Dar Niki Cassar, on Tuesday 8 December 2026, to show its support for homeless individuals and families receiving accommodation and assistance at the facility During the visit, the Community presented a donation of festive…",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146246/ahmadiyya_muslim_community_malta_visits_ymca_shelter_to_support_vulnerable_families"
   },
   {
     "uid": "urn:uuid:6b6512e1-6321-5484-8afa-f4baa0dbff0d",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-09/local-news/Metsola-named-EPP-candidate-for-historic-third-term-as-European-Parliament-president-6736295344"
   },
   {
-    "uid": "urn:uuid:77435c47-149a-54e4-a16d-c58d6be57964",
+    "uid": "urn:uuid:064b809a-ebef-5289-b9b9-b3b00dc709fa",
     "updateDate": "2026-12-09T09:28:00.0Z",
-    "titleText": "KM Malta Airlines launches direct flights to Cairo, Egypt in March 2027",
-    "mainText": "From The Malta Independent: KM Malta Airlines launches direct flights to Cairo, Egypt in March 2027. KM Malta Airlines will introduce direct flights between Malta and Cairo, Egypt, from 28 March 2027, restoring direct air connectivity between the two countries after a lengthy absence of scheduled direct services.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-09/local-news/KM-Malta-Airlines-launches-direct-flights-to-Cairo-Egypt-in-March-2027-6736295343"
-  },
-  {
-    "uid": "urn:uuid:f03efe16-f29e-5d46-9117-dc31ea85bdf1",
-    "updateDate": "2026-12-09T04:59:00.0Z",
-    "titleText": "Gozo property deals taking place without bank loans",
-    "mainText": "From MaltaToday: Gozo property deals taking place without bank loans. Gozo has emerged as one of Malta’s most equity-driven property markets, with two out of every three registered property transactions taking place without a domestic bank mortgage.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146237/gozo_property_deals_taking_place_without_bank_loans"
+    "titleText": "KM Malta Airlines to launch direct flights between Malta and Cairo in March 2027",
+    "mainText": "From MaltaToday: KM Malta Airlines to launch direct flights between Malta and Cairo in March 2027. KM Malta Airlines is expanding its network with the launch of direct flights between Malta and Cairo, Egypt, from 28 March 2027. The new route will operate three times a week, with flights departing Malta on Tuesdays, Thursdays and Sundays.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146243/km_malta_airlines_to_launch_direct_flights_between_malta_and_cairo_in_march_2027"
   }
 ]
