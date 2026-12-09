@@ -1,5 +1,26 @@
 [
   {
+    "uid": "urn:uuid:c17a2ece-517b-5a96-9307-ca2cb3be62e7",
+    "updateDate": "2026-12-09T16:03:00.0Z",
+    "titleText": "Court justifies trade mark conditions for Tastees ‘Jungle Sticks’",
+    "mainText": "From Times of Malta: Court justifies trade mark conditions for Tastees ‘Jungle Sticks’. The conditions are warranted to prevent potential trademark misuse",
+    "redirectionUrl": "https://timesofmalta.com/article/court-justifies-trade-mark-conditions-tastees-jungle-sticks.1138347"
+  },
+  {
+    "uid": "urn:uuid:c60f5dc8-c15b-5b98-8fc2-dea0e0d4e08c",
+    "updateDate": "2026-12-09T15:40:00.0Z",
+    "titleText": "Speaker rules no prima facie breach of privilege over Robert Abela’s remarks on Adrian Delia",
+    "mainText": "From The Malta Independent: Speaker rules no prima facie breach of privilege over Robert Abela’s remarks on Adrian Delia. Speaker Carmelo Abela has ruled that comments made by Prime Minister Robert Abela accusing Nationalist MP Adrian Delia of using parliamentary questions to undermine Malta's economic interests do not constitute a prima facie breach of parliamentary privilege.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-09/local-news/Speaker-rules-no-prima-facie-breach-of-privilege-over-Robert-Abela-s-remarks-on-Adrian-Delia-6736295357"
+  },
+  {
+    "uid": "urn:uuid:a4d28d2a-385b-56a8-91d7-09f21369cd17",
+    "updateDate": "2026-12-09T15:25:00.0Z",
+    "titleText": "Current affairs presenters must avoid activities that could compromise PBS image, CEO tells court",
+    "mainText": "From The Malta Independent: Current affairs presenters must avoid activities that could compromise PBS image, CEO tells court. Presenters at the Public Broadcasting Services (PBS) are contractually required to avoid activities that could raise doubts about their impartiality or compromise the broadcaster's image, including taking part in political endorsements, PBS chief executive Keith Chetcuti told a court.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-09/local-news/Current-affairs-presenters-must-avoid-activities-that-could-compromise-PBS-image-CEO-tells-court-6736295356"
+  },
+  {
     "uid": "urn:uuid:89b3d9c2-236a-5635-8b10-1f6135d0f3d4",
     "updateDate": "2026-12-09T14:56:00.0Z",
     "titleText": "Siġġiewi fireworks site safe for experts to enter, one week after explosion",
@@ -7,31 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/siggiewi-fireworks-site-safe-experts-enter-one-week-explosion.1138341"
   },
   {
-    "uid": "urn:uuid:1b6dd8f6-f4a1-5554-9c54-f9d59c7451da",
-    "updateDate": "2026-12-09T14:55:00.0Z",
-    "titleText": "Extensive works save historic Salib tal-Għolja chapel",
-    "mainText": "From Times of Malta: Extensive works save historic Salib tal-Għolja chapel. The €1.4m project was handled by the government's Restoration Directorate",
-    "redirectionUrl": "https://timesofmalta.com/article/extensive-works-save-historic-salib-talgholja-chapel.1138343"
-  },
-  {
     "uid": "urn:uuid:654f9994-8928-5370-9372-a22656f253af",
     "updateDate": "2026-12-09T10:16:00.0Z",
     "titleText": "Ahmadiyya Muslim community Malta visits YMCA shelter to support vulnerable families",
     "mainText": "From MaltaToday: Ahmadiyya Muslim community Malta visits YMCA shelter to support vulnerable families. The Ahmadiyya Muslim Community Malta visited YMCA Malta’s Msida Shelter, Dar Niki Cassar, on Tuesday 8 December 2026, to show its support for homeless individuals and families receiving accommodation and assistance at the facility During the visit, the Community presented a donation of festive…",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146246/ahmadiyya_muslim_community_malta_visits_ymca_shelter_to_support_vulnerable_families"
-  },
-  {
-    "uid": "urn:uuid:6b6512e1-6321-5484-8afa-f4baa0dbff0d",
-    "updateDate": "2026-12-09T09:35:00.0Z",
-    "titleText": "Metsola named EPP candidate for historic third term as European Parliament president",
-    "mainText": "From The Malta Independent: Metsola named EPP candidate for historic third term as European Parliament president. European Parliament President and PN MEP Roberta Metsola has been officially nominated as the European People's Party (EPP) Group's candidate for a historic third term as President of the European Parliament.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-09/local-news/Metsola-named-EPP-candidate-for-historic-third-term-as-European-Parliament-president-6736295344"
-  },
-  {
-    "uid": "urn:uuid:064b809a-ebef-5289-b9b9-b3b00dc709fa",
-    "updateDate": "2026-12-09T09:28:00.0Z",
-    "titleText": "KM Malta Airlines to launch direct flights between Malta and Cairo in March 2027",
-    "mainText": "From MaltaToday: KM Malta Airlines to launch direct flights between Malta and Cairo in March 2027. KM Malta Airlines is expanding its network with the launch of direct flights between Malta and Cairo, Egypt, from 28 March 2027. The new route will operate three times a week, with flights departing Malta on Tuesdays, Thursdays and Sundays.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146243/km_malta_airlines_to_launch_direct_flights_between_malta_and_cairo_in_march_2027"
   }
 ]
