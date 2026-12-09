@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:ebc5fac6-bab9-56f3-98a8-a78daaae32a0",
+    "updateDate": "2026-12-09T09:04:00.0Z",
+    "titleText": "Man breaches nine sets of bail conditions after sending threats over Messenger",
+    "mainText": "From Times of Malta: Man breaches nine sets of bail conditions after sending threats over Messenger. Court imposes fine, confiscates bail deposits are accused admits all charges",
+    "redirectionUrl": "https://timesofmalta.com/article/man-breaches-nine-sets-bail-conditions-sending-threats-messenger.1138317"
+  },
+  {
     "uid": "urn:uuid:32ed9d64-ea9d-528f-a755-baecc881212a",
     "updateDate": "2026-12-09T07:24:00.0Z",
     "titleText": "Probe into Justyne Caruana 'may have been wrongly shelved' - Momentum",
     "mainText": "From Times of Malta: Probe into Justyne Caruana 'may have been wrongly shelved' - Momentum. Party points to 2013 law removing time limits on corruption offences by elected officeholders",
     "redirectionUrl": "https://timesofmalta.com/article/probe-justyne-caruana-may-wrongly-shelved-momentum.1138316"
-  },
-  {
-    "uid": "urn:uuid:45a114e3-2d5b-5dbd-9ab0-65bf8a9952e3",
-    "updateDate": "2026-12-09T06:10:00.0Z",
-    "titleText": "Mariah Carey brings Christmas magic to Malta",
-    "mainText": "From Times of Malta: Mariah Carey brings Christmas magic to Malta. Dancing elves, a sleigh and falling snow make for a festive finale at sold-out concert",
-    "redirectionUrl": "https://timesofmalta.com/article/mariah-carey-brings-christmas-magic-malta.1138313"
   },
   {
     "uid": "urn:uuid:9681420b-8017-5b91-a4d6-334e7cefd94d",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-09/local-news/Group-reinsurance-and-board-accountability-The-limits-of-centralised-decision-making-6736295338"
   },
   {
-    "uid": "urn:uuid:c064667a-5d33-5c74-89e0-266c2e5ef87f",
-    "updateDate": "2026-12-08T14:58:00.0Z",
-    "titleText": "Police suspend four licences of people tied to Salini fireworks blast",
-    "mainText": "From MaltaToday: Police suspend four licences of people tied to Salini fireworks blast. Four people tied to the Salini fireworks factory have had their licences suspended after this was recommended by the inquiring magistrate, sources told MaltaToday.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146232/police_suspend_four_licences_of_people_tied_to_salini_fireworks_blast"
+    "uid": "urn:uuid:f03efe16-f29e-5d46-9117-dc31ea85bdf1",
+    "updateDate": "2026-12-09T04:59:00.0Z",
+    "titleText": "Gozo property deals taking place without bank loans",
+    "mainText": "From MaltaToday: Gozo property deals taking place without bank loans. Gozo has emerged as one of Malta’s most equity-driven property markets, with two out of every three registered property transactions taking place without a domestic bank mortgage.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146237/gozo_property_deals_taking_place_without_bank_loans"
   }
 ]
