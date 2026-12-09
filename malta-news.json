@@ -1,10 +1,17 @@
 [
   {
-    "uid": "urn:uuid:e756343d-3ee3-5f78-ab9a-7ad19f4919e9",
-    "updateDate": "2026-12-08T15:57:00.0Z",
-    "titleText": "SiGMA global restructuring affects six jobs in Malta",
-    "mainText": "From Times of Malta: SiGMA global restructuring affects six jobs in Malta. SiGMA is reshaping its global office structure in response to changing market conditions, but it still aims to expand its Malta office",
-    "redirectionUrl": "https://timesofmalta.com/article/sigma-restructuring-affects-108-roles-including-six-malta.1138305"
+    "uid": "urn:uuid:6e209387-3c67-5cf8-9ac0-25474b34caf3",
+    "updateDate": "2026-12-09T05:13:00.0Z",
+    "titleText": "More Maltese expect standard of living to worsen than improve",
+    "mainText": "From Times of Malta: More Maltese expect standard of living to worsen than improve. Paradoxically, Maltese still overwhelmingly optimistic about their future",
+    "redirectionUrl": "https://timesofmalta.com/article/maltese-expect-standard-living-worsen-improve.1138303"
+  },
+  {
+    "uid": "urn:uuid:0ddbd93b-f9a7-53bd-aadc-9ca44c4c8378",
+    "updateDate": "2026-12-09T05:10:00.0Z",
+    "titleText": "‘Do not to stall’ information sharing on Paceville collapse: Kamra tal-Periti",
+    "mainText": "From Times of Malta: ‘Do not to stall’ information sharing on Paceville collapse: Kamra tal-Periti. BCA appoints Adrian Mifsud and Robert Musumeci to carry out technical investigation",
+    "redirectionUrl": "https://timesofmalta.com/article/do-stall-information-sharing-paceville-collapse-architects-chamber.1138307"
   },
   {
     "uid": "urn:uuid:c064667a-5d33-5c74-89e0-266c2e5ef87f",
@@ -14,13 +21,6 @@
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146232/police_suspend_four_licences_of_people_tied_to_salini_fireworks_blast"
   },
   {
-    "uid": "urn:uuid:91808080-b9ae-53b6-927d-95e1337322d8",
-    "updateDate": "2026-12-08T14:32:00.0Z",
-    "titleText": "Man accused of assaulting partner, causing facial fractures",
-    "mainText": "From Times of Malta: Man accused of assaulting partner, causing facial fractures. A woman was allegedly assaulted after asking her partner if he had taken cocaine",
-    "redirectionUrl": "https://timesofmalta.com/article/man-accused-assaulting-partner-causing-facial-fractures.1138297"
-  },
-  {
     "uid": "urn:uuid:8334f8f7-195f-503f-91aa-72de3a6aabc1",
     "updateDate": "2026-12-08T11:30:00.0Z",
     "titleText": "Two women evacuated from migrant rescue vessel, brought to Malta for medical treatment",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-08/local-news/Two-women-evacuated-from-migrant-rescue-vessel-brought-to-Malta-for-medical-treatment-6736295334"
   },
   {
-    "uid": "urn:uuid:d395299e-ce8d-543d-8093-1ae61ba4b2cd",
-    "updateDate": "2026-12-08T08:20:00.0Z",
-    "titleText": "PL MEP to present amendment to Gozo's ETS derogation phase out after PN MEP's proposal",
-    "mainText": "From MaltaToday: PL MEP to present amendment to Gozo's ETS derogation phase out after PN MEP's proposal. Labour MEP Thomas Bajada is set to table a plenary amendment aimed at keeping a full, permanent Emissions Trading Scheme (ETS) exemption for shipping between Malta and Gozo.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146231/pl_says_mep_to_present_amendment_to_gozos_ets_derogation_phase_out"
+    "uid": "urn:uuid:ca2e7706-c9ff-5741-a974-70cb284ec724",
+    "updateDate": "2026-12-08T11:19:00.0Z",
+    "titleText": "Two migrant women rescued from sea brought to hospital in Malta",
+    "mainText": "From MaltaToday: Two migrant women rescued from sea brought to hospital in Malta. Two women requiring medical attention were brought ashore at Ċirkewwa by the Armed Forces of Malta (AFM) after being evacuated from a humanitarian rescue vessel off the coast on Tuesday morning.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146234/two_migrant_women_rescued_from_sea_brought_to_hospital_in_malta"
   }
 ]
