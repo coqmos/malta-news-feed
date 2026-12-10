@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:70257960-f596-50a4-b9c2-023c6076f76f",
-    "updateDate": "2026-12-10T09:12:00.0Z",
-    "titleText": "Protecting children online must not come at the expense of privacy – Agius Salib",
-    "mainText": "From Times of Malta: Protecting children online must not come at the expense of privacy – Agius Salib. Maltese MEP to lead socialist group’s negotiations on European Kids Act",
-    "redirectionUrl": "https://timesofmalta.com/article/protecting-children-online-come-expense-privacy-agius-salib.1138361"
+    "uid": "urn:uuid:a13f9e7f-4b21-5e8e-a765-671cece93751",
+    "updateDate": "2026-12-10T10:13:00.0Z",
+    "titleText": "Momentum demands firm date for publication of building codes",
+    "mainText": "From Times of Malta: Momentum demands firm date for publication of building codes. Party calls for clear implementation timetable after BCA pledges to publish draft ‘in the near future’",
+    "redirectionUrl": "https://timesofmalta.com/article/momentum-demands-firm-date-publication-building-codes.1138367"
   },
   {
-    "uid": "urn:uuid:c3746256-5ab1-5e65-82e5-98c9fc0f49b9",
-    "updateDate": "2026-12-10T08:56:00.0Z",
-    "titleText": "Four Heritage Malta employees to face trial over alleged ticket scam",
-    "mainText": "From Times of Malta: Four Heritage Malta employees to face trial over alleged ticket scam. Court rules there is enough evidence to indict all four accused",
-    "redirectionUrl": "https://timesofmalta.com/article/four-heritage-malta-employees-face-trial-alleged-ticket-scam.1138360"
+    "uid": "urn:uuid:608a7daf-3f64-56f2-b63d-9aa75f8c0c26",
+    "updateDate": "2026-12-10T09:58:00.0Z",
+    "titleText": "Lilu King jailed for two years over Sliema assault and bail breaches",
+    "mainText": "From Times of Malta: Lilu King jailed for two years over Sliema assault and bail breaches. Court describes committing an offence while on bail as ‘one of the most serious breaches’ of bail conditions",
+    "redirectionUrl": "https://timesofmalta.com/article/lilu-king-jailed-two-years-sliema-assault-bail-breaches.1138365"
+  },
+  {
+    "uid": "urn:uuid:9a684923-bdcb-50c6-ab6a-0f8bee6116bd",
+    "updateDate": "2026-12-10T09:44:00.0Z",
+    "titleText": "Italy and Malta propose expanding the 5+5 format in the fields of defence and security",
+    "mainText": "From The Malta Independent: Italy and Malta propose expanding the 5+5 format in the fields of defence and security. Italy and Malta are proposing to expand the 5+5 format to include more Mediterranean countries, to strengthen cooperation in security and defence, the government said Thursday.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-10/local-news/Italy-and-Malta-propose-expanding-the-5-5-format-in-the-fields-of-defence-and-security-6736295387"
+  },
+  {
+    "uid": "urn:uuid:42ee4211-a0ba-5709-b10c-a1e53590b791",
+    "updateDate": "2026-12-10T09:42:00.0Z",
+    "titleText": "‘Only a strong Kids Act can protect minors from negative effects of social media’ – Agius Saliba",
+    "mainText": "From The Malta Independent: ‘Only a strong Kids Act can protect minors from negative effects of social media’ – Agius Saliba. MEP Agius Saliba has been appointed as the S&D Group's negotiator on the European Kids Act, the Labour Party said Thursday. In this role, MEP Agius Saliba will lead negotiations on behalf of the S&D Group within the Committee on Civil Liberties.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-10/local-news/Only-a-strong-Kids-Act-can-protect-minors-from-negative-effects-of-social-media-Agius-Saliba-6736295386"
   },
   {
     "uid": "urn:uuid:8d683c3f-e014-518c-8e64-c7f663e02139",
@@ -19,19 +33,5 @@
     "titleText": "Mater Dei IVF clinic cuts wait times by half",
     "mainText": "From MaltaToday: Mater Dei IVF clinic cuts wait times by half. Waiting times for patients seeking IVF treatment through Malta’s public health service have been cut by half, according to the head of the Assisted Reproductive Technology (ART) Clinic.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146186/mater_dei_ivf_clinic_cuts_wait_times_by_half"
-  },
-  {
-    "uid": "urn:uuid:42d4b0dc-1844-52a6-b880-1e571b30e4ee",
-    "updateDate": "2026-12-09T19:41:00.0Z",
-    "titleText": "Agreement signed for €10 million-plus local development programme",
-    "mainText": "From The Malta Independent: Agreement signed for €10 million-plus local development programme. The Local Development Programme Agreement, worth more than €10 million, was signed at an official ceremony at the Għajn Centre in Rabat. The programme includes a national contribution of approximately €1.5 million.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-09/local-news/Agreement-signed-for-10-million-plus-local-development-programme-6736295361"
-  },
-  {
-    "uid": "urn:uuid:91667dab-4e21-5686-86ec-8d91845a9991",
-    "updateDate": "2026-12-09T15:40:00.0Z",
-    "titleText": "Adrian Delia refuses to ask parliamentary questions, says he doesn't have PM's permission",
-    "mainText": "From MaltaToday: Adrian Delia refuses to ask parliamentary questions, says he doesn't have PM's permission. PN MP Adrian Delia has refused to ask parliamentary questions in protest over the finance minister’s response to his question, where the latter cited the prime minister’s instructions that certain questions shouldn’t be answered as they undermine Malta’s interests.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146252/adrian_delia_refuses_to_ask_parliamentary_questions_says_he_doesnt_have_pms_permission"
   }
 ]
