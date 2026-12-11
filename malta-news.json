@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:37f09d3a-7dcd-5a66-bc5a-54ca83a1ad82",
+    "updateDate": "2026-12-11T06:10:00.0Z",
+    "titleText": "Court confirms €150k for heirs of employee dismissed after anxiety breakdown",
+    "mainText": "From Times of Malta: Court confirms €150k for heirs of employee dismissed after anxiety breakdown. Dennis Vella, a senior technical administrator at the airport, collapsed at work in October 2016 and was taken to hospital by ambulance",
+    "redirectionUrl": "https://timesofmalta.com/article/court-confirms-150k-heirs-employee-dismissed-anxiety-breakdown.1138308"
+  },
+  {
+    "uid": "urn:uuid:72de460f-757e-5850-b68b-d93555b64772",
+    "updateDate": "2026-12-11T05:50:00.0Z",
+    "titleText": "Bernice Cilia's brother recalls breaking the news of her murder to her children",
+    "mainText": "From Times of Malta: Bernice Cilia's brother recalls breaking the news of her murder to her children. Siblings tell UN conference of the human cost of femicide and the need for earlier intervention",
+    "redirectionUrl": "https://timesofmalta.com/article/bernice-cassar-brother-recalls-breaking-news-murder-children.1138407"
+  },
+  {
     "uid": "urn:uuid:6636f48a-9f65-58dd-ad26-142726018e03",
     "updateDate": "2026-12-10T18:59:00.0Z",
     "titleText": "Alex Borg asks government to show ‘political maturity’ and support PN omnibus bill on media reforms",
@@ -19,19 +33,5 @@
     "titleText": "Alex Borg slams government for shooting down Opposition omnibus bill",
     "mainText": "From MaltaToday: Alex Borg slams government for shooting down Opposition omnibus bill. The Opposition has slammed government’s vote against its omnibus bill inspired by the recommendations in the Daphne Caruana Galizia Inquiry.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146270/alex_borg_slams_government_after_killing_oppositions_omnibus_bill"
-  },
-  {
-    "uid": "urn:uuid:38cf88ec-d032-5c56-8b44-e4da1e9b6f40",
-    "updateDate": "2026-12-10T17:32:00.0Z",
-    "titleText": "Daphne Caruana Galizia murder mastermind ‘still on the loose’ – Alex Borg",
-    "mainText": "From Times of Malta: Daphne Caruana Galizia murder mastermind ‘still on the loose’ – Alex Borg. Government opposes proposed laws implementing Caruana Galizia inquiry recommendations",
-    "redirectionUrl": "https://timesofmalta.com/article/daphne-caruana-galizia-murder-mastermind-still-loose-alex-borg.1138408"
-  },
-  {
-    "uid": "urn:uuid:c0dc6b20-fd13-5f0d-a788-d046ca9a37f2",
-    "updateDate": "2026-12-10T13:30:00.0Z",
-    "titleText": "Alex Borg says PN is willing to find consensus on governance, journalists' omnibus bills",
-    "mainText": "From MaltaToday: Alex Borg says PN is willing to find consensus on governance, journalists' omnibus bills. Nationalist Leader Alex Borg said he has no problem in finding consensus with government over a pair of omnibus bills drafted by both sides of parliament.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146265/alex_borg_says_pn_is_willing_to_find_consensus_on_governance_journalists_omnibus_bills"
   }
 ]
