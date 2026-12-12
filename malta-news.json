@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:c01b5b4c-ad1b-5a82-9121-c53e08c930f3",
+    "updateDate": "2026-12-12T16:45:00.0Z",
+    "titleText": "Malta’s first indoor athletics facility announced as part of €6.7 million stadium overhaul",
+    "mainText": "From The Malta Independent: Malta’s first indoor athletics facility announced as part of €6.7 million stadium overhaul. Malta is set to get its first-ever indoor athletics facility as part of a major €6.7 million upgrade to the Matthew Micallef St John National Athletics Stadium in Marsa.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-12/local-news/Malta-s-first-indoor-athletics-facility-announced-as-part-of-6-7-million-stadium-overhaul-6736295451"
+  },
+  {
+    "uid": "urn:uuid:c1ddfb8f-74cb-57d1-955c-5274468af4f7",
+    "updateDate": "2026-12-12T16:43:00.0Z",
+    "titleText": "No agreement reached on revision of European Directive governing EU Emissions Trading System",
+    "mainText": "From The Malta Independent: No agreement reached on revision of European Directive governing EU Emissions Trading System. No agreement on the revision of the European Directive governing the EU Emissions Trading System (EU ETS) was reached in spite of long hours of negotiations during the EU Environment Council, the government said Saturday.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-12/local-news/No-agreement-reachedon-revision-of-European-Directive-governing-EU-Emissions-Trading-System-6736295450"
+  },
+  {
     "uid": "urn:uuid:73cd73eb-cdd9-5173-8b9f-fb72b4e26670",
     "updateDate": "2026-12-12T16:34:00.0Z",
     "titleText": "Marsa athletics stadium upgrades to cost €6.7 million",
@@ -14,24 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/no-agreement-eu-emissions-levy-revision.1138495"
   },
   {
-    "uid": "urn:uuid:cbae2441-581e-571d-9373-1cbd7d4a2d81",
-    "updateDate": "2026-12-12T14:25:00.0Z",
-    "titleText": "World’s largest floating book fair returns to Malta for Christmas",
-    "mainText": "From Times of Malta: World’s largest floating book fair returns to Malta for Christmas. The Logos Hope offers more than 5,000 book titles and will welcome visitors throughout the festive season",
-    "redirectionUrl": "https://timesofmalta.com/article/world-largest-floating-book-fair-returns-malta-christmas.1138492"
-  },
-  {
-    "uid": "urn:uuid:2ce39bcf-6960-536d-912b-72f023dde103",
-    "updateDate": "2026-12-12T13:23:00.0Z",
-    "titleText": "Give citizens a say in constitutional reform, Repubblika urges",
-    "mainText": "From Times of Malta: Give citizens a say in constitutional reform, Repubblika urges. NGO says reform requires more than an exchange of bills drawn up by the two political parties",
-    "redirectionUrl": "https://timesofmalta.com/article/give-citizens-say-constitutional-reform-repubblika-urges.1138468"
-  },
-  {
-    "uid": "urn:uuid:47bb0e7f-4d41-5b27-9773-163079f54af9",
-    "updateDate": "2026-12-12T11:02:00.0Z",
-    "titleText": "Sliema pavement sacrificed for 'temporary' substation",
-    "mainText": "From Times of Malta: Sliema pavement sacrificed for 'temporary' substation. Enemalta says residents inconvenienced to accommodate works at Michael Stivala project",
-    "redirectionUrl": "https://timesofmalta.com/article/sliema-pavement-substation-townsquare-enemalta-stivala.1138480"
+    "uid": "urn:uuid:54efbd20-b1f3-5fe3-9046-864eb6d1295d",
+    "updateDate": "2026-12-12T10:03:00.0Z",
+    "titleText": "MEP Peter Agius urges EU action as lithium-ion battery rules delay Christmas deliveries to Malta",
+    "mainText": "From The Malta Independent: MEP Peter Agius urges EU action as lithium-ion battery rules delay Christmas deliveries to Malta. Consumers in Malta are reporting failed deliveries of several products with lithium ion batteries, with shipments returned to seller at security screening as 'dangerous goods', Nationalist Party MEP Peter Agius told The Malta Independent.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-12/local-news/MEP-Peter-Agius-urges-EU-action-as-lithium-ion-battery-rules-delay-Christmas-deliveries-to-Malta-6736295446"
   }
 ]
