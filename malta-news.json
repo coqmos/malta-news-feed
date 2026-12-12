@@ -1,10 +1,17 @@
 [
   {
-    "uid": "urn:uuid:da004aec-5dee-5ac1-aad9-6bff65655fca",
-    "updateDate": "2026-12-11T18:06:00.0Z",
-    "titleText": "Data breach affects 500,000 Ryanair passengers",
-    "mainText": "From Times of Malta: Data breach affects 500,000 Ryanair passengers. Names, contact details and booking references compromised but no payment information affected",
-    "redirectionUrl": "https://timesofmalta.com/article/data-breach-affects-500000-ryanair-passengers.1138467"
+    "uid": "urn:uuid:509c4a4c-a5cf-5631-b78d-890766bb38d5",
+    "updateDate": "2026-12-12T05:55:00.0Z",
+    "titleText": "When the people of Lija and Attard turned to the grand masters for help",
+    "mainText": "From Times of Malta: When the people of Lija and Attard turned to the grand masters for help. Petitions written between 1607 and 1721 reveal the hardships and hopes of ordinary Maltese under the Knights",
+    "redirectionUrl": "https://timesofmalta.com/article/petitions-three-villages-lija-attard-balzan1607-1721.1138001"
+  },
+  {
+    "uid": "urn:uuid:ade93da4-ad52-540c-8a00-0365cd2aad3a",
+    "updateDate": "2026-12-12T05:35:00.0Z",
+    "titleText": "EU ban on cage farming could threaten local egg producers",
+    "mainText": "From Times of Malta: EU ban on cage farming could threaten local egg producers. Farmers say Malta's limited land means a ban on cages would wipe out the local egg market",
+    "redirectionUrl": "https://timesofmalta.com/article/eu-ban-cage-farming-threaten-local-egg-producers.1138466"
   },
   {
     "uid": "urn:uuid:d086bc1f-ac03-5353-aa4a-ba27586d9eb9",
@@ -12,13 +19,6 @@
     "titleText": "BirdLife Malta ‘disappointed’ as court rejects legal challenge on 2022 spring hunting season",
     "mainText": "From The Malta Independent: BirdLife Malta ‘disappointed’ as court rejects legal challenge on 2022 spring hunting season. BirdLife Malta said Friday it is disappointed by today's court judgment rejecting its legal challenge to the 2022 spring hunting season for Turtle-doves.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-11/local-news/BirdLife-Malta-disappointed-as-court-rejects-legal-challenge-on-2022-spring-hunting-season-6736295415"
-  },
-  {
-    "uid": "urn:uuid:2ce0ff8e-92b3-58cd-9f6f-3ca0eba88caf",
-    "updateDate": "2026-12-11T16:24:00.0Z",
-    "titleText": "Parking squeeze as airport gears up for Christmas rush",
-    "mainText": "From Times of Malta: Parking squeeze as airport gears up for Christmas rush. December 27 is set to be the busiest day for the airport with 10,000 more passengers than daily average",
-    "redirectionUrl": "https://timesofmalta.com/article/avoid-driving-airport-festive-season-says-mia.1138462"
   },
   {
     "uid": "urn:uuid:530cf880-fdf9-5163-8d83-cdb20905aa73",
