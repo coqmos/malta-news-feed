@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:4d3bb9f3-0344-5378-909d-81ef7ef9cc88",
+    "updateDate": "2026-12-13T05:00:00.0Z",
+    "titleText": "GWU to represent Malta's EU workers at Dar Malta",
+    "mainText": "From Times of Malta: GWU to represent Malta's EU workers at Dar Malta. Union secures majority representation for workers at permanent representation in Brussels",
+    "redirectionUrl": "https://timesofmalta.com/article/gwu-represent-malta-eu-workers-dar-malta.1138478"
+  },
+  {
     "uid": "urn:uuid:c01b5b4c-ad1b-5a82-9121-c53e08c930f3",
     "updateDate": "2026-12-12T16:45:00.0Z",
     "titleText": "Malta’s first indoor athletics facility announced as part of €6.7 million stadium overhaul",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/marsa-athletics-stadium-upgrades-cost-67-million.1138498"
   },
   {
-    "uid": "urn:uuid:59668169-4638-5ec3-a299-501bf98f900c",
-    "updateDate": "2026-12-12T15:49:00.0Z",
-    "titleText": "No agreement on EU emissions levy revision",
-    "mainText": "From Times of Malta: No agreement on EU emissions levy revision. Critics argue the Emissions Trading System disproportionately affects Malta",
-    "redirectionUrl": "https://timesofmalta.com/article/no-agreement-eu-emissions-levy-revision.1138495"
-  },
-  {
-    "uid": "urn:uuid:54efbd20-b1f3-5fe3-9046-864eb6d1295d",
-    "updateDate": "2026-12-12T10:03:00.0Z",
-    "titleText": "MEP Peter Agius urges EU action as lithium-ion battery rules delay Christmas deliveries to Malta",
-    "mainText": "From The Malta Independent: MEP Peter Agius urges EU action as lithium-ion battery rules delay Christmas deliveries to Malta. Consumers in Malta are reporting failed deliveries of several products with lithium ion batteries, with shipments returned to seller at security screening as 'dangerous goods', Nationalist Party MEP Peter Agius told The Malta Independent.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-12/local-news/MEP-Peter-Agius-urges-EU-action-as-lithium-ion-battery-rules-delay-Christmas-deliveries-to-Malta-6736295446"
+    "uid": "urn:uuid:ea1a7b9b-9b28-530d-ba88-e7d15e8a4b01",
+    "updateDate": "2026-12-12T10:07:00.0Z",
+    "titleText": "Malta rises to 22nd in UN Human Development Index",
+    "mainText": "From MaltaToday: Malta rises to 22nd in UN Human Development Index. Malta has risen two places in the United Nations Human Development Index to 22nd place, as the government reported progress on 82 of the 100 targets set out in its Malta Vision 2050 strategy.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146292/malta_rises_to_22nd_in_un_human_development_index_government_says"
   }
 ]
