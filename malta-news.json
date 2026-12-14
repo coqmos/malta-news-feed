@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:e5640113-ae5e-561c-8b6d-7bfc8dc27816",
+    "updateDate": "2026-12-14T08:49:00.0Z",
+    "titleText": "A proposed apartment block in Bidnija aims to coexist with an ancient tomb",
+    "mainText": "From Times of Malta: A proposed apartment block in Bidnija aims to coexist with an ancient tomb. A developer presents a novel solution to SCH objections. But residents are not impressed",
+    "redirectionUrl": "https://timesofmalta.com/article/apartment-block-bidnija-ancient-tomb-columns.1138298"
+  },
+  {
     "uid": "urn:uuid:381d4e78-c837-5821-a298-9e7f7b3b757f",
     "updateDate": "2026-12-14T07:46:00.0Z",
     "titleText": "President’s call for electoral system reform should be heeded - Momentum",
@@ -14,24 +21,17 @@
     "redirectionUrl": "https://timesofmalta.com/article/17-found-malta-illegally.1138544"
   },
   {
-    "uid": "urn:uuid:06e8f28d-454a-5757-8bae-cf8082efe11b",
-    "updateDate": "2026-12-14T06:17:00.0Z",
-    "titleText": "Swieqi residents angered over PA rezoning for flats",
-    "mainText": "From Times of Malta: Swieqi residents angered over PA rezoning for flats. Another stab in the back of the locality’s well-being and future",
-    "redirectionUrl": "https://timesofmalta.com/article/swieqi-residents-angered-pa-rezoning-flats.1138489"
+    "uid": "urn:uuid:6b6ebb9e-0028-5b91-b93e-56db9567e683",
+    "updateDate": "2026-12-14T05:00:00.0Z",
+    "titleText": "Inheritances make Maltese households 57% wealthier",
+    "mainText": "From MaltaToday: Inheritances make Maltese households 57% wealthier. Households receiving gifts and inheritances have an average net wealth of €349,516, compared with €221,987 among those receiving no family transfers, according to the Central Bank of Malta.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146295/inheritances_make_maltese_households_57_wealthier"
   },
   {
-    "uid": "urn:uuid:30afd8c4-bbdc-5d57-b3b1-cc5c501d941d",
-    "updateDate": "2026-12-13T09:06:00.0Z",
-    "titleText": "Momentum urges government to explore hydrogen and compressed-air energy storage",
-    "mainText": "From The Malta Independent: Momentum urges government to explore hydrogen and compressed-air energy storage. Momentum has called on the government to diversify Malta's energy-storage strategy by exploring alternatives to large-scale battery systems, including green hydrogen and compressed-air technology.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-13/local-news/Momentum-urges-government-to-explore-hydrogen-and-compressed-air-energy-storage-6736295468"
-  },
-  {
-    "uid": "urn:uuid:e530877c-1795-50ed-a446-56dcfcc90135",
-    "updateDate": "2026-12-13T09:01:00.0Z",
-    "titleText": "Prime Minister inaugurates luxury boutique hotel in restored historic Victoria building",
-    "mainText": "From The Malta Independent: Prime Minister inaugurates luxury boutique hotel in restored historic Victoria building. A historic residence in the heart of Victoria, Gozo, has been transformed into a 16-room luxury boutique hotel, Palazzo Giuseppe, while retaining its original architectural features and elements linked to the history of the family that owns the property.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-13/local-news/Prime-Minister-inaugurates-luxury-boutique-hotel-in-restored-historic-Victoria-building-6736295467"
+    "uid": "urn:uuid:1e9f8158-4b35-5791-a32c-576a4e79fcdb",
+    "updateDate": "2026-12-13T14:19:00.0Z",
+    "titleText": "Republic Day 2026: 11 honoured for their service to the Republic",
+    "mainText": "From MaltaToday: Republic Day 2026: 11 honoured for their service to the Republic. President Myriam Spiteri Debono has paid tribute, on behalf of the government and people of Malta, to 11 individuals who have distinguished themselves in various fields. This year's investiture ceremony took place at the Palace in Valletta on Sunday 13 December 2026.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146324/republic_day_2026_11_honoured_for_their_service_to_the_republic"
   }
 ]
