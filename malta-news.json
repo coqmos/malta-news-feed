@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:cdc772a8-a35c-5953-96d6-e1f0246439aa",
+    "updateDate": "2026-12-14T09:45:00.0Z",
+    "titleText": "11 residents still homeless after Swatar blast, despite €1,000 government grant",
+    "mainText": "From Times of Malta: 11 residents still homeless after Swatar blast, despite €1,000 government grant. An illegal kitchen was found under the building that housed shops and apartments",
+    "redirectionUrl": "https://timesofmalta.com/article/residents-still-homeless-swatar-blast-despite-1000-government-grant.1138552"
+  },
+  {
+    "uid": "urn:uuid:f71b0fa4-3765-5243-b15d-7c324e1c726e",
+    "updateDate": "2026-12-14T08:59:00.0Z",
+    "titleText": "Momentum urges government and opposition to introduce 3% national electoral threshold",
+    "mainText": "From The Malta Independent: Momentum urges government and opposition to introduce 3% national electoral threshold. Following President Myriam Spiteri Debono's Republic Day address highlighting the lack of parliamentary representation for smaller parties, political party Momentum has called on both the government and the Opposition to introduce a national electoral quota.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-14/local-news/Momentum-urges-government-and-opposition-to-introduce-3-national-electoral-threshold-6736295481"
+  },
+  {
     "uid": "urn:uuid:e5640113-ae5e-561c-8b6d-7bfc8dc27816",
     "updateDate": "2026-12-14T08:49:00.0Z",
     "titleText": "A proposed apartment block in Bidnija aims to coexist with an ancient tomb",
@@ -7,18 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/apartment-block-bidnija-ancient-tomb-columns.1138298"
   },
   {
-    "uid": "urn:uuid:381d4e78-c837-5821-a298-9e7f7b3b757f",
-    "updateDate": "2026-12-14T07:46:00.0Z",
-    "titleText": "President’s call for electoral system reform should be heeded - Momentum",
-    "mainText": "From Times of Malta: President’s call for electoral system reform should be heeded - Momentum. 'Democracy should be about ensuring every vote carries equal weight'",
-    "redirectionUrl": "https://timesofmalta.com/article/president-call-electoral-system-reform-heeded-momentum.1138546"
-  },
-  {
-    "uid": "urn:uuid:a7a1271b-63ef-500c-bf29-ee00bbd1e498",
-    "updateDate": "2026-12-14T06:23:00.0Z",
-    "titleText": "17 found to be in Malta illegally",
-    "mainText": "From Times of Malta: 17 found to be in Malta illegally. Repatriation procedures launched",
-    "redirectionUrl": "https://timesofmalta.com/article/17-found-malta-illegally.1138544"
+    "uid": "urn:uuid:2189a151-3e1f-51b5-a0a2-9dabfbeb8d7f",
+    "updateDate": "2026-12-14T08:32:00.0Z",
+    "titleText": "PL says Parliament vote on budget a ‘test’ for PN",
+    "mainText": "From The Malta Independent: PL says Parliament vote on budget a ‘test’ for PN. The Labour Party said Monday that today's parliamentary vote on the budget will be a test for the Opposition. \"Today, Parliament will take an important vote.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-14/local-news/PL-says-Parliament-vote-on-budget-a-test-for-PN-6736295480"
   },
   {
     "uid": "urn:uuid:6b6ebb9e-0028-5b91-b93e-56db9567e683",
@@ -26,12 +33,5 @@
     "titleText": "Inheritances make Maltese households 57% wealthier",
     "mainText": "From MaltaToday: Inheritances make Maltese households 57% wealthier. Households receiving gifts and inheritances have an average net wealth of €349,516, compared with €221,987 among those receiving no family transfers, according to the Central Bank of Malta.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146295/inheritances_make_maltese_households_57_wealthier"
-  },
-  {
-    "uid": "urn:uuid:1e9f8158-4b35-5791-a32c-576a4e79fcdb",
-    "updateDate": "2026-12-13T14:19:00.0Z",
-    "titleText": "Republic Day 2026: 11 honoured for their service to the Republic",
-    "mainText": "From MaltaToday: Republic Day 2026: 11 honoured for their service to the Republic. President Myriam Spiteri Debono has paid tribute, on behalf of the government and people of Malta, to 11 individuals who have distinguished themselves in various fields. This year's investiture ceremony took place at the Palace in Valletta on Sunday 13 December 2026.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146324/republic_day_2026_11_honoured_for_their_service_to_the_republic"
   }
 ]
