@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:0665da91-e5fd-5b0a-8f4a-5c478ef743e1",
+    "updateDate": "2026-12-15T07:45:00.0Z",
+    "titleText": "Have you seen the new euro banknotes?",
+    "mainText": "From Times of Malta: Have you seen the new euro banknotes? The new banknotes will replace the current ones, which date back to the launch of euro cash in 2002",
+    "redirectionUrl": "https://timesofmalta.com/article/seen-new-euro-banknotes.1138597"
+  },
+  {
+    "uid": "urn:uuid:e5f35ed6-83c1-537c-a664-3b7988e58ce9",
+    "updateDate": "2026-12-15T07:25:00.0Z",
+    "titleText": "Blue Lagoon’s future opens up to virtual visitors",
+    "mainText": "From Times of Malta: Blue Lagoon’s future opens up to virtual visitors. An interactive web app will use video game technology to allow people to switch between the landscape as it looks today and how it could look in the future",
+    "redirectionUrl": "https://timesofmalta.com/article/wait-blue-lagoon-future-opens-virtual-visitor.1138484"
+  },
+  {
     "uid": "urn:uuid:fa2246bc-b283-5463-b22f-99b59843eb42",
     "updateDate": "2026-12-15T06:28:00.0Z",
     "titleText": "Minister to consider wider tagging and house arrests to ease prison overcrowding",
@@ -7,11 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/minister-look-wider-tagging-house-arrests-ease-overcrowded-prison.1138590"
   },
   {
-    "uid": "urn:uuid:15436364-307f-5083-b06b-0852b19f7a8c",
-    "updateDate": "2026-12-15T05:29:00.0Z",
-    "titleText": "Six months on, major cultural entities still waiting for new boards",
-    "mainText": "From Times of Malta: Six months on, major cultural entities still waiting for new boards. Minster Agius Galea is taking time to consult, observe, and establish a clear vision for his portfolio before appointing new members",
-    "redirectionUrl": "https://timesofmalta.com/article/six-months-on-major-cultural-entities-still-waiting-new-boards.1138555"
+    "uid": "urn:uuid:fb2f169c-3b6a-50d6-84aa-477d665196a7",
+    "updateDate": "2026-12-14T16:10:00.0Z",
+    "titleText": "Court sends €474 million Pixkerija tender back to square one, says procurement watchdog overstepped the mark",
+    "mainText": "From MaltaToday: Court sends €474 million Pixkerija tender back to square one, says procurement watchdog overstepped the mark. The Public Contracts Review Board ordered parts of Carmelo Stivala Group's bid for Valletta's Old Fish Market to be disclosed to its rival, even though Bonnici Brothers had not asked it to, the Court of Appeal found on Monday.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146340/court_sends_474_million_pixkerija_tender_back_to_square_one_says_procurement_watchdog_overstepped_the_mark"
   },
   {
     "uid": "urn:uuid:2d9ebb24-2536-5d70-a029-bb636fbabbe1",
@@ -19,19 +33,5 @@
     "titleText": "Government votes against PN's omnibus bill on public inquiry reforms",
     "mainText": "From MaltaToday: Government votes against PN's omnibus bill on public inquiry reforms. Parliament has voted against the Nationalist Party's omnibus bill on Monday, which sought to implement key recommendations of the Daphne Caruana Galizia public inquiry.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146336/government_votes_against_pns_omnibus_bill_on_public_inquiry_reforms"
-  },
-  {
-    "uid": "urn:uuid:77bde3e0-814d-5b1b-a6fa-054fcff23bbd",
-    "updateDate": "2026-12-14T13:30:00.0Z",
-    "titleText": "Parliament rises for Christmas recess after approving Budget 2027",
-    "mainText": "From MaltaToday: Parliament rises for Christmas recess after approving Budget 2027. Parliament has risen for a four-week Christmas recess on Monday after approving the government's Budget 2027, 39 MPs voting in favour and 33 against. During Monday afternoon's Parliamentary sitting, MPs voted on funding allocations for each ministry.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146335/parliament_rises_for_christmas_recess_after_approving_2027_budget"
-  },
-  {
-    "uid": "urn:uuid:2189a151-3e1f-51b5-a0a2-9dabfbeb8d7f",
-    "updateDate": "2026-12-14T08:32:00.0Z",
-    "titleText": "PL says Parliament vote on budget a ‘test’ for PN",
-    "mainText": "From The Malta Independent: PL says Parliament vote on budget a ‘test’ for PN. The Labour Party said Monday that today's parliamentary vote on the budget will be a test for the Opposition. \"Today, Parliament will take an important vote.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-14/local-news/PL-says-Parliament-vote-on-budget-a-test-for-PN-6736295480"
   }
 ]
