@@ -1,24 +1,31 @@
 [
   {
-    "uid": "urn:uuid:12aa348a-f156-5a82-bde3-75e5f67731fa",
-    "updateDate": "2026-12-14T11:00:00.0Z",
-    "titleText": "Abela and Borg flex their muscles for L-Istrina",
-    "mainText": "From Times of Malta: Abela and Borg flex their muscles for L-Istrina. Prime Minister and Opposition leader put political differences aside in a promotional video for the annual charity fundraiser",
-    "redirectionUrl": "https://timesofmalta.com/article/abela-borg-flex-muscles-listrina.1138558"
+    "uid": "urn:uuid:fa2246bc-b283-5463-b22f-99b59843eb42",
+    "updateDate": "2026-12-15T06:28:00.0Z",
+    "titleText": "Minister to consider wider tagging and house arrests to ease prison overcrowding",
+    "mainText": "From Times of Malta: Minister to consider wider tagging and house arrests to ease prison overcrowding. In a wide-ranging interview with Times of Malta, Glenn Bedingfield also called for a discussion on keeping Malta’s most dangerous inmates more strictly apart from the rest",
+    "redirectionUrl": "https://timesofmalta.com/article/minister-look-wider-tagging-house-arrests-ease-overcrowded-prison.1138590"
   },
   {
-    "uid": "urn:uuid:9af4e3c1-b410-5727-b843-b73c12a4c417",
-    "updateDate": "2026-12-14T10:36:00.0Z",
-    "titleText": "28-year-old held for suspected drug-trafficking",
-    "mainText": "From Times of Malta: 28-year-old held for suspected drug-trafficking. Sachets were found in his possession in Paceville",
-    "redirectionUrl": "https://timesofmalta.com/article/28yearold-held-suspected-drugtrafficking.1138559"
+    "uid": "urn:uuid:15436364-307f-5083-b06b-0852b19f7a8c",
+    "updateDate": "2026-12-15T05:29:00.0Z",
+    "titleText": "Six months on, major cultural entities still waiting for new boards",
+    "mainText": "From Times of Malta: Six months on, major cultural entities still waiting for new boards. Minster Agius Galea is taking time to consult, observe, and establish a clear vision for his portfolio before appointing new members",
+    "redirectionUrl": "https://timesofmalta.com/article/six-months-on-major-cultural-entities-still-waiting-new-boards.1138555"
   },
   {
-    "uid": "urn:uuid:f71b0fa4-3765-5243-b15d-7c324e1c726e",
-    "updateDate": "2026-12-14T08:59:00.0Z",
-    "titleText": "Momentum urges government and opposition to introduce 3% national electoral threshold",
-    "mainText": "From The Malta Independent: Momentum urges government and opposition to introduce 3% national electoral threshold. Following President Myriam Spiteri Debono's Republic Day address highlighting the lack of parliamentary representation for smaller parties, political party Momentum has called on both the government and the Opposition to introduce a national electoral quota.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-14/local-news/Momentum-urges-government-and-opposition-to-introduce-3-national-electoral-threshold-6736295481"
+    "uid": "urn:uuid:2d9ebb24-2536-5d70-a029-bb636fbabbe1",
+    "updateDate": "2026-12-14T15:23:00.0Z",
+    "titleText": "Government votes against PN's omnibus bill on public inquiry reforms",
+    "mainText": "From MaltaToday: Government votes against PN's omnibus bill on public inquiry reforms. Parliament has voted against the Nationalist Party's omnibus bill on Monday, which sought to implement key recommendations of the Daphne Caruana Galizia public inquiry.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146336/government_votes_against_pns_omnibus_bill_on_public_inquiry_reforms"
+  },
+  {
+    "uid": "urn:uuid:77bde3e0-814d-5b1b-a6fa-054fcff23bbd",
+    "updateDate": "2026-12-14T13:30:00.0Z",
+    "titleText": "Parliament rises for Christmas recess after approving Budget 2027",
+    "mainText": "From MaltaToday: Parliament rises for Christmas recess after approving Budget 2027. Parliament has risen for a four-week Christmas recess on Monday after approving the government's Budget 2027, 39 MPs voting in favour and 33 against. During Monday afternoon's Parliamentary sitting, MPs voted on funding allocations for each ministry.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146335/parliament_rises_for_christmas_recess_after_approving_2027_budget"
   },
   {
     "uid": "urn:uuid:2189a151-3e1f-51b5-a0a2-9dabfbeb8d7f",
@@ -26,12 +33,5 @@
     "titleText": "PL says Parliament vote on budget a ‘test’ for PN",
     "mainText": "From The Malta Independent: PL says Parliament vote on budget a ‘test’ for PN. The Labour Party said Monday that today's parliamentary vote on the budget will be a test for the Opposition. \"Today, Parliament will take an important vote.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-14/local-news/PL-says-Parliament-vote-on-budget-a-test-for-PN-6736295480"
-  },
-  {
-    "uid": "urn:uuid:6b6ebb9e-0028-5b91-b93e-56db9567e683",
-    "updateDate": "2026-12-14T05:00:00.0Z",
-    "titleText": "Inheritances make Maltese households 57% wealthier",
-    "mainText": "From MaltaToday: Inheritances make Maltese households 57% wealthier. Households receiving gifts and inheritances have an average net wealth of €349,516, compared with €221,987 among those receiving no family transfers, according to the Central Bank of Malta.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146295/inheritances_make_maltese_households_57_wealthier"
   }
 ]
