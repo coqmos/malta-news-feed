@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:3a7fccb0-9866-5989-b35b-14fc2f81be10",
+    "updateDate": "2026-12-15T09:55:00.0Z",
+    "titleText": "Heroin possession case comes to an end after 15 years",
+    "mainText": "From Times of Malta: Heroin possession case comes to an end after 15 years. The accused is spared prison after court takes into account successful drug rehabilitation and lengthy proceedings",
+    "redirectionUrl": "https://timesofmalta.com/article/heroin-possession-case-comes-end-15-years.1138605"
+  },
+  {
+    "uid": "urn:uuid:c6c00d76-d792-52bc-bbdc-b80f45c45910",
+    "updateDate": "2026-12-15T09:35:00.0Z",
+    "titleText": "Six-year prison sentence upheld over importation of one kilogramme of cannabis",
+    "mainText": "From The Malta Independent: Six-year prison sentence upheld over importation of one kilogramme of cannabis. The Court of Criminal Appeal has confirmed a six-year prison sentence and a €10,000 fine imposed on 38-year-old Ahmed Walid Askarzada from Afghanistan after he was found guilty of cannabis importation, trafficking and possession.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-15/local-news/Six-year-prison-sentence-upheld-over-importation-of-one-kilogramme-of-cannabis-6736295507"
+  },
+  {
     "uid": "urn:uuid:03fe68d2-cb59-5107-a13b-375dcad6f173",
     "updateDate": "2026-12-15T08:59:00.0Z",
     "titleText": "Government jobs ‘key pull factor’ in private sector resignations",
@@ -7,18 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/government-jobs-key-pull-factor-private-sector-resignations.1138584"
   },
   {
-    "uid": "urn:uuid:9e3786a2-152e-5cc0-abee-822552ffd3ed",
-    "updateDate": "2026-12-15T08:55:00.0Z",
-    "titleText": "UPE calls for school planning to 2035",
-    "mainText": "From Times of Malta: UPE calls for school planning to 2035. Union says plan should include early funding",
-    "redirectionUrl": "https://timesofmalta.com/article/upe-calls-school-planning-2035.1138601"
-  },
-  {
-    "uid": "urn:uuid:0665da91-e5fd-5b0a-8f4a-5c478ef743e1",
-    "updateDate": "2026-12-15T07:45:00.0Z",
-    "titleText": "Have you seen the new euro banknotes?",
-    "mainText": "From Times of Malta: Have you seen the new euro banknotes? The new banknotes will replace the current ones, which date back to the launch of euro cash in 2002",
-    "redirectionUrl": "https://timesofmalta.com/article/seen-new-euro-banknotes.1138597"
+    "uid": "urn:uuid:d988b607-8b8c-5bc7-b44f-4394c0ed81db",
+    "updateDate": "2026-12-15T08:32:00.0Z",
+    "titleText": "Ta' Qali gravel project approved after completion, NAO finds",
+    "mainText": "From The Malta Independent: Ta' Qali gravel project approved after completion, NAO finds. The National Audit Office has found that the bill for replacing grass with gravel at Ta' Qali's picnic area was approved only after the work was finished, bypassing normal procurement rules. The controversy began in 2025 when visitors noticed gravel covering the once-grassy picnic space.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-15/local-news/Ta-Qali-gravel-project-approved-after-completion-NAO-finds-6736295504"
   },
   {
     "uid": "urn:uuid:fb2f169c-3b6a-50d6-84aa-477d665196a7",
@@ -26,12 +33,5 @@
     "titleText": "Court sends €474 million Pixkerija tender back to square one, says procurement watchdog overstepped the mark",
     "mainText": "From MaltaToday: Court sends €474 million Pixkerija tender back to square one, says procurement watchdog overstepped the mark. The Public Contracts Review Board ordered parts of Carmelo Stivala Group's bid for Valletta's Old Fish Market to be disclosed to its rival, even though Bonnici Brothers had not asked it to, the Court of Appeal found on Monday.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146340/court_sends_474_million_pixkerija_tender_back_to_square_one_says_procurement_watchdog_overstepped_the_mark"
-  },
-  {
-    "uid": "urn:uuid:2d9ebb24-2536-5d70-a029-bb636fbabbe1",
-    "updateDate": "2026-12-14T15:23:00.0Z",
-    "titleText": "Government votes against PN's omnibus bill on public inquiry reforms",
-    "mainText": "From MaltaToday: Government votes against PN's omnibus bill on public inquiry reforms. Parliament has voted against the Nationalist Party's omnibus bill on Monday, which sought to implement key recommendations of the Daphne Caruana Galizia public inquiry.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146336/government_votes_against_pns_omnibus_bill_on_public_inquiry_reforms"
   }
 ]
