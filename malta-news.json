@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:6452ab54-bb23-5413-a306-db95f257ccb1",
+    "updateDate": "2026-12-15T17:36:00.0Z",
+    "titleText": "Labour MEP welcomes easing of EU car emissions targets",
+    "mainText": "From Times of Malta: Labour MEP welcomes easing of EU car emissions targets. Labour MEP Daniel Attard negotiated the position of the S&D in the Committee on Industry, Research and Energy",
+    "redirectionUrl": "https://timesofmalta.com/article/labour-mep-welcomes-easing-eu-car-emissions-targets.1138641"
+  },
+  {
     "uid": "urn:uuid:1e7b7493-e3dd-5e6f-859c-8299ea14ce84",
     "updateDate": "2026-12-15T16:20:00.0Z",
     "titleText": "UK authorities track down elusive Vitals expert Jeremy Harbinson",
     "mainText": "From Times of Malta: UK authorities track down elusive Vitals expert Jeremy Harbinson. Forensic accountants ordered to testify in hospitals corruption case tomorrow",
     "redirectionUrl": "https://timesofmalta.com/article/uk-authorities-track-elusive-vitals-expert-jeremy-harbinson.1138638"
-  },
-  {
-    "uid": "urn:uuid:b1548d54-26b3-54c3-9b07-d920d5310840",
-    "updateDate": "2026-12-15T16:00:00.0Z",
-    "titleText": "Ta’ Ġiorni shooting accused ‘decided to take the law into his own hands’",
-    "mainText": "From Times of Malta: Ta’ Ġiorni shooting accused ‘decided to take the law into his own hands’. Inspector recounts interrogation of 74-year-old accused of shooting two police officers",
-    "redirectionUrl": "https://timesofmalta.com/article/ta-giorni-shooting-accused-decided-take-law-hands.1138636"
   },
   {
     "uid": "urn:uuid:fb660d91-da20-5495-95d3-fc360c07acf1",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-15/local-news/Three-residents-evacuated-safely-following-early-morning-house-fire-in-Paola-6736295516"
   },
   {
-    "uid": "urn:uuid:969db580-79bf-533e-abaa-55e3ffde475d",
-    "updateDate": "2026-12-15T10:46:00.0Z",
-    "titleText": "Fiscal watchdog warns government over high expenditure forecasts",
-    "mainText": "From MaltaToday: Fiscal watchdog warns government over high expenditure forecasts. The Malta Fiscal Advisory Council (MFAC) has warned government over its expenditure which is projected to substantially exceed its annual limit this year and in 2027.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146351/fiscal_watchdog_warns_government_over_high_expenditure_forecasts"
+    "uid": "urn:uuid:77b7cd6e-de72-5e38-b828-f8ba397c8bc4",
+    "updateDate": "2026-12-15T12:25:00.0Z",
+    "titleText": "Malta among EU's fastest-growing economies but daily stress remains high",
+    "mainText": "From MaltaToday: Malta among EU's fastest-growing economies but daily stress remains high. Malta has emerged as one of the EU's fastest-growing economies, yet six years of wellbeing research have placed the country among those reporting the highest levels of daily stress and worry.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146355/malta_among_eus_fastestgrowing_economies_but_daily_stress_remains_high"
   }
 ]
