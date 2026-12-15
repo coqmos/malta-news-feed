@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:fb431cfe-fc1f-57d1-bc5b-0c7a559df2c5",
+    "updateDate": "2026-12-15T15:00:00.0Z",
+    "titleText": "Court upholds three-year jail term for masseur who sexually assaulted client",
+    "mainText": "From Times of Malta: Court upholds three-year jail term for masseur who sexually assaulted client. Judge dismisses arguments over inconsistencies in victim’s testimony and severity of punishment",
+    "redirectionUrl": "https://timesofmalta.com/article/court-upholds-threeyear-jail-term-masseur-sexually-assaulted-client.1138627"
+  },
+  {
     "uid": "urn:uuid:d2e13530-de3d-5f7d-8fef-eba78174fedc",
     "updateDate": "2026-12-15T13:44:00.0Z",
     "titleText": "Over 3,100 married women to receive a pension for the first time",
     "mainText": "From Times of Malta: Over 3,100 married women to receive a pension for the first time. Scheme allowing spouses to transfer surplus social security contributions to begin in early 2027",
     "redirectionUrl": "https://timesofmalta.com/article/3100-married-women-receive-pension-first-time.1138622"
-  },
-  {
-    "uid": "urn:uuid:ca1902a4-0765-5794-b12b-e3690f57c4f8",
-    "updateDate": "2026-12-15T13:43:00.0Z",
-    "titleText": "Three evacuated after fire at Paola home",
-    "mainText": "From Times of Malta: Three evacuated after fire at Paola home. Firefighters were called shortly before 2am",
-    "redirectionUrl": "https://timesofmalta.com/article/three-evacuated-fire-paola-home.1138621"
   },
   {
     "uid": "urn:uuid:87b224b1-8ae9-5973-a4b0-5d68709bfef2",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-15/local-news/Masseur-loses-appeal-against-three-year-prison-sentence-for-sexually-assaulting-client-6736295512"
   },
   {
-    "uid": "urn:uuid:8ab094c9-b4aa-551c-b8e1-4c26e240ae33",
-    "updateDate": "2026-12-15T05:00:00.0Z",
-    "titleText": "Marsalforn breakwater could render millions if it includes a ferry terminal",
-    "mainText": "From MaltaToday: Marsalforn breakwater could render millions if it includes a ferry terminal. A passenger terminal at Marsalforn could generate €12.6 million in annual economic benefits, more than five times its estimated yearly public costs. The figure emerges from a feasibility study by the Gozo Regional Development Authority published last week.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146299/marsalforn_breakwater_could_render_millions_if_it_includes_a_ferry_terminal"
+    "uid": "urn:uuid:969db580-79bf-533e-abaa-55e3ffde475d",
+    "updateDate": "2026-12-15T10:46:00.0Z",
+    "titleText": "Fiscal watchdog warns government over high expenditure forecasts",
+    "mainText": "From MaltaToday: Fiscal watchdog warns government over high expenditure forecasts. The Malta Fiscal Advisory Council (MFAC) has warned government over its expenditure which is projected to substantially exceed its annual limit this year and in 2027.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146351/fiscal_watchdog_warns_government_over_high_expenditure_forecasts"
   }
 ]
