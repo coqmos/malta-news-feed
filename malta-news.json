@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:2d40db0c-0c3d-5b07-8ebc-e393c60baa75",
+    "updateDate": "2026-12-16T18:35:00.0Z",
+    "titleText": "'Shameful and disgraceful’: equality minister condemns attack on cab driver",
+    "mainText": "From Times of Malta: 'Shameful and disgraceful’: equality minister condemns attack on cab driver. ‘Drivers are not punching bags’: says TCN Officer with GWU",
+    "redirectionUrl": "https://timesofmalta.com/article/shameful-disgraceful-equality-minister-condemns-attack-cab-driver.1138674"
+  },
+  {
+    "uid": "urn:uuid:51a22f2e-7abd-55b3-83d9-59c19e3fee44",
+    "updateDate": "2026-12-16T17:34:00.0Z",
+    "titleText": "Malta has opportunity to serve as a bridge between Europe and Africa - Fearne",
+    "mainText": "From The Malta Independent: Malta has opportunity to serve as a bridge between Europe and Africa - Fearne. Malta has the opportunity to become a strategic hub for trade, investment, and cooperation between Europe and Africa, as the African continent could become one of the main drivers of the global economy in the years ahead, Foreign Affairs Minister Chris Fearne said on Wednesday.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Malta-has-opportunity-to-serve-as-a-bridge-between-Europe-and-Africa-Fearne-6736295549"
+  },
+  {
     "uid": "urn:uuid:221dff3c-08f5-5bdc-9742-50ac4512f07a",
     "updateDate": "2026-12-16T17:20:00.0Z",
     "titleText": "Watch: Man assaults cab driver",
@@ -7,25 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/watch-man-caught-camera-assaulting-cab-driver.1138671"
   },
   {
-    "uid": "urn:uuid:02df02ac-86e1-5ae0-8af1-fabaf4d6e3b7",
-    "updateDate": "2026-12-16T16:15:00.0Z",
-    "titleText": "Motorcyclist seriously injured in Attard",
-    "mainText": "From Times of Malta: Motorcyclist seriously injured in Attard. He lost control of his bike on Mdina Road",
-    "redirectionUrl": "https://timesofmalta.com/article/motorcyclist-seriously-injured-attard.1138670"
-  },
-  {
-    "uid": "urn:uuid:cb1a5d76-b0dc-55e7-997f-8b8c418a166f",
-    "updateDate": "2026-12-16T15:53:00.0Z",
-    "titleText": "Malta welcomes approval of €3.7 million in total EU Solidarity Fund support following Storm Harry",
-    "mainText": "From The Malta Independent: Malta welcomes approval of €3.7 million in total EU Solidarity Fund support following Storm Harry. Minister for European Funds, Keith Azzopardi Tanti, has welcomed the European Commission’s approval of a final payment of €2.8 million for Malta under the European Union Solidarity Fund (EUSF), following damage caused by Storm Harry between 18 and 21 January 2026.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Malta-welcomes-approval-of-3-7-million-in-total-EU-Solidarity-Fund-support-following-Storm-Harry-6736295543"
-  },
-  {
-    "uid": "urn:uuid:f4d892ff-20db-5e33-b5c4-0ef3296b02c5",
-    "updateDate": "2026-12-16T15:03:00.0Z",
-    "titleText": "Pipeline derogation extended as part of the EU Grids Package negotiations",
-    "mainText": "From The Malta Independent: Pipeline derogation extended as part of the EU Grids Package negotiations. Malta has successfully secured two derogations and a number of important concessions during negotiations on the European Grids Package, safeguarding opportunities for strategic energy infrastructure funding, strengthening the resilience of electricity interconnections, and ensuring that new EU…",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Pipeline-derogation-extended-as-part-of-the-EU-Grids-Package-negotiations-6736295542"
+    "uid": "urn:uuid:e07c2d40-ab3e-5918-b8b6-ddaa0fc55a27",
+    "updateDate": "2026-12-16T16:30:00.0Z",
+    "titleText": "Renovation works on two Paola social housing blocks progressing, Ministry says",
+    "mainText": "From The Malta Independent: Renovation works on two Paola social housing blocks progressing, Ministry says. Renovation works on two social housing blocks in Paola are progressing well, the Ministry for Accomodation and Lands has said in a statement. The project encompasses two entrances and a total of 12 apartments.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Renovation-works-on-two-Paola-social-housing-blocks-progressing-Ministry-says-6736295547"
   },
   {
     "uid": "urn:uuid:f070fef9-34a2-5e2e-83d1-10ebcfce11db",
