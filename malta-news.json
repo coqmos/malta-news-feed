@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:02df02ac-86e1-5ae0-8af1-fabaf4d6e3b7",
+    "updateDate": "2026-12-16T16:15:00.0Z",
+    "titleText": "Motorcyclist seriously injured in Attard",
+    "mainText": "From Times of Malta: Motorcyclist seriously injured in Attard. He lost control of his bike on Mdina Road",
+    "redirectionUrl": "https://timesofmalta.com/article/motorcyclist-seriously-injured-attard.1138670"
+  },
+  {
     "uid": "urn:uuid:c26f3c04-6434-5327-899d-43346b77e643",
     "updateDate": "2026-12-16T15:45:00.0Z",
     "titleText": "Motorcyclist grievously injured in accident on Naxxar Road",
@@ -12,13 +19,6 @@
     "titleText": "Malta welcomes approval of €3.7 million in total EU Solidarity Fund support following Storm Harry",
     "mainText": "From The Malta Independent: Malta welcomes approval of €3.7 million in total EU Solidarity Fund support following Storm Harry. Minister for European Funds, Keith Azzopardi Tanti, has welcomed the European Commission’s approval of a final payment of €2.8 million for Malta under the European Union Solidarity Fund (EUSF), following damage caused by Storm Harry between 18 and 21 January 2026.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Malta-welcomes-approval-of-3-7-million-in-total-EU-Solidarity-Fund-support-following-Storm-Harry-6736295543"
-  },
-  {
-    "uid": "urn:uuid:764cf006-cfbd-526d-a782-022bf6e1a769",
-    "updateDate": "2026-12-16T15:15:00.0Z",
-    "titleText": "Le Pen says ready to campaign with ankle tag to 'save' France",
-    "mainText": "From Times of Malta: Le Pen says ready to campaign with ankle tag to 'save' France. She was twice found guilty of embezzling European Parliament funds",
-    "redirectionUrl": "https://timesofmalta.com/article/le-pen-says-ready-campaign-ankle-tag-save-france.1138665"
   },
   {
     "uid": "urn:uuid:f4d892ff-20db-5e33-b5c4-0ef3296b02c5",
