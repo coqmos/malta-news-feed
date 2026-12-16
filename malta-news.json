@@ -1,17 +1,24 @@
 [
   {
+    "uid": "urn:uuid:764cf006-cfbd-526d-a782-022bf6e1a769",
+    "updateDate": "2026-12-16T15:15:00.0Z",
+    "titleText": "Le Pen says ready to campaign with ankle tag to 'save' France",
+    "mainText": "From Times of Malta: Le Pen says ready to campaign with ankle tag to 'save' France. She was twice found guilty of embezzling European Parliament funds",
+    "redirectionUrl": "https://timesofmalta.com/article/le-pen-says-ready-campaign-ankle-tag-save-france.1138665"
+  },
+  {
+    "uid": "urn:uuid:42d52208-776a-5725-a6ef-3c619fd7bb9d",
+    "updateDate": "2026-12-16T15:00:00.0Z",
+    "titleText": "Listen to tourism industry about the new eco tax, PN urges government",
+    "mainText": "From Times of Malta: Listen to tourism industry about the new eco tax, PN urges government. Opposition says the government decided without adequately consulting those who will be directly affected",
+    "redirectionUrl": "https://timesofmalta.com/article/listen-tourism-industry-new-eco-tax-pn-urges-government.1138664"
+  },
+  {
     "uid": "urn:uuid:0adcc990-2298-55d2-be9f-7037f88a6e75",
     "updateDate": "2026-12-16T12:38:00.0Z",
     "titleText": "‘Government has lost all control over how it spends people’s money,’ PN says after NAO criticism",
     "mainText": "From The Malta Independent: ‘Government has lost all control over how it spends people’s money,’ PN says after NAO criticism. The Nationalist Party has said that the government has “lost all control” on how it spends the taxpayer’s money, as it noted how the Auditor General issued reprimands on how public funds have been used.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Government-has-lost-all-control-over-how-it-spends-people-s-money-PN-says-after-NAO-criticism-6736295536"
-  },
-  {
-    "uid": "urn:uuid:e193dfe7-8d44-5593-a86f-2c4cbf2e0803",
-    "updateDate": "2026-12-16T11:14:00.0Z",
-    "titleText": "Vitals expert Jeremy Harbinson testifies after months-long search",
-    "mainText": "From Times of Malta: Vitals expert Jeremy Harbinson testifies after months-long search. Testifying remotely, the forensic accountant insists his work was not drafted for use in criminal court",
-    "redirectionUrl": "https://timesofmalta.com/article/harbinson-starts-giving-longdelayed-testimony-vitals-case.1138659"
   },
   {
     "uid": "urn:uuid:99d90be4-df13-52d6-a6a3-eac3a13bb1f2",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Hospitals-inquiry-expert-Jeremy-Harbinson-testifies-from-UK-court-6736295535"
   },
   {
-    "uid": "urn:uuid:16f618a2-4964-5411-9cb0-9a7e918a1ef5",
-    "updateDate": "2026-12-16T10:59:00.0Z",
-    "titleText": "PACE rapporteur urges cross-party action on Daphne reforms following Malta visit",
-    "mainText": "From The Malta Independent: PACE rapporteur urges cross-party action on Daphne reforms following Malta visit. A Parliamentary Assembly of the Council of Europe (PACE) rapporteur has called on Malta's government and opposition to collaborate on proposed legislative reforms stemming from the public inquiry into the assassination of journalist Daphne Caruana Galizia.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/PACE-rapporteur-urges-cross-party-action-on-Daphne-reforms-following-Malta-visit-6736295534"
-  },
-  {
-    "uid": "urn:uuid:56b9dbb2-7274-5358-8da2-d40b7b1c6664",
-    "updateDate": "2026-12-16T10:58:00.0Z",
-    "titleText": "47 local councils apply for €100,000 scheme to support cat feeders",
-    "mainText": "From Times of Malta: 47 local councils apply for €100,000 scheme to support cat feeders. Some 2,000 volunteers who feed stray cats are expected to benefit from the initiative",
-    "redirectionUrl": "https://timesofmalta.com/article/47-local-councils-apply-100000-scheme-support-cat-feeders.1138656"
+    "uid": "urn:uuid:3f57cb5d-dc5f-5655-a0c3-5b867ccfcd3f",
+    "updateDate": "2026-12-16T05:00:00.0Z",
+    "titleText": "Construction and property account for almost 60% of growth in business lending in Malta",
+    "mainText": "From MaltaToday: Construction and property account for almost 60% of growth in business lending in Malta. Construction and real estate companies accounted for almost €440 million, or 58.7%, of the €750 million increase in bank lending to Maltese businesses over the year to June 2026, according to a new study by the Central Bank of Malta.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146365/construction_and_property_account_for_almost_60_of_growth_in_business_lending_in_malta"
   }
 ]
