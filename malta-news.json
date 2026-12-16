@@ -1,10 +1,31 @@
 [
   {
+    "uid": "urn:uuid:0adcc990-2298-55d2-be9f-7037f88a6e75",
+    "updateDate": "2026-12-16T12:38:00.0Z",
+    "titleText": "‘Government has lost all control over how it spends people’s money,’ PN says after NAO criticism",
+    "mainText": "From The Malta Independent: ‘Government has lost all control over how it spends people’s money,’ PN says after NAO criticism. The Nationalist Party has said that the government has “lost all control” on how it spends the taxpayer’s money, as it noted how the Auditor General issued reprimands on how public funds have been used.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Government-has-lost-all-control-over-how-it-spends-people-s-money-PN-says-after-NAO-criticism-6736295536"
+  },
+  {
     "uid": "urn:uuid:e193dfe7-8d44-5593-a86f-2c4cbf2e0803",
     "updateDate": "2026-12-16T11:14:00.0Z",
-    "titleText": "One could see that money was going to individuals - Harbinson on Vitals inquiry",
-    "mainText": "From Times of Malta: One could see that money was going to individuals - Harbinson on Vitals inquiry. In testimony from a UK courtroom, court expert reiterates that his report in the Vitals hospitals deal was not meant for criminal prosecutions",
+    "titleText": "Vitals expert Jeremy Harbinson testifies after months-long search",
+    "mainText": "From Times of Malta: Vitals expert Jeremy Harbinson testifies after months-long search. Testifying remotely, the forensic accountant insists his work was not drafted for use in criminal court",
     "redirectionUrl": "https://timesofmalta.com/article/harbinson-starts-giving-longdelayed-testimony-vitals-case.1138659"
+  },
+  {
+    "uid": "urn:uuid:99d90be4-df13-52d6-a6a3-eac3a13bb1f2",
+    "updateDate": "2026-12-16T11:06:00.0Z",
+    "titleText": "Hospitals inquiry expert Jeremy Harbinson testifies from UK court",
+    "mainText": "From The Malta Independent: Hospitals inquiry expert Jeremy Harbinson testifies from UK court. Jeremy Harbinson, an expert involved in the Vitals hospitals inquiry, has finally taken the witness stand via videoconference from a courtroom in England, following repeated attempts by the Maltese authorities to secure his testimony.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Hospitals-inquiry-expert-Jeremy-Harbinson-testifies-from-UK-court-6736295535"
+  },
+  {
+    "uid": "urn:uuid:16f618a2-4964-5411-9cb0-9a7e918a1ef5",
+    "updateDate": "2026-12-16T10:59:00.0Z",
+    "titleText": "PACE rapporteur urges cross-party action on Daphne reforms following Malta visit",
+    "mainText": "From The Malta Independent: PACE rapporteur urges cross-party action on Daphne reforms following Malta visit. A Parliamentary Assembly of the Council of Europe (PACE) rapporteur has called on Malta's government and opposition to collaborate on proposed legislative reforms stemming from the public inquiry into the assassination of journalist Daphne Caruana Galizia.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/PACE-rapporteur-urges-cross-party-action-on-Daphne-reforms-following-Malta-visit-6736295534"
   },
   {
     "uid": "urn:uuid:56b9dbb2-7274-5358-8da2-d40b7b1c6664",
@@ -12,26 +33,5 @@
     "titleText": "47 local councils apply for €100,000 scheme to support cat feeders",
     "mainText": "From Times of Malta: 47 local councils apply for €100,000 scheme to support cat feeders. Some 2,000 volunteers who feed stray cats are expected to benefit from the initiative",
     "redirectionUrl": "https://timesofmalta.com/article/47-local-councils-apply-100000-scheme-support-cat-feeders.1138656"
-  },
-  {
-    "uid": "urn:uuid:ac0617d3-616e-5b02-92f0-e877f6d4c121",
-    "updateDate": "2026-12-16T09:05:00.0Z",
-    "titleText": "Etihad Airways to launch daily flights to Malta in summer 2027",
-    "mainText": "From The Malta Independent: Etihad Airways to launch daily flights to Malta in summer 2027. Etihad Airways, the national airline of the United Arab Emirates, will launch daily flights between Abu Dhabi and Malta from 18 June 2027, adding one of the Mediterranean's most distinctive island destinations to its expanding European network, the airline said Wednesday.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Etihad-Airways-to-launch-daily-flights-to-Malta-in-summer-2027-6736295531"
-  },
-  {
-    "uid": "urn:uuid:5f1cd7a0-7d95-50e3-b33d-e7259d1b007d",
-    "updateDate": "2026-12-16T08:27:00.0Z",
-    "titleText": "Superintendence of Cultural Heritage objects to townhouses replacing ‘giardina’ in Zebbug UCA",
-    "mainText": "From The Malta Independent: Superintendence of Cultural Heritage objects to townhouses replacing ‘giardina’ in Zebbug UCA. The Superintendence of Cultural Heritage has objected to a planning application for four townhouses to replace a 'giardina' in Zebbug's Urban Conservation Area. The application, filed by Keith Attard Portughes, is situated in Triq Campis in Zebbug and within the town's Urban Conservation Area (UCA).",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Superintendence-of-Cultural-Heritage-objects-to-townhouses-replacing-giardina-in-Zebbug-UCA-6736295530"
-  },
-  {
-    "uid": "urn:uuid:e8187ca3-d215-559c-8dfd-04105a2b3dbe",
-    "updateDate": "2026-12-15T12:59:00.0Z",
-    "titleText": "€6 million drag race track restoration awarded through direct order with no proven justifications",
-    "mainText": "From MaltaToday: €6 million drag race track restoration awarded through direct order with no proven justifications. The €6 million restoration of Ħal Far’s drag racing track was awarded through a direct order with no proven justifications, the National Audit Office (NAO) found.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146357/6_million_drag_race_track_restoration_awarded_through_direct_order_with_no_proven_justifications"
   }
 ]
