@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:221dff3c-08f5-5bdc-9742-50ac4512f07a",
+    "updateDate": "2026-12-16T17:20:00.0Z",
+    "titleText": "Watch: Man assaults cab driver",
+    "mainText": "From Times of Malta: Watch: Man assaults cab driver. A man insulted and slapped a cab driver in the face after the driver cancelled a ride. Police are investigating",
+    "redirectionUrl": "https://timesofmalta.com/article/watch-man-caught-camera-assaulting-cab-driver.1138671"
+  },
+  {
     "uid": "urn:uuid:02df02ac-86e1-5ae0-8af1-fabaf4d6e3b7",
     "updateDate": "2026-12-16T16:15:00.0Z",
     "titleText": "Motorcyclist seriously injured in Attard",
@@ -7,15 +14,8 @@
     "redirectionUrl": "https://timesofmalta.com/article/motorcyclist-seriously-injured-attard.1138670"
   },
   {
-    "uid": "urn:uuid:c26f3c04-6434-5327-899d-43346b77e643",
-    "updateDate": "2026-12-16T15:45:00.0Z",
-    "titleText": "Motorcyclist grievously injured in accident on Naxxar Road",
-    "mainText": "From Times of Malta: Motorcyclist grievously injured in accident on Naxxar Road. Accident reported at 4pm on Wednesday",
-    "redirectionUrl": "https://timesofmalta.com/article/motorcyclist-grievously-injured-accident-naxxar-road.1138667"
-  },
-  {
     "uid": "urn:uuid:cb1a5d76-b0dc-55e7-997f-8b8c418a166f",
-    "updateDate": "2026-12-16T15:29:00.0Z",
+    "updateDate": "2026-12-16T15:53:00.0Z",
     "titleText": "Malta welcomes approval of €3.7 million in total EU Solidarity Fund support following Storm Harry",
     "mainText": "From The Malta Independent: Malta welcomes approval of €3.7 million in total EU Solidarity Fund support following Storm Harry. Minister for European Funds, Keith Azzopardi Tanti, has welcomed the European Commission’s approval of a final payment of €2.8 million for Malta under the European Union Solidarity Fund (EUSF), following damage caused by Storm Harry between 18 and 21 January 2026.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Malta-welcomes-approval-of-3-7-million-in-total-EU-Solidarity-Fund-support-following-Storm-Harry-6736295543"
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Pipeline-derogation-extended-as-part-of-the-EU-Grids-Package-negotiations-6736295542"
   },
   {
-    "uid": "urn:uuid:3f57cb5d-dc5f-5655-a0c3-5b867ccfcd3f",
-    "updateDate": "2026-12-16T05:00:00.0Z",
-    "titleText": "Construction and property account for almost 60% of growth in business lending in Malta",
-    "mainText": "From MaltaToday: Construction and property account for almost 60% of growth in business lending in Malta. Construction and real estate companies accounted for almost €440 million, or 58.7%, of the €750 million increase in bank lending to Maltese businesses over the year to June 2026, according to a new study by the Central Bank of Malta.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146365/construction_and_property_account_for_almost_60_of_growth_in_business_lending_in_malta"
+    "uid": "urn:uuid:f070fef9-34a2-5e2e-83d1-10ebcfce11db",
+    "updateDate": "2026-12-16T13:23:00.0Z",
+    "titleText": "Government issues tender for air conditioning in schools",
+    "mainText": "From MaltaToday: Government issues tender for air conditioning in schools. The government has issued a tender for the installation of air conditioning in school classrooms, Education Minister Byron Camilleri announced on Wednesday.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146376/government_issues_tender_for_air_conditioning_in_schools"
   }
 ]
