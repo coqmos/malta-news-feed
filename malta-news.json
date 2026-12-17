@@ -1,10 +1,17 @@
 [
   {
-    "uid": "urn:uuid:31ee2eb5-d01e-55b9-9380-9d56da216020",
+    "uid": "urn:uuid:859484ea-c783-5719-8068-8c574f0811c5",
+    "updateDate": "2026-12-17T05:23:00.0Z",
+    "titleText": "Police identify, speak to person over assault on cab driver",
+    "mainText": "From Times of Malta: Police identify, speak to person over assault on cab driver. Home Affairs Minister says case is being investigated",
+    "redirectionUrl": "https://timesofmalta.com/article/police-identify-speak-person-assault-cab-driver.1138678"
+  },
+  {
+    "uid": "urn:uuid:f070fef9-34a2-5e2e-83d1-10ebcfce11db",
     "updateDate": "2026-12-17T05:00:00.0Z",
-    "titleText": "New 27-room hotel proposed on edge of Ġgantija buffer zone",
-    "mainText": "From Times of Malta: New 27-room hotel proposed on edge of Ġgantija buffer zone. The proposed development is a few doors away from another hotel project that was initially refused",
-    "redirectionUrl": "https://timesofmalta.com/article/new-27room-hotel-proposed-edge-ggantija-buffer-zone.1138675"
+    "titleText": "Government issues tender for air conditioning in schools",
+    "mainText": "From MaltaToday: Government issues tender for air conditioning in schools. The government has issued a tender for the installation of air conditioning in school classrooms, Education Minister Byron Camilleri announced on Wednesday.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146376/government_issues_tender_for_air_conditioning_in_schools"
   },
   {
     "uid": "urn:uuid:0be05938-5509-580c-8313-b2bcbe6eaed2",
@@ -19,13 +26,6 @@
     "titleText": "‘Go to the nearest police station’, Home Affairs Minister tells man who assaulted taxi driver",
     "mainText": "From The Malta Independent: ‘Go to the nearest police station’, Home Affairs Minister tells man who assaulted taxi driver. Home Affairs Minister Glenn Bedingfield has called for a man who was caught on camera assaulting a taxi driver to give himself up at a police station. A video of the assault went viral on Wednesday, as it showed a Maltese man insulting, swearing at, and physically attacking a taxi driver.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Go-to-the-nearest-police-station-Home-Affairs-tells-man-who-assaulted-taxi-driver-6736295550"
-  },
-  {
-    "uid": "urn:uuid:51a22f2e-7abd-55b3-83d9-59c19e3fee44",
-    "updateDate": "2026-12-16T17:34:00.0Z",
-    "titleText": "Malta has opportunity to serve as a bridge between Europe and Africa - Fearne",
-    "mainText": "From The Malta Independent: Malta has opportunity to serve as a bridge between Europe and Africa - Fearne. Malta has the opportunity to become a strategic hub for trade, investment, and cooperation between Europe and Africa, as the African continent could become one of the main drivers of the global economy in the years ahead, Foreign Affairs Minister Chris Fearne said on Wednesday.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Malta-has-opportunity-to-serve-as-a-bridge-between-Europe-and-Africa-Fearne-6736295549"
   },
   {
     "uid": "urn:uuid:50f5f717-8a94-5523-8a37-27b4a99aea0a",
