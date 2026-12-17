@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:6e2a31d0-af6e-52db-8da9-d6bfaa0d7c18",
+    "updateDate": "2026-12-17T12:41:00.0Z",
+    "titleText": "Inmates must be given tools they need to live with dignity when they leave prison - PN leader",
+    "mainText": "From The Malta Independent: Inmates must be given tools they need to live with dignity when they leave prison - PN leader. Anyone who has made a mistake in life and paid for it deserves another chance to rebuild their life with dignity and contribute to society, Nationalist Party leader Alex Brg said Thursday.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-17/local-news/Inmates-must-be-given-tools-they-need-to-live-with-dignity-when-they-leave-prison-PN-leader-6736295584"
+  },
+  {
     "uid": "urn:uuid:a3a993c9-cd8d-5c6e-b2df-15caccba3c0b",
     "updateDate": "2026-12-17T12:12:00.0Z",
     "titleText": "Birżebbuġa fuel tanks being dismantled, five years after last bowser left",
@@ -14,24 +21,17 @@
     "redirectionUrl": "https://timesofmalta.com/article/police-choose-auctioneer-facing-money-laundering-charges.1138724"
   },
   {
-    "uid": "urn:uuid:3e66b489-b91b-5ff8-8fd0-dd7024cbab4d",
-    "updateDate": "2026-12-17T09:16:00.0Z",
-    "titleText": "Abela says EU-India trade deal must create opportunities for small businesses",
-    "mainText": "From The Malta Independent: Abela says EU-India trade deal must create opportunities for small businesses. Prime Minister Robert Abela has said that the success of the European Union's free trade agreement with India should be measured not only by increased trade between the two sides, but also by the economic opportunities it creates for small businesses, the Office of the Prime Minister said in a…",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-17/local-news/Abela-says-EU-India-trade-deal-must-create-opportunities-for-small-businesses-6736295565"
+    "uid": "urn:uuid:6beb4788-175b-5195-a85e-a59ca669e608",
+    "updateDate": "2026-12-17T11:23:00.0Z",
+    "titleText": "Woman grievously injured after being hit by car in Gozo",
+    "mainText": "From The Malta Independent: Woman grievously injured after being hit by car in Gozo. A 36-year-old woman was grievously injured after being hit by a car in Xewkija, Gozo, on Thursday morning, the police said in a statement. The accident occurred at around 6am in Triq Tal-Ħamrija.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-17/local-news/Woman-grievously-injured-after-being-hit-by-car-in-Gozo-6736295576"
   },
   {
-    "uid": "urn:uuid:bcc53ed9-c2e6-5691-947b-0a6ac6ac2753",
-    "updateDate": "2026-12-17T07:23:00.0Z",
-    "titleText": "Worker dies and another injured in Baħar iċ-Ċagħaq interconnector accident",
-    "mainText": "From The Malta Independent: Worker dies and another injured in Baħar iċ-Ċagħaq interconnector accident. A 31-year-old Indian national has died and a second worker, an Italian man aged 55, has been hospitalized following an accident during interconnector-related works at Baħar iċ-Ċagħaq on Thursday morning.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-17/local-news/Worker-dies-and-another-injured-in-Bahar-ic-Caghaq-interconnector-accident-6736295551"
-  },
-  {
-    "uid": "urn:uuid:f070fef9-34a2-5e2e-83d1-10ebcfce11db",
+    "uid": "urn:uuid:fbc1a3bf-0584-556c-8511-51505ff08385",
     "updateDate": "2026-12-17T05:00:00.0Z",
-    "titleText": "Government issues tender for air conditioning in schools",
-    "mainText": "From MaltaToday: Government issues tender for air conditioning in schools. The government has issued a tender for the installation of air conditioning in school classrooms, Education Minister Byron Camilleri announced on Wednesday.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146376/government_issues_tender_for_air_conditioning_in_schools"
+    "titleText": "Confessions of a public transport user",
+    "mainText": "From MaltaToday: Confessions of a public transport user. My name is Eva Brannon, and I am a public transport user. I use public transport every day.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146298/confessions_of_a_public_transport_user"
   }
 ]
