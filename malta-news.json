@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:31ee2eb5-d01e-55b9-9380-9d56da216020",
+    "updateDate": "2026-12-17T05:00:00.0Z",
+    "titleText": "New 27-room hotel proposed on edge of Ġgantija buffer zone",
+    "mainText": "From Times of Malta: New 27-room hotel proposed on edge of Ġgantija buffer zone. The proposed development is a few doors away from another hotel project that was initially refused",
+    "redirectionUrl": "https://timesofmalta.com/article/new-27room-hotel-proposed-edge-ggantija-buffer-zone.1138675"
+  },
+  {
+    "uid": "urn:uuid:0be05938-5509-580c-8313-b2bcbe6eaed2",
+    "updateDate": "2026-12-17T05:00:00.0Z",
+    "titleText": "Housing schemes risk becoming ‘irrelevant’ as property prices soar",
+    "mainText": "From Times of Malta: Housing schemes risk becoming ‘irrelevant’ as property prices soar. A €250,000 cap on eligible property values is proving inadequate, insiders fear",
+    "redirectionUrl": "https://timesofmalta.com/article/housing-schemes-risk-becoming-irrelevant-property-prices-soar.1138535"
+  },
+  {
     "uid": "urn:uuid:eab4864b-daf1-5df1-a321-99f6ad71c026",
     "updateDate": "2026-12-16T19:01:00.0Z",
     "titleText": "‘Go to the nearest police station’, Home Affairs Minister tells man who assaulted taxi driver",
@@ -7,25 +21,11 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Go-to-the-nearest-police-station-Home-Affairs-tells-man-who-assaulted-taxi-driver-6736295550"
   },
   {
-    "uid": "urn:uuid:2d40db0c-0c3d-5b07-8ebc-e393c60baa75",
-    "updateDate": "2026-12-16T18:35:00.0Z",
-    "titleText": "'Shameful and disgraceful’: equality minister condemns attack on cab driver",
-    "mainText": "From Times of Malta: 'Shameful and disgraceful’: equality minister condemns attack on cab driver. Shocking video shows driver repeatedly punched by passenger after cancelling journey",
-    "redirectionUrl": "https://timesofmalta.com/article/shameful-disgraceful-equality-minister-condemns-attack-cab-driver.1138674"
-  },
-  {
     "uid": "urn:uuid:51a22f2e-7abd-55b3-83d9-59c19e3fee44",
     "updateDate": "2026-12-16T17:34:00.0Z",
     "titleText": "Malta has opportunity to serve as a bridge between Europe and Africa - Fearne",
     "mainText": "From The Malta Independent: Malta has opportunity to serve as a bridge between Europe and Africa - Fearne. Malta has the opportunity to become a strategic hub for trade, investment, and cooperation between Europe and Africa, as the African continent could become one of the main drivers of the global economy in the years ahead, Foreign Affairs Minister Chris Fearne said on Wednesday.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-16/local-news/Malta-has-opportunity-to-serve-as-a-bridge-between-Europe-and-Africa-Fearne-6736295549"
-  },
-  {
-    "uid": "urn:uuid:221dff3c-08f5-5bdc-9742-50ac4512f07a",
-    "updateDate": "2026-12-16T17:20:00.0Z",
-    "titleText": "Watch: Man assaults cab driver",
-    "mainText": "From Times of Malta: Watch: Man assaults cab driver. A man insulted and slapped a cab driver in the face after the driver cancelled a ride. Police are investigating",
-    "redirectionUrl": "https://timesofmalta.com/article/watch-man-caught-camera-assaulting-cab-driver.1138671"
   },
   {
     "uid": "urn:uuid:50f5f717-8a94-5523-8a37-27b4a99aea0a",
