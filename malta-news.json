@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:0af4e94d-74ac-5246-bca6-b4ec20544f9e",
-    "updateDate": "2026-12-18T15:17:00.0Z",
-    "titleText": "Organ donations save 260 lives in a decade as 31,000 sign up to register",
-    "mainText": "From Times of Malta: Organ donations save 260 lives in a decade as 31,000 sign up to register. New awareness campaign to encourage more people to become organ donors",
-    "redirectionUrl": "https://timesofmalta.com/article/organ-donations-save-260-lives-decade-31000-sign-register.1138806"
+    "uid": "urn:uuid:d8d11795-e710-5ba2-ab6e-cf58411366c8",
+    "updateDate": "2026-12-18T16:16:00.0Z",
+    "titleText": "Developer ordered to repay Gozitan widow €900,000 over Bulgarian land fraud",
+    "mainText": "From Times of Malta: Developer ordered to repay Gozitan widow €900,000 over Bulgarian land fraud. A Gozitan couple thought they were buying land to develop. Instead they were tricked into buying a 'potato farm'",
+    "redirectionUrl": "https://timesofmalta.com/article/developer-ordered-repay-gozitan-widow-900000-bulgarian-land-fraud.1138809"
   },
   {
-    "uid": "urn:uuid:1d44da06-87ed-56c7-89f8-d107e50aa027",
-    "updateDate": "2026-12-18T14:57:00.0Z",
-    "titleText": "PN questions how 73,500 fish portions were served to 2,300 students",
-    "mainText": "From Times of Malta: PN questions how 73,500 fish portions were served to 2,300 students. Opposition calls for transparency over Fish Fridays initiative and clarity on its future",
-    "redirectionUrl": "https://timesofmalta.com/article/pn-questions-73500-fish-portions-served-2300-students.1138805"
+    "uid": "urn:uuid:446d4d88-c671-5537-99da-dc312669109e",
+    "updateDate": "2026-12-18T15:48:00.0Z",
+    "titleText": "EU emissions rules must not put European ports at a disadvantage – Fearne",
+    "mainText": "From Times of Malta: EU emissions rules must not put European ports at a disadvantage – Fearne. Foreign minister warns shipping operations and investment could shift to non-EU ports",
+    "redirectionUrl": "https://timesofmalta.com/article/eu-emissions-rules-put-european-ports-disadvantage-fearne.1138808"
+  },
+  {
+    "uid": "urn:uuid:816ba1fb-f9bc-5aef-bcdd-536d006a2daa",
+    "updateDate": "2026-12-18T15:04:00.0Z",
+    "titleText": "Over 31,000 people registered as organ donors over the past ten years",
+    "mainText": "From The Malta Independent: Over 31,000 people registered as organ donors over the past ten years. Over the past ten years, 31,000 people have registered their intention to donate their organs after death, allowing them to be donated to patients in need of transplants, the government said on Friday.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-18/local-news/Over-31-000-people-registered-as-organ-donors-over-the-past-ten-years-6736295630"
+  },
+  {
+    "uid": "urn:uuid:7526ae43-b432-56da-8d42-7986d528b72b",
+    "updateDate": "2026-12-18T13:38:00.0Z",
+    "titleText": "Gozo Channel faces disruption as officers impose limit on weekly working hours",
+    "mainText": "From The Malta Independent: Gozo Channel faces disruption as officers impose limit on weekly working hours. Gozo Channel is facing disruption to its services after officers working in the company's Chiefs section imposed a limit on their weekly working hours, with immediate effect and without prior notice, Gozo Minister Clint Camilleri said on Thursday.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-18/local-news/Gozo-Channel-faces-disruption-as-officers-impose-limit-on-weekly-working-hours-6736295624"
   },
   {
     "uid": "urn:uuid:69d00eb0-8019-5b50-b744-956c132ff297",
@@ -19,19 +33,5 @@
     "titleText": "Malta takes presidency of Mediterranean research and innovation dialogue",
     "mainText": "From MaltaToday: Malta takes presidency of Mediterranean research and innovation dialogue. Malta has been entrusted with the presidency of the 5+5 Dialogue on Research, Innovation and Higher Education following a ministerial conference in Tripoli, Libya, on Wednesday.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146408/malta_takes_presidency_of_mediterranean_research_and_innovation_dialogue"
-  },
-  {
-    "uid": "urn:uuid:8453017b-3de3-54f1-962a-1e7929eda5b6",
-    "updateDate": "2026-12-18T13:00:00.0Z",
-    "titleText": "MHRA calls for traffic management to become a central pillar of national resilience",
-    "mainText": "From The Malta Independent: MHRA calls for traffic management to become a central pillar of national resilience. The Malta Hotels and Restaurants Association (MHRA) is calling for greater emphasis on traffic management as an integral component of Malta's national emergency preparedness and resilience strategy, safeguarding the wellbeing of local communities and visitors alike.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-18/local-news/MHRA-calls-for-traffic-management-to-become-a-central-pillar-of-national-resilience-6736295621"
-  },
-  {
-    "uid": "urn:uuid:22156d50-734d-514f-9871-61edc96f656a",
-    "updateDate": "2026-12-18T12:29:00.0Z",
-    "titleText": "Authorities warn of fraudulent egg donation recruitment messages",
-    "mainText": "From MaltaToday: Authorities warn of fraudulent egg donation recruitment messages. Messages circulating through social media platforms recruiting women to donate their eggs in exchange for payment have been confirmed as fraudulent by the Embryo Protection Authority (EPA) “The service being advertised in a foreign language is not authorised by the Embryo Protection Authority (as…",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146405/authorities_warn_of_fraudulent_egg_donor_recruitment_messages"
   }
 ]
