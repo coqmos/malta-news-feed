@@ -1,17 +1,24 @@
 [
   {
-    "uid": "urn:uuid:fc435f2e-29f2-53a0-b9cc-ac403c251dc4",
-    "updateDate": "2026-12-18T14:18:00.0Z",
-    "titleText": "Gozo ferry crew go on strike, leaving long queues at Ċirkewwa on Thursday night",
-    "mainText": "From Times of Malta: Gozo ferry crew go on strike, leaving long queues at Ċirkewwa on Thursday night. Some passengers say they waited over two hours as minister says officers capped weekly hours without notice",
-    "redirectionUrl": "https://timesofmalta.com/article/gozo-ferry-crew-go-strike-leaving-long-queues-cirkewwa-thursday-night.1138800"
+    "uid": "urn:uuid:0af4e94d-74ac-5246-bca6-b4ec20544f9e",
+    "updateDate": "2026-12-18T15:17:00.0Z",
+    "titleText": "Organ donations save 260 lives in a decade as 31,000 sign up to register",
+    "mainText": "From Times of Malta: Organ donations save 260 lives in a decade as 31,000 sign up to register. New awareness campaign to encourage more people to become organ donors",
+    "redirectionUrl": "https://timesofmalta.com/article/organ-donations-save-260-lives-decade-31000-sign-register.1138806"
   },
   {
-    "uid": "urn:uuid:18422663-6f34-5291-b323-0e53b7794bc9",
-    "updateDate": "2026-12-18T14:06:00.0Z",
-    "titleText": "Truck brings down part of Swieqi home garden wall",
-    "mainText": "From Times of Malta: Truck brings down part of Swieqi home garden wall. Mayor says calls to widen narrow road have gone unanswered",
-    "redirectionUrl": "https://timesofmalta.com/article/truck-brings-part-swieqi-home-boundary-wall.1138793"
+    "uid": "urn:uuid:1d44da06-87ed-56c7-89f8-d107e50aa027",
+    "updateDate": "2026-12-18T14:57:00.0Z",
+    "titleText": "PN questions how 73,500 fish portions were served to 2,300 students",
+    "mainText": "From Times of Malta: PN questions how 73,500 fish portions were served to 2,300 students. Opposition calls for transparency over Fish Fridays initiative and clarity on its future",
+    "redirectionUrl": "https://timesofmalta.com/article/pn-questions-73500-fish-portions-served-2300-students.1138805"
+  },
+  {
+    "uid": "urn:uuid:69d00eb0-8019-5b50-b744-956c132ff297",
+    "updateDate": "2026-12-18T13:17:00.0Z",
+    "titleText": "Malta takes presidency of Mediterranean research and innovation dialogue",
+    "mainText": "From MaltaToday: Malta takes presidency of Mediterranean research and innovation dialogue. Malta has been entrusted with the presidency of the 5+5 Dialogue on Research, Innovation and Higher Education following a ministerial conference in Tripoli, Libya, on Wednesday.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146408/malta_takes_presidency_of_mediterranean_research_and_innovation_dialogue"
   },
   {
     "uid": "urn:uuid:8453017b-3de3-54f1-962a-1e7929eda5b6",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-18/local-news/MHRA-calls-for-traffic-management-to-become-a-central-pillar-of-national-resilience-6736295621"
   },
   {
-    "uid": "urn:uuid:dc0ef97b-3e52-592d-b3f1-924c63a79c76",
-    "updateDate": "2026-12-18T12:50:00.0Z",
-    "titleText": "Four arrested in connection with drug trafficking in Gozo",
-    "mainText": "From The Malta Independent: Four arrested in connection with drug trafficking in Gozo. An operation linked to an investigation into individuals allegedly involved in an organised drug trafficking crime ring led to several arrests and searches at five properties in Xewkija on Thursday, the police said in a statement.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-18/local-news/Four-arrested-in-connection-with-drug-trafficking-in-Gozo-6736295620"
-  },
-  {
-    "uid": "urn:uuid:29c6015f-b1da-5b52-a1e5-69420d9a1084",
-    "updateDate": "2026-12-18T08:49:00.0Z",
-    "titleText": "Repubblika files criminal complaint over procurement failings in Ħal Far drag race track",
-    "mainText": "From MaltaToday: Repubblika files criminal complaint over procurement failings in Ħal Far drag race track. Repubblika has filed a criminal complaint with the police, requesting an investigation into the awarding and administration of public contracts for the restoration of Ħal Far’s drag racing track.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146399/repubblika_files_criminal_complaint_over_procurement_failings_in_al_far_drag_race_track"
+    "uid": "urn:uuid:22156d50-734d-514f-9871-61edc96f656a",
+    "updateDate": "2026-12-18T12:29:00.0Z",
+    "titleText": "Authorities warn of fraudulent egg donation recruitment messages",
+    "mainText": "From MaltaToday: Authorities warn of fraudulent egg donation recruitment messages. Messages circulating through social media platforms recruiting women to donate their eggs in exchange for payment have been confirmed as fraudulent by the Embryo Protection Authority (EPA) “The service being advertised in a foreign language is not authorised by the Embryo Protection Authority (as…",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146405/authorities_warn_of_fraudulent_egg_donor_recruitment_messages"
   }
 ]
