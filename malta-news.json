@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:97940daa-eb30-5bb0-a83a-776186fb0b69",
+    "updateDate": "2026-12-19T11:42:00.0Z",
+    "titleText": "Archbishop Scicluna appointed to Vatican’s Dicastery for Legislative Texts",
+    "mainText": "From Times of Malta: Archbishop Scicluna appointed to Vatican’s Dicastery for Legislative Texts. Dicastery is responsible for interpreting the laws of the Catholic Church",
+    "redirectionUrl": "https://timesofmalta.com/article/archbishop-scicluna-appointed-vatican-dicastery-legislative-texts.1138827"
+  },
+  {
     "uid": "urn:uuid:a9890a47-7694-58ec-9629-a4f6933392b1",
     "updateDate": "2026-12-19T10:57:00.0Z",
     "titleText": "Enemalta plans Valletta power network overhaul after summer blackouts",
     "mainText": "From Times of Malta: Enemalta plans Valletta power network overhaul after summer blackouts. New feeder cable and alternative supply routes aimed at preventing widespread power cuts across capital",
     "redirectionUrl": "https://timesofmalta.com/article/valletta-get-new-electricity-cables-improve-power-supply.1138824"
-  },
-  {
-    "uid": "urn:uuid:e67c1683-1700-5340-9409-7b540f1762fc",
-    "updateDate": "2026-12-19T09:40:00.0Z",
-    "titleText": "Malta to host Commonwealth foreign ministers’ meeting in June 2027",
-    "mainText": "From Times of Malta: Malta to host Commonwealth foreign ministers’ meeting in June 2027. First meeting outside London or New York is expected to bring together representatives from all 56 member countries",
-    "redirectionUrl": "https://timesofmalta.com/article/malta-host-commonwealth-foreign-ministers-meeting-june-2027.1138821"
   },
   {
     "uid": "urn:uuid:211ff33e-1e4c-5593-baff-78d615cbe9f8",
@@ -21,17 +21,17 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-19/local-news/EU-Emissions-Trading-System-must-not-undermine-competitiveness-Fearne-says-6736295631"
   },
   {
+    "uid": "urn:uuid:80855e1d-1bcf-5ff3-bb8f-9e81c626777e",
+    "updateDate": "2026-12-19T05:30:00.0Z",
+    "titleText": "Malta with highest share of businesses experiencing major cybersecurity incidents",
+    "mainText": "From MaltaToday: Malta with highest share of businesses experiencing major cybersecurity incidents. Malta recorded the highest share of businesses having experienced major cybersecurity incidents, a European Investment Bank (EIB) survey shows. The findings show that 15% of Maltese firms recorded major cybersecurity incidents.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146297/malta_with_highest_share_of_businesses_experiencing_major_cybersecurity_incidents"
+  },
+  {
     "uid": "urn:uuid:816ba1fb-f9bc-5aef-bcdd-536d006a2daa",
     "updateDate": "2026-12-18T15:04:00.0Z",
     "titleText": "Over 31,000 people registered as organ donors over the past ten years",
     "mainText": "From The Malta Independent: Over 31,000 people registered as organ donors over the past ten years. Over the past ten years, 31,000 people have registered their intention to donate their organs after death, allowing them to be donated to patients in need of transplants, the government said on Friday.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-18/local-news/Over-31-000-people-registered-as-organ-donors-over-the-past-ten-years-6736295630"
-  },
-  {
-    "uid": "urn:uuid:12989d79-396c-58c0-a057-11ad0af14582",
-    "updateDate": "2026-12-18T13:49:00.0Z",
-    "titleText": "MHRA calls for emergency traffic plan after Coast Road gridlock",
-    "mainText": "From MaltaToday: MHRA calls for emergency traffic plan after Coast Road gridlock. Traffic management should become a central part of Malta’s national emergency preparedness strategy, the Malta Hotels and Restaurants Association (MHRA) has said.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146411/mhra_calls_for_emergency_traffic_plan_after_coast_road_gridlock"
   }
 ]
