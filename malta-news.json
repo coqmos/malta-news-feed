@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:e37cc31a-2c7e-5261-b1f2-1879761f9d2d",
+    "updateDate": "2026-12-19T14:45:00.0Z",
+    "titleText": "Are you missing this pigeon?",
+    "mainText": "From Times of Malta: Are you missing this pigeon? Pigeon from Malta found in Libya",
+    "redirectionUrl": "https://timesofmalta.com/article/missing-pigeonhttpscivilmrcceu.1138843"
+  },
+  {
     "uid": "urn:uuid:49d4b723-6e17-582c-a29e-870519f90013",
     "updateDate": "2026-12-19T13:25:00.0Z",
     "titleText": "Man arrested in St Paul's Bay after jumping from balcony onto parked car",
     "mainText": "From Times of Malta: Man arrested in St Paul's Bay after jumping from balcony onto parked car. The man was in a drunken state",
     "redirectionUrl": "https://timesofmalta.com/article/man-arrested-st-paul-bay-jumping-balcony-onto-parked-car.1138836"
-  },
-  {
-    "uid": "urn:uuid:d0f117f0-1fd6-54b2-a5c3-83ebb1f43d76",
-    "updateDate": "2026-12-19T12:26:00.0Z",
-    "titleText": "Man who assaulted cab driver to be arraigned by summons, charges issued",
-    "mainText": "From Times of Malta: Man who assaulted cab driver to be arraigned by summons, charges issued. Assailant is not under arrest",
-    "redirectionUrl": "https://timesofmalta.com/article/man-assaulted-cab-driver-arraigned-summons-charges-issued.1138829"
   },
   {
     "uid": "urn:uuid:397fa872-71b0-5db4-abf6-3bf47f3b86ef",
@@ -21,17 +21,17 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-19/local-news/First-Malta-Skills-Championships-concludes-with-four-champions-set-for-EuroSkills-2027-6736295640"
   },
   {
+    "uid": "urn:uuid:0c35ebe2-140f-51f0-9142-78aa70606764",
+    "updateDate": "2026-12-19T10:45:00.0Z",
+    "titleText": "ADPD Chairperson says she might resign if she doesn't see internal progress by end of January",
+    "mainText": "From MaltaToday: ADPD Chairperson says she might resign if she doesn't see internal progress by end of January. ADPD Chairperson Sandra Gauci said that she might resign from her post soon if she doesn’t see “confirmations from certain people” by the end of January.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146417/adpd_chairperson_says_she_might_resign_if_she_doesnt_see_internal_progress_by_end_of_january"
+  },
+  {
     "uid": "urn:uuid:35eace12-3322-5ee9-9a32-3cb727e87195",
     "updateDate": "2026-12-19T10:04:00.0Z",
     "titleText": "Infrastructure Malta revamps Triq Monsinjur Mikiel Azzopardi in Siġġiewi",
     "mainText": "From The Malta Independent: Infrastructure Malta revamps Triq Monsinjur Mikiel Azzopardi in Siġġiewi. Triq Monsinjur Mikiel Azzopardi in Siġġiewi has been officially inaugurated with a fresh look focused on walking, cycling, and the natural environment.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-19/local-news/Infrastructure-Malta-revamps-Triq-Monsinjur-Mikiel-Azzopardi-in-Siggiewi-6736295638"
-  },
-  {
-    "uid": "urn:uuid:80855e1d-1bcf-5ff3-bb8f-9e81c626777e",
-    "updateDate": "2026-12-19T05:30:00.0Z",
-    "titleText": "Malta with highest share of businesses experiencing major cybersecurity incidents",
-    "mainText": "From MaltaToday: Malta with highest share of businesses experiencing major cybersecurity incidents. Malta recorded the highest share of businesses having experienced major cybersecurity incidents, a European Investment Bank (EIB) survey shows. The findings show that 15% of Maltese firms recorded major cybersecurity incidents.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146297/malta_with_highest_share_of_businesses_experiencing_major_cybersecurity_incidents"
   }
 ]
