@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:211ff33e-1e4c-5593-baff-78d615cbe9f8",
+    "updateDate": "2026-12-19T05:57:00.0Z",
+    "titleText": "EU Emissions Trading System must not undermine competitiveness, Fearne says",
+    "mainText": "From The Malta Independent: EU Emissions Trading System must not undermine competitiveness, Fearne says. The implementation of the European Union's Emissions Trading System (ETS) must not place European ports and businesses at a competitive disadvantage compared to those outside the EU.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-19/local-news/EU-Emissions-Trading-System-must-not-undermine-competitiveness-Fearne-says-6736295631"
+  },
+  {
     "uid": "urn:uuid:0775fb73-2ad5-5527-9add-b57ed7e50e8c",
     "updateDate": "2026-12-19T05:30:00.0Z",
     "titleText": "Busy year? One MTA official clocked 874 hours of overtime, auditor finds",
@@ -26,12 +33,5 @@
     "titleText": "MHRA calls for emergency traffic plan after Coast Road gridlock",
     "mainText": "From MaltaToday: MHRA calls for emergency traffic plan after Coast Road gridlock. Traffic management should become a central part of Malta’s national emergency preparedness strategy, the Malta Hotels and Restaurants Association (MHRA) has said.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146411/mhra_calls_for_emergency_traffic_plan_after_coast_road_gridlock"
-  },
-  {
-    "uid": "urn:uuid:7526ae43-b432-56da-8d42-7986d528b72b",
-    "updateDate": "2026-12-18T13:38:00.0Z",
-    "titleText": "Gozo Channel faces disruption as officers impose limit on weekly working hours",
-    "mainText": "From The Malta Independent: Gozo Channel faces disruption as officers impose limit on weekly working hours. Gozo Channel is facing disruption to its services after officers working in the company's Chiefs section imposed a limit on their weekly working hours, with immediate effect and without prior notice, Gozo Minister Clint Camilleri said on Thursday.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-18/local-news/Gozo-Channel-faces-disruption-as-officers-impose-limit-on-weekly-working-hours-6736295624"
   }
 ]
