@@ -1,5 +1,26 @@
 [
   {
+    "uid": "urn:uuid:061cec58-73f9-5c52-8b1b-6c2796b23a47",
+    "updateDate": "2026-12-20T07:00:00.0Z",
+    "titleText": "3D printers and ‘my parents not to fight’: what children want from Santa",
+    "mainText": "From Times of Malta: 3D printers and ‘my parents not to fight’: what children want from Santa. It also includes the occasional 'please, no coal'",
+    "redirectionUrl": "https://timesofmalta.com/article/3d-printers-parents-fight-children-want-santa.1138838"
+  },
+  {
+    "uid": "urn:uuid:87ad7e7a-e972-5183-8396-bbf6f488d0ac",
+    "updateDate": "2026-12-20T06:30:00.0Z",
+    "titleText": "Health Promotion urges people to take annual influenza vaccination as winter begins",
+    "mainText": "From The Malta Independent: Health Promotion urges people to take annual influenza vaccination as winter begins. The Health Promotion and Disease Prevention Directorate is urging people to get the flu vaccine every year. With winter beginning tomorrow, the directorate says vaccination helps protect both those who get it and vulnerable people in the community.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Health-Promotion-urges-people-to-take-annual-influenza-vaccination-as-winter-begins-6736295628"
+  },
+  {
+    "uid": "urn:uuid:af6f2212-39dc-5fe9-83f9-8399d38855c7",
+    "updateDate": "2026-12-20T06:16:00.0Z",
+    "titleText": "Pharmacies open today 9am to 12pm & 4 to 7pm",
+    "mainText": "From The Malta Independent: Pharmacies open today 9am to 12pm & 4 to 7pm. Floriana St. Publius Pharmacy, 48, Triq il-Miratur; Ħamrun Darwin Pharmacy, 152, Triq il-Kbira San Ġużepp; Żebbuġ De Rohan Pharmacy, Triq Sant' Antnin; Birkirkara Herba Pharmacy, 166, Triq Salvu Psaila; Ġżira Tony's Pharmacy, 100, Triq Sir Patrick Stuart; Ibraġġ Krypton Pharmacy, Triq l-Ibraġġ…",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Pharmacies-open-today-9am-to-12pm-4-to-7pm-6736295646"
+  },
+  {
     "uid": "urn:uuid:37d0ea72-7bf6-5642-8ca4-7b921e810e60",
     "updateDate": "2026-12-20T06:00:00.0Z",
     "titleText": "‘My first Christmas behind bars. I hope to God it’s my last’: young offenders",
@@ -7,31 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/my-first-christmas-behind-bars-hope-god-last.1138826"
   },
   {
-    "uid": "urn:uuid:c7b24154-fbe6-5942-ac51-283626a619f6",
-    "updateDate": "2026-12-20T05:40:00.0Z",
-    "titleText": "Darren Carabott to contest PN deputy leadership race",
-    "mainText": "From Times of Malta: Darren Carabott to contest PN deputy leadership race. His entry could rule out a bid by former party leader Adrian Delia",
-    "redirectionUrl": "https://timesofmalta.com/article/darren-carabott-contest-pn-deputy-leadership-race.1138846"
-  },
-  {
     "uid": "urn:uuid:55f6d5f0-a1fe-5806-9399-513fdf6a1a65",
     "updateDate": "2026-12-19T11:59:00.0Z",
     "titleText": "Gozo needs its own economic policy, PN says",
     "mainText": "From MaltaToday: Gozo needs its own economic policy, PN says. Nationalist Party Leader Alex Borg has called for an economic policy specifically designed for Gozo. During visits to businesses in Victoria, Borg insisted that businesses on the island should be supported rather than subjected to measures that could increase their costs.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146418/gozo_needs_its_own_economic_policy_pn_says"
-  },
-  {
-    "uid": "urn:uuid:397fa872-71b0-5db4-abf6-3bf47f3b86ef",
-    "updateDate": "2026-12-19T11:45:00.0Z",
-    "titleText": "First Malta Skills Championships concludes with four champions set for EuroSkills 2027",
-    "mainText": "From The Malta Independent: First Malta Skills Championships concludes with four champions set for EuroSkills 2027. The inaugural edition of the Malta Skills Championships 2026 has concluded with a ceremony honouring the winners of 24 vocational disciplines and announcing the four Skills Champions who will represent Malta at EuroSkills 2027 in Düsseldorf, Germany.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-19/local-news/First-Malta-Skills-Championships-concludes-with-four-champions-set-for-EuroSkills-2027-6736295640"
-  },
-  {
-    "uid": "urn:uuid:0c35ebe2-140f-51f0-9142-78aa70606764",
-    "updateDate": "2026-12-19T10:45:00.0Z",
-    "titleText": "ADPD Chairperson says she might resign if she doesn't see internal progress by end of January",
-    "mainText": "From MaltaToday: ADPD Chairperson says she might resign if she doesn't see internal progress by end of January. ADPD Chairperson Sandra Gauci said that she might resign from her post soon if she doesn’t see “confirmations from certain people” by the end of January.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146417/adpd_chairperson_says_she_might_resign_if_she_doesnt_see_internal_progress_by_end_of_january"
   }
 ]
