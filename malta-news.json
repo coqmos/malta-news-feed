@@ -1,17 +1,24 @@
 [
   {
-    "uid": "urn:uuid:698fee1e-6800-57c7-a61b-11015754c4ad",
-    "updateDate": "2026-12-19T17:20:00.0Z",
-    "titleText": "Girl, 11, hit by bus in Sliema",
-    "mainText": "From Times of Malta: Girl, 11, hit by bus in Sliema. Child rushed to Mater Dei Hospital",
-    "redirectionUrl": "https://timesofmalta.com/article/girl-11-hit-bus-sliema.1138851"
+    "uid": "urn:uuid:37d0ea72-7bf6-5642-8ca4-7b921e810e60",
+    "updateDate": "2026-12-20T06:00:00.0Z",
+    "titleText": "‘My first Christmas behind bars. I hope to God it’s my last’: young offenders",
+    "mainText": "From Times of Malta: ‘My first Christmas behind bars. I hope to God it’s my last’: young offenders. Times of Malta joins home affairs minister on visit to young offenders unit at Mtaħleb",
+    "redirectionUrl": "https://timesofmalta.com/article/my-first-christmas-behind-bars-hope-god-last.1138826"
   },
   {
-    "uid": "urn:uuid:96f3528d-1b8c-53b5-a0ef-96e4396eecf9",
-    "updateDate": "2026-12-19T15:50:00.0Z",
-    "titleText": "Busy St Paul's Bay carriageway closed to traffic after motorcycles crash",
-    "mainText": "From Times of Malta: Busy St Paul's Bay carriageway closed to traffic after motorcycles crash. One man rushed to hospital",
-    "redirectionUrl": "https://timesofmalta.com/article/busy-st-paul-bay-carriageway-closed-traffic-motorcycles-crash.1138850"
+    "uid": "urn:uuid:c7b24154-fbe6-5942-ac51-283626a619f6",
+    "updateDate": "2026-12-20T05:40:00.0Z",
+    "titleText": "Darren Carabott to contest PN deputy leadership race",
+    "mainText": "From Times of Malta: Darren Carabott to contest PN deputy leadership race. His entry could rule out a bid by former party leader Adrian Delia",
+    "redirectionUrl": "https://timesofmalta.com/article/darren-carabott-contest-pn-deputy-leadership-race.1138846"
+  },
+  {
+    "uid": "urn:uuid:55f6d5f0-a1fe-5806-9399-513fdf6a1a65",
+    "updateDate": "2026-12-19T11:59:00.0Z",
+    "titleText": "Gozo needs its own economic policy, PN says",
+    "mainText": "From MaltaToday: Gozo needs its own economic policy, PN says. Nationalist Party Leader Alex Borg has called for an economic policy specifically designed for Gozo. During visits to businesses in Victoria, Borg insisted that businesses on the island should be supported rather than subjected to measures that could increase their costs.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146418/gozo_needs_its_own_economic_policy_pn_says"
   },
   {
     "uid": "urn:uuid:397fa872-71b0-5db4-abf6-3bf47f3b86ef",
@@ -26,12 +33,5 @@
     "titleText": "ADPD Chairperson says she might resign if she doesn't see internal progress by end of January",
     "mainText": "From MaltaToday: ADPD Chairperson says she might resign if she doesn't see internal progress by end of January. ADPD Chairperson Sandra Gauci said that she might resign from her post soon if she doesn’t see “confirmations from certain people” by the end of January.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146417/adpd_chairperson_says_she_might_resign_if_she_doesnt_see_internal_progress_by_end_of_january"
-  },
-  {
-    "uid": "urn:uuid:35eace12-3322-5ee9-9a32-3cb727e87195",
-    "updateDate": "2026-12-19T10:04:00.0Z",
-    "titleText": "Infrastructure Malta revamps Triq Monsinjur Mikiel Azzopardi in Siġġiewi",
-    "mainText": "From The Malta Independent: Infrastructure Malta revamps Triq Monsinjur Mikiel Azzopardi in Siġġiewi. Triq Monsinjur Mikiel Azzopardi in Siġġiewi has been officially inaugurated with a fresh look focused on walking, cycling, and the natural environment.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-19/local-news/Infrastructure-Malta-revamps-Triq-Monsinjur-Mikiel-Azzopardi-in-Siggiewi-6736295638"
   }
 ]
