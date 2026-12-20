@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:35c67c91-3768-54fa-9b48-31ffc2648318",
+    "updateDate": "2026-12-20T08:45:00.0Z",
+    "titleText": "Two people rescued from fire in Msida apartment",
+    "mainText": "From Times of Malta: Two people rescued from fire in Msida apartment. The fire was reported just before 1am",
+    "redirectionUrl": "https://timesofmalta.com/article/two-people-rescued-fire-msida-apartment.1138859"
+  },
+  {
     "uid": "urn:uuid:061cec58-73f9-5c52-8b1b-6c2796b23a47",
     "updateDate": "2026-12-20T07:00:00.0Z",
     "titleText": "3D printers and ‘my parents not to fight’: what children want from Santa",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Pharmacies-open-today-9am-to-12pm-4-to-7pm-6736295646"
   },
   {
-    "uid": "urn:uuid:37d0ea72-7bf6-5642-8ca4-7b921e810e60",
-    "updateDate": "2026-12-20T06:00:00.0Z",
-    "titleText": "‘My first Christmas behind bars. I hope to God it’s my last’: young offenders",
-    "mainText": "From Times of Malta: ‘My first Christmas behind bars. I hope to God it’s my last’: young offenders. Times of Malta joins home affairs minister on visit to young offenders unit at Mtaħleb",
-    "redirectionUrl": "https://timesofmalta.com/article/my-first-christmas-behind-bars-hope-god-last.1138826"
-  },
-  {
-    "uid": "urn:uuid:55f6d5f0-a1fe-5806-9399-513fdf6a1a65",
-    "updateDate": "2026-12-19T11:59:00.0Z",
-    "titleText": "Gozo needs its own economic policy, PN says",
-    "mainText": "From MaltaToday: Gozo needs its own economic policy, PN says. Nationalist Party Leader Alex Borg has called for an economic policy specifically designed for Gozo. During visits to businesses in Victoria, Borg insisted that businesses on the island should be supported rather than subjected to measures that could increase their costs.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146418/gozo_needs_its_own_economic_policy_pn_says"
+    "uid": "urn:uuid:761c4030-4537-57d1-a42d-519beefa7f20",
+    "updateDate": "2026-12-20T04:59:00.0Z",
+    "titleText": "One public officer and 1,000 hours of overtime",
+    "mainText": "From MaltaToday: One public officer and 1,000 hours of overtime. An officer employed with Project Green, the government agency responsible for urban greening, ostensibly holds the record for claimed overtime hours—1,047 hours.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146439/one_public_officer_and_1000_hours_of_overtime_"
   }
 ]
