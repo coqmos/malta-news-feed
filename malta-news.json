@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:05e4349b-12d5-55db-a42e-5914e31bf776",
+    "updateDate": "2026-12-20T11:40:00.0Z",
+    "titleText": "Around 100 children enjoy gymnastics and Christmas spirit at SportMalta’s Gymnastics Fest",
+    "mainText": "From The Malta Independent: Around 100 children enjoy gymnastics and Christmas spirit at SportMalta’s Gymnastics Fest. Around 100 children aged 4-12 years old participated in SportMalta's Gymnastics Fest at the Marsa Sports Complex. This initiative combined sport and entertainment by offering children the chance to develop their gymnastics skills within a Christmas-themed atmosphere.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Around-100-children-enjoy-gymnastics-and-Christmas-spirit-at-SportMalta-s-Gymnastics-Fest-6736295653"
+  },
+  {
+    "uid": "urn:uuid:bcac2821-5a03-5f58-8268-a9c11a9b430e",
+    "updateDate": "2026-12-20T10:02:00.0Z",
+    "titleText": "Two residents safely evacuated after night-time apartment fire",
+    "mainText": "From The Malta Independent: Two residents safely evacuated after night-time apartment fire. Two Msida residents were rescued without injuries by firefighters early on Sunday morning after a fire started in their first-floor apartment. Members of the Civil Protection Department (CPD) from Fire Stations 2 and 4 responded to this residential fire shortly before 1am on Sunday morning.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Two-residents-safely-evacuated-after-night-time-apartment-fire-6736295652"
+  },
+  {
     "uid": "urn:uuid:3a46aa79-4080-53f2-9c1a-4def1ee2a069",
     "updateDate": "2026-12-20T08:45:00.0Z",
     "titleText": "Mother and daughter rescued from fire in Msida apartment",
@@ -7,24 +21,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/mother-daughter-rescued-fire-msida-apartment.1138859"
   },
   {
-    "uid": "urn:uuid:47fe73bc-2b0c-54d0-8271-bd5bf32ea170",
-    "updateDate": "2026-12-20T08:20:00.0Z",
-    "titleText": "Investing today to shape tomorrow",
-    "mainText": "From The Malta Independent: Investing today to shape tomorrow. In the world in which businesses are operating nowadays, waiting for certainty is not a strategy for success.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Investing-today-to-shape-tomorrow-6736295650"
-  },
-  {
-    "uid": "urn:uuid:ef305a68-1cdf-50dd-bf90-5ad791aacd92",
-    "updateDate": "2026-12-20T08:08:00.0Z",
-    "titleText": "Keeping healthy during the festive season",
-    "mainText": "From The Malta Independent: Keeping healthy during the festive season. December is a time for celebrating, catching up with family and friends, and enjoying seasonal traditions. It can also be a time when routines change, and healthy habits take a back seat.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Keeping-healthy-during-the-festive-season-6736295649"
-  },
-  {
     "uid": "urn:uuid:061cec58-73f9-5c52-8b1b-6c2796b23a47",
     "updateDate": "2026-12-20T07:00:00.0Z",
-    "titleText": "3D printers and ‘my parents not to fight’: what children want from Santa",
-    "mainText": "From Times of Malta: 3D printers and ‘my parents not to fight’: what children want from Santa. It also includes the occasional 'please, no coal'",
+    "titleText": "What do Maltese children want for Christmas? We peeked inside Santa’s mail bag",
+    "mainText": "From Times of Malta: What do Maltese children want for Christmas? We peeked inside Santa’s mail bag. Magic wands, Pokémon and peace at home, among children's requests",
     "redirectionUrl": "https://timesofmalta.com/article/3d-printers-parents-fight-children-want-santa.1138838"
   },
   {
