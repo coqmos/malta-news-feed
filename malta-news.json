@@ -1,17 +1,24 @@
 [
   {
+    "uid": "urn:uuid:6ab32cb5-8258-592a-b6e7-0d62ffd1288d",
+    "updateDate": "2026-12-20T15:48:00.0Z",
+    "titleText": "PN leader welcomes public for Christmas greetings",
+    "mainText": "From Times of Malta: PN leader welcomes public for Christmas greetings. Alex Borg and his partner in meeting at PN headquarters",
+    "redirectionUrl": "https://timesofmalta.com/article/pn-leader-welcomes-public-christmas-greetings.1138872"
+  },
+  {
+    "uid": "urn:uuid:d0349df3-e06a-50b2-b8d8-e20a0a485bec",
+    "updateDate": "2026-12-20T14:34:00.0Z",
+    "titleText": "Prime Minister visits child patients at SAMOC, emergency ambulance staff, Puttinu Cares office",
+    "mainText": "From The Malta Independent: Prime Minister visits child patients at SAMOC, emergency ambulance staff, Puttinu Cares office. Prime Minister Robert Abela paid a visit to emergency ambulance staff, children being treated at the Sir Anthony Mamo Oncology Centre (SAMOC), as well as the Puttinu Cares office in a string of visits on the last Sunday before Christmas.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Prime-Minister-visits-child-patients-at-SAMOC-emergency-ambulance-staff-Puttinu-Cares-office-6736295654"
+  },
+  {
     "uid": "urn:uuid:05e4349b-12d5-55db-a42e-5914e31bf776",
     "updateDate": "2026-12-20T11:40:00.0Z",
     "titleText": "Around 100 children enjoy gymnastics and Christmas spirit at SportMalta’s Gymnastics Fest",
     "mainText": "From The Malta Independent: Around 100 children enjoy gymnastics and Christmas spirit at SportMalta’s Gymnastics Fest. Around 100 children aged 4-12 years old participated in SportMalta's Gymnastics Fest at the Marsa Sports Complex. This initiative combined sport and entertainment by offering children the chance to develop their gymnastics skills within a Christmas-themed atmosphere.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Around-100-children-enjoy-gymnastics-and-Christmas-spirit-at-SportMalta-s-Gymnastics-Fest-6736295653"
-  },
-  {
-    "uid": "urn:uuid:bcac2821-5a03-5f58-8268-a9c11a9b430e",
-    "updateDate": "2026-12-20T10:02:00.0Z",
-    "titleText": "Two residents safely evacuated after night-time apartment fire",
-    "mainText": "From The Malta Independent: Two residents safely evacuated after night-time apartment fire. Two Msida residents were rescued without injuries by firefighters early on Sunday morning after a fire started in their first-floor apartment. Members of the Civil Protection Department (CPD) from Fire Stations 2 and 4 responded to this residential fire shortly before 1am on Sunday morning.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Two-residents-safely-evacuated-after-night-time-apartment-fire-6736295652"
   },
   {
     "uid": "urn:uuid:6af3a878-707d-5b44-8b39-2c9f1ba05efa",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146443/momentum_backs_legal_challenge_against_montekristo_zoo_licence"
   },
   {
-    "uid": "urn:uuid:35c67c91-3768-54fa-9b48-31ffc2648318",
+    "uid": "urn:uuid:3a46aa79-4080-53f2-9c1a-4def1ee2a069",
     "updateDate": "2026-12-20T08:45:00.0Z",
-    "titleText": "Two people rescued from fire in Msida apartment",
-    "mainText": "From Times of Malta: Two people rescued from fire in Msida apartment. The fire was reported just before 1am",
-    "redirectionUrl": "https://timesofmalta.com/article/two-people-rescued-fire-msida-apartment.1138859"
-  },
-  {
-    "uid": "urn:uuid:761c4030-4537-57d1-a42d-519beefa7f20",
-    "updateDate": "2026-12-20T04:59:00.0Z",
-    "titleText": "One public officer and 1,000 hours of overtime",
-    "mainText": "From MaltaToday: One public officer and 1,000 hours of overtime. An officer employed with Project Green, the government agency responsible for urban greening, ostensibly holds the record for claimed overtime hours—1,047 hours.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146439/one_public_officer_and_1000_hours_of_overtime_"
+    "titleText": "Mother and daughter rescued from fire in Msida apartment",
+    "mainText": "From Times of Malta: Mother and daughter rescued from fire in Msida apartment. Maltese singer Gaia Cauchi launched an appeal for her friends",
+    "redirectionUrl": "https://timesofmalta.com/article/mother-daughter-rescued-fire-msida-apartment.1138859"
   }
 ]
