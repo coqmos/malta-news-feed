@@ -1,17 +1,24 @@
 [
   {
-    "uid": "urn:uuid:a5efaba6-97ce-5768-8403-f18d9a7de12f",
-    "updateDate": "2026-12-21T11:10:00.0Z",
-    "titleText": "Tourist who jumped off balcony onto car previously convicted of domestic abuse",
-    "mainText": "From Times of Malta: Tourist who jumped off balcony onto car previously convicted of domestic abuse. Jon Helgi Linduson has been remanded in custody after resisting three police officers and damaging a car",
-    "redirectionUrl": "https://timesofmalta.com/article/tourist-jumped-off-balcony-onto-car-previously-convicted.1138894"
+    "uid": "urn:uuid:bb272f10-bbbc-5f9a-b515-46ccf61cd346",
+    "updateDate": "2026-12-21T11:55:00.0Z",
+    "titleText": "Airport marks milestone with 11 millionth passenger",
+    "mainText": "From Times of Malta: Airport marks milestone with 11 millionth passenger. Passenger was on flight from most popular airport for MIA travellers",
+    "redirectionUrl": "https://timesofmalta.com/article/airport-marks-milestone-11-millionth-passenger.1138896"
   },
   {
-    "uid": "urn:uuid:4a0525f1-4089-559c-a187-b4097cfc3989",
-    "updateDate": "2026-12-21T10:55:00.0Z",
-    "titleText": "Man, 29, reported missing",
-    "mainText": "From Times of Malta: Man, 29, reported missing. Omar Emara has been reported missing to the police",
-    "redirectionUrl": "https://timesofmalta.com/article/man-29-reported-missing.1138893"
+    "uid": "urn:uuid:733f09a1-9acc-5052-80ca-7e44da0294f4",
+    "updateDate": "2026-12-21T11:40:00.0Z",
+    "titleText": "Watch: Last chance to donate Christmas gifts in Castille Square",
+    "mainText": "From Times of Malta: Watch: Last chance to donate Christmas gifts in Castille Square. The seventh edition of Rigal bi Mħabba ends today, with presents donated to children in need being collected from beneath the Castille Square Christmas tree",
+    "redirectionUrl": "https://timesofmalta.com/article/watch-last-chance-donate-christmas-gifts-castille-square.1138895"
+  },
+  {
+    "uid": "urn:uuid:4c530db1-6284-583f-9f3d-db294e596a06",
+    "updateDate": "2026-12-21T09:10:00.0Z",
+    "titleText": "Blood stocks running low across all blood groups ahead of Christmas",
+    "mainText": "From MaltaToday: Blood stocks running low across all blood groups ahead of Christmas. The National Blood Transfusion Service has issued an urgent appeal for donors across all blood groups as dwindling supplies threaten to delay surgical procedures and cancer treatments over the festive period.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146452/blood_stocks_running_low_across_all_blood_groups_ahead_of_christmas"
   },
   {
     "uid": "urn:uuid:b338fae0-e8fc-5321-bb14-61c8855b6e71",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-21/local-news/Malta-Public-Transport-to-operate-special-bus-services-to-Valletta-for-New-Year-s-Eve-6736295660"
   },
   {
-    "uid": "urn:uuid:2d3f55a3-7f73-588c-9a98-545140841257",
-    "updateDate": "2026-12-21T07:55:00.0Z",
-    "titleText": "Urgent appeal: All blood groups needed in Malta ahead of Christmas",
-    "mainText": "From The Malta Independent: Urgent appeal: All blood groups needed in Malta ahead of Christmas. Health authorities on Monday issued an urgent appeal for blood donations across all blood groups this Christmas as reserves face a serious shortage. Without a quick replenishment of stocks, scheduled surgeries and oncology treatments risk being postponed.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-21/local-news/Urgent-appeal-All-blood-groups-needed-in-Malta-ahead-of-Christmas-6736295659"
-  },
-  {
-    "uid": "urn:uuid:6d5ae51e-13c2-55e5-bbf9-8b1c7d036193",
-    "updateDate": "2026-12-20T13:59:00.0Z",
-    "titleText": "Alex Borg welcomes members of the public for Christmas greetings",
-    "mainText": "From MaltaToday: Alex Borg welcomes members of the public for Christmas greetings. Nationalist Party leader Alex Borg and his wife Sarah welcomed members of the public to the party’s headquarters to exchange Christmas greetings. The event was held on Sunday.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146449/alex_borg_welcomes_members_of_the_public_for_christmas_greetings"
+    "uid": "urn:uuid:a21fdf44-73b0-5d12-bc69-1d4ed582ee94",
+    "updateDate": "2026-12-21T08:53:00.0Z",
+    "titleText": "Repubblika gives media freedom bill low rating, warns journalist protection measures remain inadequate",
+    "mainText": "From MaltaToday: Repubblika gives media freedom bill low rating, warns journalist protection measures remain inadequate. Repubblika has given the government’s proposed media freedom legislation a score of 3.6 out of 10, warning that while Bill 16 introduces important protections for journalists, it falls short of addressing the risks faced by those who investigate wrongdoing.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146451/repubblika_gives_bill_16_low_rating_warns_journalist_protection_measures_remain_inadequate"
   }
 ]
