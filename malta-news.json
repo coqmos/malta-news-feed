@@ -1,24 +1,31 @@
 [
   {
-    "uid": "urn:uuid:b085adce-0ba1-5dc8-b65b-cc4336508b8b",
-    "updateDate": "2026-12-21T08:48:00.0Z",
-    "titleText": "Bradley’s biggest challenge on Kitchen KO wasn’t the cooking",
-    "mainText": "From Times of Malta: Bradley’s biggest challenge on Kitchen KO wasn’t the cooking. 23-year-old amateur cook born with spina bifida made it to final eight of TV cooking show Kitchen KO",
-    "redirectionUrl": "https://timesofmalta.com/article/bradley-zerafa-recipe-dream-come-true.1138833"
+    "uid": "urn:uuid:b5694672-f24a-523d-b565-ee0f9c5e9916",
+    "updateDate": "2026-12-21T10:15:00.0Z",
+    "titleText": "Gozo ferry service to pause at lunchtime on Christmas and New Year’s Day",
+    "mainText": "From Times of Malta: Gozo ferry service to pause at lunchtime on Christmas and New Year’s Day. The last trip from Mġarr will be at 11.30am and will resume at 3pm",
+    "redirectionUrl": "https://timesofmalta.com/article/gozo-ferry-service-pause-lunchtime-christmas-new-year-day.1138892"
   },
   {
-    "uid": "urn:uuid:cd2b2329-2674-508f-9b7d-76eb666003a6",
-    "updateDate": "2026-12-21T08:30:00.0Z",
-    "titleText": "From frying anchors to singing: the 67 uses of xemx in the Maltese language",
-    "mainText": "From Times of Malta: From frying anchors to singing: the 67 uses of xemx in the Maltese language. A Times of Malta × Dizzjunarju.mt series",
-    "redirectionUrl": "https://timesofmalta.com/article/frying-anchors-singing-67-uses-xemx-maltese-language.1138858"
+    "uid": "urn:uuid:37a1b534-7394-5fe3-8ee4-a6ed01d91402",
+    "updateDate": "2026-12-21T09:50:00.0Z",
+    "titleText": "Special bus services to Valletta for NYE",
+    "mainText": "From Times of Malta: Special bus services to Valletta for NYE. All special services will be free of charge for passengers with a personalised Tallinja Card",
+    "redirectionUrl": "https://timesofmalta.com/article/special-bus-services-valletta-nye.1138890"
   },
   {
-    "uid": "urn:uuid:d0349df3-e06a-50b2-b8d8-e20a0a485bec",
-    "updateDate": "2026-12-20T14:34:00.0Z",
-    "titleText": "Prime Minister visits child patients at SAMOC, emergency ambulance staff, Puttinu Cares office",
-    "mainText": "From The Malta Independent: Prime Minister visits child patients at SAMOC, emergency ambulance staff, Puttinu Cares office. Prime Minister Robert Abela paid a visit to emergency ambulance staff, children being treated at the Sir Anthony Mamo Oncology Centre (SAMOC), as well as the Puttinu Cares office in a string of visits on the last Sunday before Christmas.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Prime-Minister-visits-child-patients-at-SAMOC-emergency-ambulance-staff-Puttinu-Cares-office-6736295654"
+    "uid": "urn:uuid:b338fae0-e8fc-5321-bb14-61c8855b6e71",
+    "updateDate": "2026-12-21T08:54:00.0Z",
+    "titleText": "Malta Public Transport to operate special bus services to Valletta for New Year's Eve",
+    "mainText": "From The Malta Independent: Malta Public Transport to operate special bus services to Valletta for New Year's Eve. Malta Public Transport will operate additional daytime trips and special late-night bus services on Thursday, 31 December 2026, for travel to and from Valletta, particularly in connection with the national New Year's Eve celebrations.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-21/local-news/Malta-Public-Transport-to-operate-special-bus-services-to-Valletta-for-New-Year-s-Eve-6736295660"
+  },
+  {
+    "uid": "urn:uuid:2d3f55a3-7f73-588c-9a98-545140841257",
+    "updateDate": "2026-12-21T07:55:00.0Z",
+    "titleText": "Urgent appeal: All blood groups needed in Malta ahead of Christmas",
+    "mainText": "From The Malta Independent: Urgent appeal: All blood groups needed in Malta ahead of Christmas. Health authorities on Monday issued an urgent appeal for blood donations across all blood groups this Christmas as reserves face a serious shortage. Without a quick replenishment of stocks, scheduled surgeries and oncology treatments risk being postponed.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-21/local-news/Urgent-appeal-All-blood-groups-needed-in-Malta-ahead-of-Christmas-6736295659"
   },
   {
     "uid": "urn:uuid:6d5ae51e-13c2-55e5-bbf9-8b1c7d036193",
@@ -26,12 +33,5 @@
     "titleText": "Alex Borg welcomes members of the public for Christmas greetings",
     "mainText": "From MaltaToday: Alex Borg welcomes members of the public for Christmas greetings. Nationalist Party leader Alex Borg and his wife Sarah welcomed members of the public to the party’s headquarters to exchange Christmas greetings. The event was held on Sunday.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146449/alex_borg_welcomes_members_of_the_public_for_christmas_greetings"
-  },
-  {
-    "uid": "urn:uuid:05e4349b-12d5-55db-a42e-5914e31bf776",
-    "updateDate": "2026-12-20T11:40:00.0Z",
-    "titleText": "Around 100 children enjoy gymnastics and Christmas spirit at SportMalta’s Gymnastics Fest",
-    "mainText": "From The Malta Independent: Around 100 children enjoy gymnastics and Christmas spirit at SportMalta’s Gymnastics Fest. Around 100 children aged 4-12 years old participated in SportMalta's Gymnastics Fest at the Marsa Sports Complex. This initiative combined sport and entertainment by offering children the chance to develop their gymnastics skills within a Christmas-themed atmosphere.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-20/local-news/Around-100-children-enjoy-gymnastics-and-Christmas-spirit-at-SportMalta-s-Gymnastics-Fest-6736295653"
   }
 ]
