@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:06e9d0f0-784f-5f7c-baa0-128224953ef2",
+    "updateDate": "2026-12-21T19:44:00.0Z",
+    "titleText": "ECB green lights CrediaBank's acquisition of HSBC Malta",
+    "mainText": "From Times of Malta: ECB green lights CrediaBank's acquisition of HSBC Malta. The deal was announced in September last year",
+    "redirectionUrl": "https://timesofmalta.com/article/ecb-green-lights-credia-bank-acquisition-hsbc-malta.1138924"
+  },
+  {
     "uid": "urn:uuid:fae154bc-eaeb-5204-afc6-ca3dd3710503",
     "updateDate": "2026-12-21T16:26:00.0Z",
     "titleText": "Offshore floating solar energy project to be tested within two years",
@@ -12,13 +19,6 @@
     "titleText": "Alex Borg visits women residing at San Blas Therapeutic Community Centre and serves them lunch",
     "mainText": "From The Malta Independent: Alex Borg visits women residing at San Blas Therapeutic Community Centre and serves them lunch. Opposition leader Alex Borg visited the Caritas San Blas Therapeutic Community Centre on Monday morning, where he met the women currently staying there to overcome their drug addiction, served them their lunch, and ate alongside them.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-21/local-news/Alex-Borg-visits-women-residing-at-San-Blas-Therapeutic-Community-Centre-and-serves-them-lunch-6736295673"
-  },
-  {
-    "uid": "urn:uuid:8abb586d-c1f7-5abb-8039-3bfdb5bfe2e2",
-    "updateDate": "2026-12-21T15:57:00.0Z",
-    "titleText": "Keep some cash at home, ECB warns as cyberattacks on EU banks double",
-    "mainText": "From Times of Malta: Keep some cash at home, ECB warns as cyberattacks on EU banks double. ECB board member says people must be prepared for delays and disruptions",
-    "redirectionUrl": "https://timesofmalta.com/article/keep-cash-home-ecb-warns-cyberattacks-eu-banks-double.1138916"
   },
   {
     "uid": "urn:uuid:8a2eb7a6-58dc-51a8-a044-743c3a783e7d",
