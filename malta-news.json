@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:bb272f10-bbbc-5f9a-b515-46ccf61cd346",
-    "updateDate": "2026-12-21T11:55:00.0Z",
-    "titleText": "Airport marks milestone with 11 millionth passenger",
-    "mainText": "From Times of Malta: Airport marks milestone with 11 millionth passenger. Passenger was on flight from most popular airport for MIA travellers",
-    "redirectionUrl": "https://timesofmalta.com/article/airport-marks-milestone-11-millionth-passenger.1138896"
+    "uid": "urn:uuid:6a1dcae4-91df-5601-9ba1-06ab9df0639a",
+    "updateDate": "2026-12-21T13:05:00.0Z",
+    "titleText": "Woman admits attempted misappropriation",
+    "mainText": "From Times of Malta: Woman admits attempted misappropriation. Handed a suspended jail term after agreement reached on restitution of damages",
+    "redirectionUrl": "https://timesofmalta.com/article/woman-admits-attempted-misappropriation.1138904"
   },
   {
-    "uid": "urn:uuid:733f09a1-9acc-5052-80ca-7e44da0294f4",
-    "updateDate": "2026-12-21T11:40:00.0Z",
-    "titleText": "Watch: Last chance to donate Christmas gifts in Castille Square",
-    "mainText": "From Times of Malta: Watch: Last chance to donate Christmas gifts in Castille Square. The seventh edition of Rigal bi Mħabba ends today, with presents donated to children in need being collected from beneath the Castille Square Christmas tree",
-    "redirectionUrl": "https://timesofmalta.com/article/watch-last-chance-donate-christmas-gifts-castille-square.1138895"
+    "uid": "urn:uuid:cd9ad44d-6232-54b0-9b45-1cc9c85dc50f",
+    "updateDate": "2026-12-21T12:51:00.0Z",
+    "titleText": "Man arraigned after allegedly trying to sell drugs to undercover policeman",
+    "mainText": "From Times of Malta: Man arraigned after allegedly trying to sell drugs to undercover policeman. He is also accused of threatening and insulting police officers and recidivism",
+    "redirectionUrl": "https://timesofmalta.com/article/man-arraigned-allegedly-trying-sell-drugs-undercover-policeman.1138902"
+  },
+  {
+    "uid": "urn:uuid:0fa1017f-f1e2-5d8a-9f51-5b72e3c6bfce",
+    "updateDate": "2026-12-21T11:55:00.0Z",
+    "titleText": "Malta International Airport reaches record 11 million passenger movements in 2026",
+    "mainText": "From The Malta Independent: Malta International Airport reaches record 11 million passenger movements in 2026. Malta International Airport reached a new passenger traffic record on Monday, welcoming its 11 millionth passenger of 2026, a year after surpassing the 10-million-passenger mark for the first time.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-21/local-news/Malta-International-Airport-reaches-record-11-million-passenger-movements-in-2026-6736295669"
+  },
+  {
+    "uid": "urn:uuid:f4fcb6b5-4ee7-5369-9853-e780e0665d87",
+    "updateDate": "2026-12-21T11:42:00.0Z",
+    "titleText": "Climate Walker seeks donations to weather freezing winter in his walk for climate change",
+    "mainText": "From The Malta Independent: Climate Walker seeks donations to weather freezing winter in his walk for climate change. Just over 300 days ago, the \"Climate Walker\" Jaydip Lakhankiya began his transcontinental journey on foot from Malta to India to raise awareness about the dangers of climate change.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-21/local-news/Climate-Walker-seeks-donations-to-weather-freezing-winter-in-his-walk-for-climate-change-6736295668"
   },
   {
     "uid": "urn:uuid:4c530db1-6284-583f-9f3d-db294e596a06",
@@ -19,19 +33,5 @@
     "titleText": "Blood stocks running low across all blood groups ahead of Christmas",
     "mainText": "From MaltaToday: Blood stocks running low across all blood groups ahead of Christmas. The National Blood Transfusion Service has issued an urgent appeal for donors across all blood groups as dwindling supplies threaten to delay surgical procedures and cancer treatments over the festive period.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146452/blood_stocks_running_low_across_all_blood_groups_ahead_of_christmas"
-  },
-  {
-    "uid": "urn:uuid:b338fae0-e8fc-5321-bb14-61c8855b6e71",
-    "updateDate": "2026-12-21T08:54:00.0Z",
-    "titleText": "Malta Public Transport to operate special bus services to Valletta for New Year's Eve",
-    "mainText": "From The Malta Independent: Malta Public Transport to operate special bus services to Valletta for New Year's Eve. Malta Public Transport will operate additional daytime trips and special late-night bus services on Thursday, 31 December 2026, for travel to and from Valletta, particularly in connection with the national New Year's Eve celebrations.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-21/local-news/Malta-Public-Transport-to-operate-special-bus-services-to-Valletta-for-New-Year-s-Eve-6736295660"
-  },
-  {
-    "uid": "urn:uuid:a21fdf44-73b0-5d12-bc69-1d4ed582ee94",
-    "updateDate": "2026-12-21T08:53:00.0Z",
-    "titleText": "Repubblika gives media freedom bill low rating, warns journalist protection measures remain inadequate",
-    "mainText": "From MaltaToday: Repubblika gives media freedom bill low rating, warns journalist protection measures remain inadequate. Repubblika has given the government’s proposed media freedom legislation a score of 3.6 out of 10, warning that while Bill 16 introduces important protections for journalists, it falls short of addressing the risks faced by those who investigate wrongdoing.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146451/repubblika_gives_bill_16_low_rating_warns_journalist_protection_measures_remain_inadequate"
   }
 ]
