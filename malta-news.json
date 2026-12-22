@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:136ec9e9-febb-5470-8ba6-aa30f72a4967",
-    "updateDate": "2026-12-22T15:13:00.0Z",
-    "titleText": "Manoel Theatre artistic director surprised by call to fill his post",
-    "mainText": "From Times of Malta: Manoel Theatre artistic director surprised by call to fill his post. Adrian Mamo intends to reapply for the job, saying he still has much to contribute",
-    "redirectionUrl": "https://timesofmalta.com/article/manoel-theatre-artistic-director-surprised-call-fill-post.1138956"
+    "uid": "urn:uuid:ec90115e-3419-57bd-bc38-98a00b41f202",
+    "updateDate": "2026-12-22T15:59:00.0Z",
+    "titleText": "New Msida bridge improves traffic flow between Birkirkara and Valletta",
+    "mainText": "From Times of Malta: New Msida bridge improves traffic flow between Birkirkara and Valletta. Msida Creek project work now focused on new car park",
+    "redirectionUrl": "https://timesofmalta.com/article/new-msida-bridge-improves-traffic-flow-birkirkara-valletta.1138960"
   },
   {
-    "uid": "urn:uuid:0ecd4fc4-7315-5f55-8810-10bfc883d8ea",
-    "updateDate": "2026-12-22T14:51:00.0Z",
-    "titleText": "Guidelines issued on use of AI in education",
-    "mainText": "From Times of Malta: Guidelines issued on use of AI in education. 'AI can make education better, but a qualification must always reflect what the student has learnt'",
-    "redirectionUrl": "https://timesofmalta.com/article/guidelines-issued-use-au-education.1138955"
+    "uid": "urn:uuid:20c07731-0647-5fdd-9bbd-294e30265692",
+    "updateDate": "2026-12-22T15:39:00.0Z",
+    "titleText": "Yet another mobile phone is found in a prison cell",
+    "mainText": "From Times of Malta: Yet another mobile phone is found in a prison cell. Several mobile phones were found in the last three months",
+    "redirectionUrl": "https://timesofmalta.com/article/another-mobile-phone-found-prison-cell.1138959"
+  },
+  {
+    "uid": "urn:uuid:19fe3dec-fa9f-5772-bd2a-ae9637866d45",
+    "updateDate": "2026-12-22T15:34:00.0Z",
+    "titleText": "Gozo’s GDP surpasses €1 billion as employment on the island continues to grow",
+    "mainText": "From The Malta Independent: Gozo’s GDP surpasses €1 billion as employment on the island continues to grow. The Ministry for Gozo has welcomed the latest figures published by the National Statistics Office (NSO), confirming that Gozo and Comino's nominal Gross Domestic Product (GDP) surpassed the €1 billion mark for the first time in 2025, reaching €1.023 billion, an increase of approximately 5.5% over…",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/Gozo-s-GDP-surpasses-1-billion-as-employment-on-the-island-continues-to-grow-6736295697"
+  },
+  {
+    "uid": "urn:uuid:b2c93a83-e800-510d-a527-ce65e974f64e",
+    "updateDate": "2026-12-22T14:46:00.0Z",
+    "titleText": "Jo Etienne Abela announces return to medical profession while remaining an MP",
+    "mainText": "From The Malta Independent: Jo Etienne Abela announces return to medical profession while remaining an MP. Jo Etienne Abela said Tuesday that he will be stepping down from his ministerial responsibilities to return to practising medicine in hospitals, while continuing to serve as a Labour MP on the government backbenches.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/Jo-Etienne-Abela-announces-return-to-medical-profession-while-remaining-an-MP-6736295694"
   },
   {
     "uid": "urn:uuid:ab9a3cf0-8a40-5af1-b92f-cbc3307b2327",
@@ -19,19 +33,5 @@
     "titleText": "BREAKING | Jo Etienne Abela hands in resignation",
     "mainText": "From MaltaToday: BREAKING | Jo Etienne Abela hands in resignation. Tourism Minister Jo Etienne Abela has resigned from his post. Sources have confirmed to MaltaToday that he submitted his resignation.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146481/jo_etienne_abela_hands_in_resignation"
-  },
-  {
-    "uid": "urn:uuid:b17d42ec-1b3a-5dd4-b141-df069c246292",
-    "updateDate": "2026-12-22T12:25:00.0Z",
-    "titleText": "Ħal Far track project was awarded ‘with all contractual and financial safeguards in place,’ IM says",
-    "mainText": "From The Malta Independent: Ħal Far track project was awarded ‘with all contractual and financial safeguards in place,’ IM says. Infrastructure Malta has stated that the awarding of the Ħal Far track project was carried out \"with all contractual and financial safeguards in place,\" a week after the NAO published that the track's €6 million restoration was granted through a direct order \"without proven justification.\"",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/Hal-Far-track-project-was-awarded-with-all-contractual-and-financial-safeguards-in-place-IM-says-6736295686"
-  },
-  {
-    "uid": "urn:uuid:0b7c4b28-c214-5229-bb69-295ac9392947",
-    "updateDate": "2026-12-22T10:26:00.0Z",
-    "titleText": "Alex Borg visits MaltaToday offices to exchange Christmas greetings",
-    "mainText": "From MaltaToday: Alex Borg visits MaltaToday offices to exchange Christmas greetings. Nationalist Party leader and Opposition Leader Alex Borg visited the MaltaToday offices on Tuesday, where he met members of the newsroom and exchanged Christmas greetings during the festive season.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146475/alex_borg_visits_maltatoday_offices_to_exchange_christmas_greetings_"
   }
 ]
