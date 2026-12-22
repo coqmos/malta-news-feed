@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:f14b0b38-93a2-5e4e-b0cb-495ef05a8dbd",
+    "updateDate": "2026-12-22T16:39:00.0Z",
+    "titleText": "Orange weather warning issued, as heavy showers, thunderstorms and hail expected this evening",
+    "mainText": "From The Malta Independent: Orange weather warning issued, as heavy showers, thunderstorms and hail expected this evening. The Civil Protection Department (CPD) has issued a warning in a Facebook post urging the public to exercise caution, as moderate to heavy showers, potentially accompanied by thunderstorms and hail, are expected to affect the Maltese Islands on Tuesday evening.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/Orange-weather-warning-issued-as-heavy-showers-thunderstorms-and-hail-expected-this-evening-6736295700"
+  },
+  {
+    "uid": "urn:uuid:c11855c6-438b-51b4-90df-2df4b6752c59",
+    "updateDate": "2026-12-22T16:34:00.0Z",
+    "titleText": "Another mobile phone found inside a prisoner’s cell, Home Affairs Minister says",
+    "mainText": "From The Malta Independent: Another mobile phone found inside a prisoner’s cell, Home Affairs Minister says. Police officers found a mobile phone inside an inmate's cell on Tuesday afternoon, marking the latest in a series of similar discoveries at the prison over the past three months. Home Affairs Minister Glenn Bedingfield shared this information in a Facebook post on Tuesday.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/Another-mobile-phone-found-inside-a-prisoner-s-cell-Home-Affairs-Minister-says-6736295699"
+  },
+  {
     "uid": "urn:uuid:663120d6-5a4d-573d-b4a4-d599db521634",
     "updateDate": "2026-12-22T16:26:00.0Z",
     "titleText": "People urged to take precautions as Met Office issues Orange warning",
@@ -7,25 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/people-urged-take-precautions-met-office-issues-orange-warning.1138963"
   },
   {
-    "uid": "urn:uuid:bd33abbb-b58d-54d7-8994-196c97ab052a",
-    "updateDate": "2026-12-22T16:22:00.0Z",
-    "titleText": "The eye surgeon who got burned by politics is back in cabinet",
-    "mainText": "From Times of Malta: The eye surgeon who got burned by politics is back in cabinet. Franco Mercieca joins cabinet 12 years after quitting junior minister role",
-    "redirectionUrl": "https://timesofmalta.com/article/new-tourism-minister-franco-mercieca.1138954"
-  },
-  {
-    "uid": "urn:uuid:19fe3dec-fa9f-5772-bd2a-ae9637866d45",
-    "updateDate": "2026-12-22T15:34:00.0Z",
-    "titleText": "Gozo’s GDP surpasses €1 billion as employment on the island continues to grow",
-    "mainText": "From The Malta Independent: Gozo’s GDP surpasses €1 billion as employment on the island continues to grow. The Ministry for Gozo has welcomed the latest figures published by the National Statistics Office (NSO), confirming that Gozo and Comino's nominal Gross Domestic Product (GDP) surpassed the €1 billion mark for the first time in 2025, reaching €1.023 billion, an increase of approximately 5.5% over…",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/Gozo-s-GDP-surpasses-1-billion-as-employment-on-the-island-continues-to-grow-6736295697"
-  },
-  {
-    "uid": "urn:uuid:b2c93a83-e800-510d-a527-ce65e974f64e",
-    "updateDate": "2026-12-22T14:46:00.0Z",
-    "titleText": "Jo Etienne Abela announces return to medical profession while remaining an MP",
-    "mainText": "From The Malta Independent: Jo Etienne Abela announces return to medical profession while remaining an MP. Jo Etienne Abela said Tuesday that he will be stepping down from his ministerial responsibilities to return to practising medicine in hospitals, while continuing to serve as a Labour MP on the government backbenches.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/Jo-Etienne-Abela-announces-return-to-medical-profession-while-remaining-an-MP-6736295694"
+    "uid": "urn:uuid:ec90115e-3419-57bd-bc38-98a00b41f202",
+    "updateDate": "2026-12-22T16:24:00.0Z",
+    "titleText": "New Msida bridge improves traffic flow between Birkirkara and Valletta",
+    "mainText": "From Times of Malta: New Msida bridge improves traffic flow between Birkirkara and Valletta. Msida Creek project work now focused on new car park",
+    "redirectionUrl": "https://timesofmalta.com/article/new-msida-bridge-improves-traffic-flow-birkirkara-valletta.1138960"
   },
   {
     "uid": "urn:uuid:ab9a3cf0-8a40-5af1-b92f-cbc3307b2327",
