@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:650b716b-b2c0-55cf-84ed-1b00ee77a78f",
+    "updateDate": "2026-12-22T05:30:00.0Z",
+    "titleText": "From ‘rare, ugly dolls’ to a collection of over 300 Neapolitan figurines",
+    "mainText": "From Times of Malta: From ‘rare, ugly dolls’ to a collection of over 300 Neapolitan figurines. Mgr Edgar Vella has spent 30 years tracking down original 18th-century figurines from around the world",
+    "redirectionUrl": "https://timesofmalta.com/article/rare-ugly-dolls-collection-300-neapolitan-figurines.1138918"
+  },
+  {
     "uid": "urn:uuid:379de8ef-296e-55b0-8f10-2d346def0441",
     "updateDate": "2026-12-22T05:10:00.0Z",
     "titleText": "Marsalforn road completion due next week, but bridge works still unawarded",
     "mainText": "From Times of Malta: Marsalforn road completion due next week, but bridge works still unawarded. Ministry issued €3m tender for three bridges last month, despite minister's pledge to parliament that all works would be done by December",
     "redirectionUrl": "https://timesofmalta.com/article/marsalforn-road-completion-due-next-week-bridge-works-still-unawarded.1138922"
-  },
-  {
-    "uid": "urn:uuid:06e9d0f0-784f-5f7c-baa0-128224953ef2",
-    "updateDate": "2026-12-21T19:44:00.0Z",
-    "titleText": "ECB green lights CrediaBank's acquisition of HSBC Malta",
-    "mainText": "From Times of Malta: ECB green lights CrediaBank's acquisition of HSBC Malta. The deal was announced in September last year",
-    "redirectionUrl": "https://timesofmalta.com/article/ecb-green-lights-credia-bank-acquisition-hsbc-malta.1138924"
   },
   {
     "uid": "urn:uuid:5e6d5a98-73a2-5d31-9316-aa3b230ad947",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-21/local-news/Alex-Borg-visits-women-residing-at-San-Blas-Therapeutic-Community-Centre-and-serves-them-lunch-6736295673"
   },
   {
-    "uid": "urn:uuid:cbd1593a-ee94-5cec-a3b8-45e61e0896e6",
-    "updateDate": "2026-12-21T10:31:00.0Z",
-    "titleText": "Project Green says it has no evidence of overtime abuse, has 'reservations' on some NAO findings",
-    "mainText": "From MaltaToday: Project Green says it has no evidence of overtime abuse, has 'reservations' on some NAO findings. Updated at 2:20pm with NAO reaction Project Green has “no evidence of any overtime abuse”, the agency said in a statement clarifying several issues of concern flagged by the National Audit Office.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146456/project_green_says_it_has_no_evidence_of_overtime_abuse_has_reservations_on_some_nao_findings"
+    "uid": "urn:uuid:ca520067-6a8c-5ffb-9b88-a6e7c81ee845",
+    "updateDate": "2026-12-21T13:27:00.0Z",
+    "titleText": "Non-EU workers donate blood in Christmas blood drive",
+    "mainText": "From MaltaToday: Non-EU workers donate blood in Christmas blood drive. Around 50 third-country nationals living in Malta took part in a Christmas blood donation at the Blood Donation Centre on Sunday. The National Blood Transfusion Service described the turnout as encouraging.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146461/noneu_workers_donate_blood_in_christmas_blood_drive"
   }
 ]
