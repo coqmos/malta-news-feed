@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:3342e9ca-76a5-559e-aa40-5c02683a8a25",
+    "updateDate": "2026-12-22T12:00:00.0Z",
+    "titleText": "Chef denied bail over Sports Direct theft",
+    "mainText": "From Times of Malta: Chef denied bail over Sports Direct theft. The court heard how Sean Farrugia has a drug addiction and ends up turning to drugs due to family problems",
+    "redirectionUrl": "https://timesofmalta.com/article/chef-denied-bail-sports-direct-theft.1138941"
+  },
+  {
     "uid": "urn:uuid:ee7563da-59fb-5d74-9b32-69c572e2f029",
     "updateDate": "2026-12-22T10:35:00.0Z",
     "titleText": "Baby booklet flaws risk leaving health problems undetected",
     "mainText": "From Times of Malta: Baby booklet flaws risk leaving health problems undetected. Malta medical research reveals several major documentation gaps at birth",
     "redirectionUrl": "https://timesofmalta.com/article/baby-booklet-flaws-risk-leaving-health-problems-undetected.1138876"
-  },
-  {
-    "uid": "urn:uuid:6a7e2019-7236-5c4d-b9cb-6f98bb642315",
-    "updateDate": "2026-12-22T10:17:00.0Z",
-    "titleText": "IM says it recovered €60k from contractor who failed to deliver services",
-    "mainText": "From Times of Malta: IM says it recovered €60k from contractor who failed to deliver services. The agency says it wants to clarify the facts \"behind inaccurate coverage\" of a recent NAO report",
-    "redirectionUrl": "https://timesofmalta.com/article/infrastructure-malta-recovers-60000-contractor-failed-carry-wo.1138933"
   },
   {
     "uid": "urn:uuid:151438a5-7c4c-586b-89c5-635a1d788e6a",
@@ -21,17 +21,17 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/Calypso-Hotel-redevelopment-risks-lasting-environmental-impact-on-Marsalforn-Momentum-says-6736295684"
   },
   {
+    "uid": "urn:uuid:e68dd4d8-a248-5935-ad7f-a31ecaf90344",
+    "updateDate": "2026-12-22T09:25:00.0Z",
+    "titleText": "Infrastructure Malta recoups €60,000 from contractor for services never delivered",
+    "mainText": "From MaltaToday: Infrastructure Malta recoups €60,000 from contractor for services never delivered. Infrastructure Malta (IM) has recouped almost €60,000 in its own funds that were paid for quality assurance services that were never delivered. In a lengthy Facebook post on Tuesday, IM clarified “the facts behind inaccurate media coverage” surrounding a report by the National Audit Office (NAO).",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146474/infrastructure_malta_recoups_60000_from_contractor_for_services_never_delivered_"
+  },
+  {
     "uid": "urn:uuid:79ac6dac-e17c-59f3-8ca5-8e23b81ebb26",
     "updateDate": "2026-12-22T09:08:00.0Z",
     "titleText": "OHSA defends accuracy of inspection figures and clarifies NAO audit findings",
     "mainText": "From The Malta Independent: OHSA defends accuracy of inspection figures and clarifies NAO audit findings. The Occupational Health and Safety Authority (OHSA) has issued a clarification following the publication of the National Audit Office (NAO) report on its financial and compliance audit for the 2025 financial year, defending the accuracy of its inspection figures and explaining its position on…",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/OHSA-defends-accuracy-of-inspection-figures-and-clarifies-NAO-audit-findings-6736295682"
-  },
-  {
-    "uid": "urn:uuid:659bbf11-7d36-5b45-a6d7-a71819702c1e",
-    "updateDate": "2026-12-22T05:00:00.0Z",
-    "titleText": "Valletta: A city built for gentlemen… tables and chairs",
-    "mainText": "From MaltaToday: Valletta: A city built for gentlemen… tables and chairs. Valletta’s streets and squares are alive in the evenings with people enjoying themselves in the capital dubbed as a “city built by gentlemen for gentlemen”.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146420/valletta_a_city_built_for_gentlemen_tables_and_chairs"
   }
 ]
