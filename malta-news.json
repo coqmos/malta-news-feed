@@ -1,7 +1,21 @@
 [
   {
+    "uid": "urn:uuid:151438a5-7c4c-586b-89c5-635a1d788e6a",
+    "updateDate": "2026-12-22T09:38:00.0Z",
+    "titleText": "Calypso Hotel redevelopment risks lasting environmental impact on Marsalforn, Momentum says",
+    "mainText": "From The Malta Independent: Calypso Hotel redevelopment risks lasting environmental impact on Marsalforn, Momentum says. Momentum has raised concerns in a statement about the proposed redevelopment of the former Calypso Hotel in Marsalforn, warning that the project could have a lasting impact on the locality’s environment, infrastructure and quality of life.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/Calypso-Hotel-redevelopment-risks-lasting-environmental-impact-on-Marsalforn-Momentum-says-6736295684"
+  },
+  {
+    "uid": "urn:uuid:79ac6dac-e17c-59f3-8ca5-8e23b81ebb26",
+    "updateDate": "2026-12-22T09:08:00.0Z",
+    "titleText": "OHSA defends accuracy of inspection figures and clarifies NAO audit findings",
+    "mainText": "From The Malta Independent: OHSA defends accuracy of inspection figures and clarifies NAO audit findings. The Occupational Health and Safety Authority (OHSA) has issued a clarification following the publication of the National Audit Office (NAO) report on its financial and compliance audit for the 2025 financial year, defending the accuracy of its inspection figures and explaining its position on…",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/OHSA-defends-accuracy-of-inspection-figures-and-clarifies-NAO-audit-findings-6736295682"
+  },
+  {
     "uid": "urn:uuid:c936b727-b74e-5a76-9640-e55ba9ed33c9",
-    "updateDate": "2026-12-22T09:00:00.0Z",
+    "updateDate": "2026-12-22T09:01:00.0Z",
     "titleText": "Man dies in seven-storey building shaft fall",
     "mainText": "From Times of Malta: Man dies in seven-storey building shaft fall. The 76-year-old Latvian national was pronounced dead at the scene",
     "redirectionUrl": "https://timesofmalta.com/article/man-dies-sevenstorey-building-shaft-fall.1138932"
@@ -19,19 +33,5 @@
     "titleText": "Valletta: A city built for gentlemen… tables and chairs",
     "mainText": "From MaltaToday: Valletta: A city built for gentlemen… tables and chairs. Valletta’s streets and squares are alive in the evenings with people enjoying themselves in the capital dubbed as a “city built by gentlemen for gentlemen”.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146420/valletta_a_city_built_for_gentlemen_tables_and_chairs"
-  },
-  {
-    "uid": "urn:uuid:5e6d5a98-73a2-5d31-9316-aa3b230ad947",
-    "updateDate": "2026-12-21T16:49:00.0Z",
-    "titleText": "Thunderstorms and hail possible in the run-up to Christmas",
-    "mainText": "From MaltaToday: Thunderstorms and hail possible in the run-up to Christmas. Malta is in for a wet and windy start to Christmas week, with the Met Office forecasting possible thunderstorms, hail and a slight drop in temperatures over the coming days.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146468/thunderstorms_and_hail_possible_in_the_runup_to_christmas"
-  },
-  {
-    "uid": "urn:uuid:e727ff17-aaff-5d71-a6d8-26fcc9a2ca06",
-    "updateDate": "2026-12-21T16:03:00.0Z",
-    "titleText": "Alex Borg visits women residing at San Blas Therapeutic Community Centre and serves them lunch",
-    "mainText": "From The Malta Independent: Alex Borg visits women residing at San Blas Therapeutic Community Centre and serves them lunch. Opposition leader Alex Borg visited the Caritas San Blas Therapeutic Community Centre on Monday morning, where he met the women currently staying there to overcome their drug addiction, served them their lunch, and ate alongside them.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-21/local-news/Alex-Borg-visits-women-residing-at-San-Blas-Therapeutic-Community-Centre-and-serves-them-lunch-6736295673"
   }
 ]
