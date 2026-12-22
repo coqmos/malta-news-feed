@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:379de8ef-296e-55b0-8f10-2d346def0441",
+    "updateDate": "2026-12-22T05:10:00.0Z",
+    "titleText": "Marsalforn road completion due next week, but bridge works still unawarded",
+    "mainText": "From Times of Malta: Marsalforn road completion due next week, but bridge works still unawarded. Ministry issued €3m tender for three bridges last month, despite minister's pledge to parliament that all works would be done by December",
+    "redirectionUrl": "https://timesofmalta.com/article/marsalforn-road-completion-due-next-week-bridge-works-still-unawarded.1138922"
+  },
+  {
     "uid": "urn:uuid:06e9d0f0-784f-5f7c-baa0-128224953ef2",
     "updateDate": "2026-12-21T19:44:00.0Z",
     "titleText": "ECB green lights CrediaBank's acquisition of HSBC Malta",
@@ -12,13 +19,6 @@
     "titleText": "Thunderstorms and hail possible in the run-up to Christmas",
     "mainText": "From MaltaToday: Thunderstorms and hail possible in the run-up to Christmas. Malta is in for a wet and windy start to Christmas week, with the Met Office forecasting possible thunderstorms, hail and a slight drop in temperatures over the coming days.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146468/thunderstorms_and_hail_possible_in_the_runup_to_christmas"
-  },
-  {
-    "uid": "urn:uuid:fae154bc-eaeb-5204-afc6-ca3dd3710503",
-    "updateDate": "2026-12-21T16:26:00.0Z",
-    "titleText": "Offshore floating solar energy project to be tested within two years",
-    "mainText": "From Times of Malta: Offshore floating solar energy project to be tested within two years. A prototype has been tested in wave tanks",
-    "redirectionUrl": "https://timesofmalta.com/article/offshore-floating-solar-energy-project-tested-two-years.1138917"
   },
   {
     "uid": "urn:uuid:e727ff17-aaff-5d71-a6d8-26fcc9a2ca06",
