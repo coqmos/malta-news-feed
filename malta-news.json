@@ -1,24 +1,31 @@
 [
   {
-    "uid": "urn:uuid:7d3382a5-e1f3-512e-bc5b-8db1c2984aab",
-    "updateDate": "2026-12-23T12:00:00.0Z",
-    "titleText": "Hotels want to be reimbursed for credit card fees when taking eco-tax payments",
-    "mainText": "From Times of Malta: Hotels want to be reimbursed for credit card fees when taking eco-tax payments. While of low individual value, credit card fees can quickly add up across thousands of customers, hotels warn",
-    "redirectionUrl": "https://timesofmalta.com/article/hotels-want-reimbursed-credit-card-fees-taking-ecotax-payments.1138995"
+    "uid": "urn:uuid:605a4ff9-d90a-540d-be62-b0cf70ddbe8f",
+    "updateDate": "2026-12-23T13:03:00.0Z",
+    "titleText": "Man seen resisting police in viral video granted bail",
+    "mainText": "From Times of Malta: Man seen resisting police in viral video granted bail. James Manfre is pleading not guilty to 16 charges",
+    "redirectionUrl": "https://timesofmalta.com/article/man-seen-resisting-police-viral-video-granted-bail.1138999"
   },
   {
-    "uid": "urn:uuid:c1d4044e-52cf-511d-a0ce-debdcadef257",
-    "updateDate": "2026-12-23T11:30:00.0Z",
-    "titleText": "What it means to play the dame in a Christmas panto",
-    "mainText": "From Times of Malta: What it means to play the dame in a Christmas panto. Four of Malta’s dames share the sacrifices, dedication and unexpected emotional rewards of playing one of pantomime’s most beloved characters",
-    "redirectionUrl": "https://timesofmalta.com/article/hold-vid-means-play-dame-christmas-panto.1138921"
+    "uid": "urn:uuid:5c777dae-f512-5b47-b615-899e4b213fd0",
+    "updateDate": "2026-12-23T12:56:00.0Z",
+    "titleText": "'I thought my life had ended there': Teen recalls terrifying escape from fire",
+    "mainText": "From Times of Malta: 'I thought my life had ended there': Teen recalls terrifying escape from fire. Kaya Gouder Curmi, 16, and her mother Yanika will now spend Christmas away from home",
+    "redirectionUrl": "https://timesofmalta.com/article/i-thought-life-ended-there-teen-recalls-terrifying-escape-fire.1138994"
   },
   {
-    "uid": "urn:uuid:43a0393c-859a-5184-ba5d-e1f74bb8719e",
-    "updateDate": "2026-12-23T08:28:00.0Z",
-    "titleText": "Local Councils’ Association president steps down from Labour Party posts after 28 years",
-    "mainText": "From The Malta Independent: Local Councils’ Association president steps down from Labour Party posts after 28 years. Mario Fava has stepped down from his positions within Malta's Labour Party, bringing an end to nearly three decades of party involvement, though he will stay on as president of the Local Councils' Association.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-23/local-news/Local-Councils-Association-president-steps-down-from-Labour-Party-posts-after-28-years-6736295718"
+    "uid": "urn:uuid:b361e659-9209-5782-9848-d1f46f4a3e47",
+    "updateDate": "2026-12-23T12:37:00.0Z",
+    "titleText": "Mohammed Hamdan jailed for 37 years over murder of Jean Paul Busuttil",
+    "mainText": "From The Malta Independent: Mohammed Hamdan jailed for 37 years over murder of Jean Paul Busuttil. Mohammed Hamdan, a 46-year-old Libyan national born in Syria, has been sentenced to 37 years in prison after admitting to murdering Jean Paul Busuttil, who was shot dead in Bidnija following an argument over a minor traffic collision.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-23/local-news/Mohammed-Hamdan-jailed-for-37-years-over-murder-of-Jean-Paul-Busuttil-6736295730"
+  },
+  {
+    "uid": "urn:uuid:2b47b0e7-2194-5f0e-997b-6c2781dd9acb",
+    "updateDate": "2026-12-23T12:20:00.0Z",
+    "titleText": "PN says two resignations in less than 24 hours expose growing turmoil within Labour camp",
+    "mainText": "From The Malta Independent: PN says two resignations in less than 24 hours expose growing turmoil within Labour camp. The two resignations that have hit the Labour Party in less than 24 hours have been described by the Nationalist Party as evidence of growing internal turmoil within the Labour camp.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-23/local-news/PN-says-two-resignations-in-less-than-24-hours-expose-growing-turmoil-within-Labour-camp-6736295728"
   },
   {
     "uid": "urn:uuid:d4454f99-6684-586c-b87a-85f50742b0b8",
@@ -26,12 +33,5 @@
     "titleText": "Foreign goat reveals 3,000-year-old trade links with Malta",
     "mainText": "From MaltaToday: Foreign goat reveals 3,000-year-old trade links with Malta. A goat from nearly 3,000 years ago may have travelled across the Mediterranean before ending up at one of Malta’s most important ancient sanctuaries, new scientific research shows.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146487/foreign_goat_reveals_3000yearold_trade_links_with_malta"
-  },
-  {
-    "uid": "urn:uuid:f14b0b38-93a2-5e4e-b0cb-495ef05a8dbd",
-    "updateDate": "2026-12-22T16:39:00.0Z",
-    "titleText": "Orange weather warning issued, as heavy showers, thunderstorms and hail expected this evening",
-    "mainText": "From The Malta Independent: Orange weather warning issued, as heavy showers, thunderstorms and hail expected this evening. The Civil Protection Department (CPD) has issued a warning in a Facebook post urging the public to exercise caution, as moderate to heavy showers, potentially accompanied by thunderstorms and hail, are expected to affect the Maltese Islands on Tuesday evening.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-22/local-news/Orange-weather-warning-issued-as-heavy-showers-thunderstorms-and-hail-expected-this-evening-6736295700"
   }
 ]
