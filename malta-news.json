@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:6a6b1373-707e-54eb-9251-342fa9b50ff1",
+    "updateDate": "2026-12-23T15:23:00.0Z",
+    "titleText": "Police hand gifts to children at migrants centre",
+    "mainText": "From Times of Malta: Police hand gifts to children at migrants centre. The activity was organised by the Community Police",
+    "redirectionUrl": "https://timesofmalta.com/article/police-hand-gifts-children-migrants-centre.1139009"
+  },
+  {
+    "uid": "urn:uuid:87118891-73e9-54e2-968d-853967a17f46",
+    "updateDate": "2026-12-23T14:36:00.0Z",
+    "titleText": "Man charged over Valletta brawl granted bail after Nazzareno Dalli testifies in assault case",
+    "mainText": "From The Malta Independent: Man charged over Valletta brawl granted bail after Nazzareno Dalli testifies in assault case. James Manfre has been granted bail after a witness testified about the altercation which allegedly resulted in an assault on police officers during a Valletta brawl on 30 September. During the sitting, Nazzareno Dalli, known as 'il-Muġa', took the witness stand.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-23/local-news/Man-charged-over-Valletta-brawl-granted-bail-after-Nazzareno-Dalli-testifies-in-assault-case-6736295735"
+  },
+  {
     "uid": "urn:uuid:dba1c7cb-2cd3-596b-b9fa-e1ba9bc6c9b6",
     "updateDate": "2026-12-23T14:25:00.0Z",
     "titleText": "Arts community rallies behind Manoel Theatre artistic director",
@@ -7,11 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/arts-community-rallies-behind-manoel-theatre-artistic-director.1139005"
   },
   {
-    "uid": "urn:uuid:da18c0f4-0a2e-57f7-b8bb-267f5d1253c2",
-    "updateDate": "2026-12-23T14:15:00.0Z",
-    "titleText": "Man jailed six years for grooming and having sex with 14-year-old girl",
-    "mainText": "From Times of Malta: Man jailed six years for grooming and having sex with 14-year-old girl. Parents reported the case after finding the girl in shock, trembling and crying",
-    "redirectionUrl": "https://timesofmalta.com/article/man-jailed-six-years-grooming-sex-14yearold-girl.1139006"
+    "uid": "urn:uuid:a57b98d6-4296-52ce-991b-24f4db4b6278",
+    "updateDate": "2026-12-23T13:50:00.0Z",
+    "titleText": "Nationalist Party questions prison security after fifth mobile phone is discovered at Corradino",
+    "mainText": "From The Malta Independent: Nationalist Party questions prison security after fifth mobile phone is discovered at Corradino. The Nationalist Party has questioned the effectiveness of security measures at the Corradino Correctional Facility after another mobile phone was discovered inside a prison cell, bringing the number of reported discoveries to five since October.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-23/local-news/Nationalist-Party-questions-prison-security-after-fifth-mobile-phone-is-discovered-at-Corradino-6736295732"
   },
   {
     "uid": "urn:uuid:9ae14808-8f50-5ae4-accb-5ab9a49234ff",
@@ -19,19 +33,5 @@
     "titleText": "Franco Mercieca will not practise medicine while serving as minister",
     "mainText": "From MaltaToday: Franco Mercieca will not practise medicine while serving as minister. Tourism Minister Franco Mercieca has confirmed he will not practise medicine while in office, except for a number of surgeries already booked for the coming months.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146500/franco_mercieca_will_not_practice_medicine_while_serving_as_minister"
-  },
-  {
-    "uid": "urn:uuid:b361e659-9209-5782-9848-d1f46f4a3e47",
-    "updateDate": "2026-12-23T12:37:00.0Z",
-    "titleText": "Mohammed Hamdan jailed for 37 years over murder of Jean Paul Busuttil",
-    "mainText": "From The Malta Independent: Mohammed Hamdan jailed for 37 years over murder of Jean Paul Busuttil. Mohammed Hamdan, a 46-year-old Libyan national born in Syria, has been sentenced to 37 years in prison after admitting to murdering Jean Paul Busuttil, who was shot dead in Bidnija following an argument over a minor traffic collision.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-23/local-news/Mohammed-Hamdan-jailed-for-37-years-over-murder-of-Jean-Paul-Busuttil-6736295730"
-  },
-  {
-    "uid": "urn:uuid:d4454f99-6684-586c-b87a-85f50742b0b8",
-    "updateDate": "2026-12-23T05:00:00.0Z",
-    "titleText": "Foreign goat reveals 3,000-year-old trade links with Malta",
-    "mainText": "From MaltaToday: Foreign goat reveals 3,000-year-old trade links with Malta. A goat from nearly 3,000 years ago may have travelled across the Mediterranean before ending up at one of Malta’s most important ancient sanctuaries, new scientific research shows.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146487/foreign_goat_reveals_3000yearold_trade_links_with_malta"
   }
 ]
