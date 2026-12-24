@@ -1,17 +1,24 @@
 [
   {
+    "uid": "urn:uuid:b7602762-79d5-540f-a2f7-c1a2ba79ffe9",
+    "updateDate": "2026-12-24T14:08:00.0Z",
+    "titleText": "Keep the Maltese language alive abroad, President tells diaspora",
+    "mainText": "From Times of Malta: Keep the Maltese language alive abroad, President tells diaspora. Myriam Spiteri Debono stresses the importance of preserving cultural identity and passing on traditions to future generations",
+    "redirectionUrl": "https://timesofmalta.com/article/keep-maltese-language-alive-abroad-president-tells-diaspora.1139053"
+  },
+  {
+    "uid": "urn:uuid:23ff76be-5576-5f8a-90e3-77ea90a7447d",
+    "updateDate": "2026-12-24T13:49:00.0Z",
+    "titleText": "Loneliness accounts for nearly a third of calls to Malta’s welfare helplines",
+    "mainText": "From Times of Malta: Loneliness accounts for nearly a third of calls to Malta’s welfare helplines. More than 3,200 calls about loneliness were received in 2025 as people struggling with loneliness are encouraged to seek support this Christmas",
+    "redirectionUrl": "https://timesofmalta.com/article/minister-urges-experiencing-loneliness-reach-christmas.1139049"
+  },
+  {
     "uid": "urn:uuid:232f4034-0f51-54c4-8807-520e30425949",
     "updateDate": "2026-12-24T12:55:00.0Z",
     "titleText": "'No one should spend Christmas hungry or alone': burger joint offers free meals",
-    "mainText": "From Times of Malta: 'No one should spend Christmas hungry or alone': burger joint offers free meals. Those struggling to make ends meet or have no one to share lunch with can drop by at Bodega in Mosta between 11am and 3pm",
+    "mainText": "From Times of Malta: 'No one should spend Christmas hungry or alone': burger joint offers free meals. Those struggling to make ends meet or have no one to share lunch with can drop by at Bodega in Mosta between 11am and 3pm on Christmas Day",
     "redirectionUrl": "https://timesofmalta.com/article/no-one-spend-christmas-hungry-alone-burger-joint-offers-free-meals.1139048"
-  },
-  {
-    "uid": "urn:uuid:07b2cda7-85b7-5d33-87c1-e1aa5147c728",
-    "updateDate": "2026-12-24T12:45:00.0Z",
-    "titleText": "APS, BOV suspend online banking services overnight amid cyber threats",
-    "mainText": "From Times of Malta: APS, BOV suspend online banking services overnight amid cyber threats. Most services restored by Thursday morning",
-    "redirectionUrl": "https://timesofmalta.com/article/aps-bov-suspend-online-banking-services-overnight-amid-cyber-threats.1139016"
   },
   {
     "uid": "urn:uuid:6448f6e8-9c24-50dd-b025-5661cda10990",
@@ -26,12 +33,5 @@
     "titleText": "GTA 'looks forward' to strong relationship with new Tourism Minister",
     "mainText": "From The Malta Independent: GTA 'looks forward' to strong relationship with new Tourism Minister. The Gozo Tourism Association (GTA) welcomed Dr Franco Mercieca's appointment as Minister for Tourism and expresses confidence that his experience, and commitment will contribute positively to the continued development and strengthening of Malta's and Gozo's tourism industry.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-24/local-news/GTA-looks-forward-to-strong-relationship-with-new-Tourism-Minister-6736295744"
-  },
-  {
-    "uid": "urn:uuid:c318c614-b200-5fdb-b3e8-c262608de80d",
-    "updateDate": "2026-12-23T14:17:00.0Z",
-    "titleText": "Malta set for a cooler Christmas with sunshine, showers and strong winds",
-    "mainText": "From MaltaToday: Malta set for a cooler Christmas with sunshine, showers and strong winds. The Maltese Islands are expected to experience a mix of weather conditions over Christmas, with sunny spells, periods of rainfall and strong winds forecast over the festive period.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146504/malta_set_for_a_cooler_christmas_with_sunshine_showers_and_strong_winds"
   }
 ]
