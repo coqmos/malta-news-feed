@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:5767f7a8-3da0-508c-8cfb-fb52c95d040e",
+    "updateDate": "2026-12-24T20:00:00.0Z",
+    "titleText": "President calls for greater solidarity and open-mindedness in Christmas message",
+    "mainText": "From The Malta Independent: President calls for greater solidarity and open-mindedness in Christmas message. President Myriam Spiteri Debono has called for greater solidarity within Maltese society, urging people to listen to those with differing opinions and to approach one another with open minds, free from prejudice.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-24/local-news/President-calls-for-greater-solidarity-and-open-mindedness-in-Christmas-message-6736295748"
+  },
+  {
     "uid": "urn:uuid:737e5d8d-678f-5922-a3e2-cc89588a925c",
     "updateDate": "2026-12-24T19:59:00.0Z",
     "titleText": "Listen to those who hold different views, President says in Christmas message",
@@ -7,31 +14,24 @@
     "redirectionUrl": "https://timesofmalta.com/article/listen-hold-different-views-president-says-christmas-message.1139058"
   },
   {
+    "uid": "urn:uuid:465c629f-d2d2-532e-94e6-48be9e320564",
+    "updateDate": "2026-12-24T19:34:00.0Z",
+    "titleText": "PN leader Alex Borg calls for unity to extend beyond Christmas",
+    "mainText": "From The Malta Independent: PN leader Alex Borg calls for unity to extend beyond Christmas. Leader of the Opposition Alex Borg has called for greater unity and solidarity in society, urging people to carry the spirit of Christmas throughout the year rather than allowing it to remain confined to the festive season.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-24/local-news/PN-leader-Alex-Borg-calls-for-unity-to-extend-beyond-Christmas-6736295754"
+  },
+  {
+    "uid": "urn:uuid:e02646b0-624a-586f-9e40-dfc11dcf3da3",
+    "updateDate": "2026-12-24T19:00:00.0Z",
+    "titleText": "Archbishop calls for a society built on welcome, respect and love",
+    "mainText": "From The Malta Independent: Archbishop calls for a society built on welcome, respect and love. Archbishop Charles Scicluna has called for greater respect towards everyone living in Malta, saying society should become a family where justice, peace, harmony and love prevail.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-24/local-news/Archbishop-calls-for-a-society-built-on-welcome-respect-and-love-6736295750"
+  },
+  {
     "uid": "urn:uuid:ef62746a-83de-54f2-a69e-66423e8ad1e4",
     "updateDate": "2026-12-24T18:59:00.0Z",
     "titleText": "'Show greater respect towards everyone living in Malta' – Archbishop",
     "mainText": "From Times of Malta: 'Show greater respect towards everyone living in Malta' – Archbishop. Scicluna describes Maltese society as ‘a family of many different colours’ and laments harsh exchanges on social media",
     "redirectionUrl": "https://timesofmalta.com/article/show-greater-respect-towards-everyone-living-malta-archbishop.1139060"
-  },
-  {
-    "uid": "urn:uuid:a270f69d-b9ef-5bd7-aa9e-7431da11220b",
-    "updateDate": "2026-12-24T18:33:00.0Z",
-    "titleText": "‘What unites us is greater than what divides us’ – Alex Borg",
-    "mainText": "From Times of Malta: ‘What unites us is greater than what divides us’ – Alex Borg. Opposition leader urges people to make time for one another beyond the festive season",
-    "redirectionUrl": "https://timesofmalta.com/article/what-unites-us-greater-divides-us-alex-borg.1139061"
-  },
-  {
-    "uid": "urn:uuid:a9f02cb3-d4c0-556c-a863-b042ee6e75c9",
-    "updateDate": "2026-12-24T14:31:00.0Z",
-    "titleText": "Birkirkara man suffers grievously injured in Ħamrun traffic collision",
-    "mainText": "From The Malta Independent: Birkirkara man suffers grievously injured in Ħamrun traffic collision. A 31-year-old man from Birkirkara was seriously injured in a traffic crash in Ħamrun on Thursday morning, police said. Emergency assistance was requested on St Joseph High Road (Triq San Ġużepp) at around 8:30 a.m.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-24/local-news/Birkirkara-man-suffers-grievous-injuries-in-Hamrun-traffic-collision-6736295749"
-  },
-  {
-    "uid": "urn:uuid:6448f6e8-9c24-50dd-b025-5661cda10990",
-    "updateDate": "2026-12-24T10:28:00.0Z",
-    "titleText": "President Metsola’s Christmas message: What unites us will always be greater than what sets us apart",
-    "mainText": "From The Malta Independent: President Metsola’s Christmas message: What unites us will always be greater than what sets us apart. In her Christmas message, European Parliament President Roberta Metsola spoke of the importance of unity, solidarity and our responsibility towards one another, describing Christmas as a time for families to come together, to pause and to reflect.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-24/local-news/President-Metsola-s-Christmas-message-What-unites-us-will-always-be-greater-than-what-sets-us-apart-6736295745"
   }
 ]
