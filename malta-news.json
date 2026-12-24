@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:299a665e-50f1-5c11-971d-d3fe728e13ab",
+    "updateDate": "2026-12-24T16:55:00.0Z",
+    "titleText": "Police searching for missing 15-year-old girl",
+    "mainText": "From Times of Malta: Police searching for missing 15-year-old girl. Buglem Su Kardas was last seen in Iklin",
+    "redirectionUrl": "https://timesofmalta.com/article/police-searching-missing-15yearold-girl.1139059"
+  },
+  {
     "uid": "urn:uuid:4ee9884f-6928-5d6d-a0ba-7a17ec1e8d9f",
     "updateDate": "2026-12-24T14:38:00.0Z",
     "titleText": "Jake Vella’s legacy lives on as Christmas appeal for animals breaks record",
@@ -19,13 +26,6 @@
     "titleText": "Motorcyclist grievously injured in Ħamrun collision",
     "mainText": "From Times of Malta: Motorcyclist grievously injured in Ħamrun collision. 31-year-old man taken to hospital following Christmas Eve accident",
     "redirectionUrl": "https://timesofmalta.com/article/motorcyclist-grievously-injured-hamrun-collision.1139054"
-  },
-  {
-    "uid": "urn:uuid:b7602762-79d5-540f-a2f7-c1a2ba79ffe9",
-    "updateDate": "2026-12-24T14:08:00.0Z",
-    "titleText": "Keep the Maltese language alive abroad, President tells diaspora",
-    "mainText": "From Times of Malta: Keep the Maltese language alive abroad, President tells diaspora. Myriam Spiteri Debono stresses the importance of preserving cultural identity and passing on traditions to future generations",
-    "redirectionUrl": "https://timesofmalta.com/article/keep-maltese-language-alive-abroad-president-tells-diaspora.1139053"
   },
   {
     "uid": "urn:uuid:6448f6e8-9c24-50dd-b025-5661cda10990",
