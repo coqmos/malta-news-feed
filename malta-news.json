@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:1c69ff9b-61b0-5e71-8218-1602f6c22317",
+    "updateDate": "2026-12-25T14:17:00.0Z",
+    "titleText": "Record number attend Caritas Christmas lunch",
+    "mainText": "From Times of Malta: Record number attend Caritas Christmas lunch. The 12th annual event brought together people of all ages",
+    "redirectionUrl": "https://timesofmalta.com/article/record-660-people-attend-caritas-christmas-lunch.1139069"
+  },
+  {
     "uid": "urn:uuid:6202660e-5b0c-5188-9557-a348ed43fe72",
     "updateDate": "2026-12-25T07:08:00.0Z",
     "titleText": "Missing teenager found safe and sound",
@@ -26,12 +33,5 @@
     "titleText": "President calls for greater solidarity and open-mindedness in Christmas message",
     "mainText": "From The Malta Independent: President calls for greater solidarity and open-mindedness in Christmas message. President Myriam Spiteri Debono has called for greater solidarity within Maltese society, urging people to listen to those with differing opinions and to approach one another with open minds, free from prejudice.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-24/local-news/President-calls-for-greater-solidarity-and-open-mindedness-in-Christmas-message-6736295748"
-  },
-  {
-    "uid": "urn:uuid:737e5d8d-678f-5922-a3e2-cc89588a925c",
-    "updateDate": "2026-12-24T19:59:00.0Z",
-    "titleText": "Listen to those who hold different views, President says in Christmas message",
-    "mainText": "From Times of Malta: Listen to those who hold different views, President says in Christmas message. Myriam Spiteri Debono calls for open-mindedness and solidarity as she reflects on Malta’s prosperity amid global instability",
-    "redirectionUrl": "https://timesofmalta.com/article/listen-hold-different-views-president-says-christmas-message.1139058"
   }
 ]
