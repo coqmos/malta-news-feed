@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:8f138a52-4bb9-57c4-9b88-4880a0225eaf",
+    "updateDate": "2026-12-25T07:08:00.0Z",
+    "titleText": "Missing teenager found safe and sound",
+    "mainText": "From Times of Malta: Missing teenager found safe and sound. Amber Graziella Apap was reported missing on Wednesday",
+    "redirectionUrl": "https://timesofmalta.com/article/teenager-reported-missing.1138996"
+  },
+  {
+    "uid": "urn:uuid:b1ff5bd8-b552-5d31-8566-7f8a19f0b526",
+    "updateDate": "2026-12-25T05:56:00.0Z",
+    "titleText": "Pharmacies open today 9am to 12pm & 4 to 7pm",
+    "mainText": "From The Malta Independent: Pharmacies open today 9am to 12pm & 4 to 7pm. Valletta Chemimart Pharmacy, 20/21, Triq ir-Repubblika;Ħamrun Thomas' Pharmacy, 796, Triq il-Kbira San Ġużepp; Qormi Evans Pharmacy, 96/98, Triq San Bastjan; Birkirkara Brown's Quad Pharmacy, The Quad Q2, Unit 3, Level 00, Mrieħel Bypass Central Business District; San Ġwann Brown's Pharmacy…",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-25/local-news/Pharmacies-open-today-9am-to-12pm-4-to-7pm-6736295756"
+  },
+  {
     "uid": "urn:uuid:552b16cd-2ffb-564a-b5ba-8fd483031579",
     "updateDate": "2026-12-25T05:37:00.0Z",
     "titleText": "The 72-year-old keeping Gozo's largest mechanical crib alive",
@@ -12,20 +26,6 @@
     "titleText": "President calls for greater solidarity and open-mindedness in Christmas message",
     "mainText": "From The Malta Independent: President calls for greater solidarity and open-mindedness in Christmas message. President Myriam Spiteri Debono has called for greater solidarity within Maltese society, urging people to listen to those with differing opinions and to approach one another with open minds, free from prejudice.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-24/local-news/President-calls-for-greater-solidarity-and-open-mindedness-in-Christmas-message-6736295748"
-  },
-  {
-    "uid": "urn:uuid:737e5d8d-678f-5922-a3e2-cc89588a925c",
-    "updateDate": "2026-12-24T19:59:00.0Z",
-    "titleText": "Listen to those who hold different views, President says in Christmas message",
-    "mainText": "From Times of Malta: Listen to those who hold different views, President says in Christmas message. Myriam Spiteri Debono calls for open-mindedness and solidarity as she reflects on Malta’s prosperity amid global instability",
-    "redirectionUrl": "https://timesofmalta.com/article/listen-hold-different-views-president-says-christmas-message.1139058"
-  },
-  {
-    "uid": "urn:uuid:465c629f-d2d2-532e-94e6-48be9e320564",
-    "updateDate": "2026-12-24T19:34:00.0Z",
-    "titleText": "PN leader Alex Borg calls for unity to extend beyond Christmas",
-    "mainText": "From The Malta Independent: PN leader Alex Borg calls for unity to extend beyond Christmas. Leader of the Opposition Alex Borg has called for greater unity and solidarity in society, urging people to carry the spirit of Christmas throughout the year rather than allowing it to remain confined to the festive season.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-24/local-news/PN-leader-Alex-Borg-calls-for-unity-to-extend-beyond-Christmas-6736295754"
   },
   {
     "uid": "urn:uuid:08ea7f43-ee5a-560c-9209-01c78b13b3e6",
