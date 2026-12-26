@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:e1173b0d-7058-5fb6-a705-4431216fc3d4",
+    "updateDate": "2026-12-26T13:41:00.0Z",
+    "titleText": "L-Istrina reaches €2 million in donations",
+    "mainText": "From MaltaToday: L-Istrina reaches €2 million in donations. The annual Boxing Day charity telethon L-Istrina has reached €2 million in donations by 5pm, raising funds for the Malta Community Chest Fund (MCCF). Donations reached €2 million at 5pm, with a further €300,200 collected in the following half hour.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146537/listrina_annual_charity_telethon_underway_1"
+  },
+  {
     "uid": "urn:uuid:cc8b006c-8a45-5c76-a6ca-4cd85619457d",
     "updateDate": "2026-12-26T12:15:00.0Z",
     "titleText": "Johann Vella joins police run for L-Istrina, months after being shot on duty",
@@ -14,11 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/pint-among-friends-65km-trek-across-sahara.1139082"
   },
   {
-    "uid": "urn:uuid:e642dab7-861a-5070-bbf0-89ab7b4faac6",
+    "uid": "urn:uuid:0da43211-0e15-50ac-a8a1-8d69c45f4a4f",
     "updateDate": "2026-12-26T09:16:00.0Z",
-    "titleText": "More than 200 swimmers expected to join Neil Agius for L-Istrina",
-    "mainText": "From Times of Malta: More than 200 swimmers expected to join Neil Agius for L-Istrina. Anyone interested in contributing can get into the water at the Neptunes pool until 9pm",
-    "redirectionUrl": "https://timesofmalta.com/article/neil-agius-boxing-day-swim-istrina.1139076"
+    "titleText": "More than 200 swimmers join Neil Agius’ Boxing Day challenge",
+    "mainText": "From MaltaToday: More than 200 swimmers join Neil Agius’ Boxing Day challenge. More than 200 swimmers have signed up to join Maltese ultra-endurance swimmer Neil Agius in his Boxing Day swimming challenge at Neptunes in Balluta. Over €7,000 has already been collected in aid of the Malta Community Chest Fund Foundation.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146517/more_than_200_swimmers_join_neil_agius_boxing_day_challenge"
   },
   {
     "uid": "urn:uuid:94ed09a0-a523-5d10-8105-ea87b7c2229d",
@@ -26,12 +33,5 @@
     "titleText": "Crew member rescued from tanker east of Malta on Christmas Day",
     "mainText": "From The Malta Independent: Crew member rescued from tanker east of Malta on Christmas Day. A crew member aboard a tanker located east of Malta was airlifted to Mater Dei Hospital on Christmas Day after suffering a medical emergency, the Armed Forces of Malta said on its Facebook page..",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-26/local-news/Crew-member-rescued-from-tanker-east-of-Malta-on-Christmas-Day-6736295763"
-  },
-  {
-    "uid": "urn:uuid:9e79a324-8021-587c-9206-c4a7ba4142b7",
-    "updateDate": "2026-12-26T05:31:00.0Z",
-    "titleText": "Uber’s lack of physical office not necessarily illegal, Transport Malta says",
-    "mainText": "From MaltaToday: Uber’s lack of physical office not necessarily illegal, Transport Malta says. Uber’s lack of a physical office in Malta, which is irking its cab drivers may not be illegal, according to replies received from Transport Malta.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146423/ubers_lack_of_physical_office_not_necessarily_illegal_transport_malta_says"
   }
 ]
