@@ -1,10 +1,17 @@
 [
   {
     "uid": "urn:uuid:e26ac57d-b433-583a-9b8f-248961a0ef78",
-    "updateDate": "2026-12-26T07:07:00.0Z",
+    "updateDate": "2026-12-26T07:18:00.0Z",
     "titleText": "L-Istrina returns today with new venue and earlier start",
     "mainText": "From Times of Malta: L-Istrina returns today with new venue and earlier start. Annual 12-hour charity telethon will begin at 11am",
     "redirectionUrl": "https://timesofmalta.com/article/istrina-charity-tv-telethon-returns-2026-31-edition.1139074"
+  },
+  {
+    "uid": "urn:uuid:02cb2275-ba73-5581-8f34-e10374e6511d",
+    "updateDate": "2026-12-26T07:08:00.0Z",
+    "titleText": "What happened to the burning Russian tanker that kept Malta on edge",
+    "mainText": "From Times of Malta: What happened to the burning Russian tanker that kept Malta on edge. How the Arctic Metagaz spent weeks drifting across the Mediterranean, sparking fears of disaster",
+    "redirectionUrl": "https://timesofmalta.com/article/happened-burning-russian-tanker-kept-malta-edge.1139075"
   },
   {
     "uid": "urn:uuid:94ed09a0-a523-5d10-8105-ea87b7c2229d",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-25/local-news/Record-660-people-gather-at-the-Archbishop-s-Curia-for-Caritas-Malta-Christmas-meal-6736295760"
   },
   {
-    "uid": "urn:uuid:30091d17-2562-5c46-9a9d-6e248625dd1b",
+    "uid": "urn:uuid:1c69ff9b-61b0-5e71-8218-1602f6c22317",
     "updateDate": "2026-12-25T17:21:00.0Z",
     "titleText": "Record number attend Caritas Christmas lunch",
     "mainText": "From Times of Malta: Record number attend Caritas Christmas lunch. The 12th annual event brought together people of all ages",
-    "redirectionUrl": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069"
-  },
-  {
-    "uid": "urn:uuid:83d7c894-2929-52e4-b202-1870fda1f467",
-    "updateDate": "2026-12-25T08:00:00.0Z",
-    "titleText": "President urges solidarity and open-mindedness in Christmas message",
-    "mainText": "From MaltaToday: President urges solidarity and open-mindedness in Christmas message. President Myriam Spiteri Debono has urged the public to embrace solidarity, listen to people with different opinions and remember those facing hardship during the Christmas season.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146510/president_urges_solidarity_and_openmindedness_in_christmas_message"
+    "redirectionUrl": "https://timesofmalta.com/article/record-660-people-attend-caritas-christmas-lunch.1139069"
   }
 ]
