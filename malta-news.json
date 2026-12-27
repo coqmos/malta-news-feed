@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:d4306185-655e-5d80-a7b2-f5816816aa91",
-    "updateDate": "2026-12-27T05:30:00.0Z",
-    "titleText": "Neil Agius and almost 300 swimmers raise €26,025 for L-Istrina",
-    "mainText": "From Times of Malta: Neil Agius and almost 300 swimmers raise €26,025 for L-Istrina. Together, the swimmers covered more than 435 kilometres at Neptunes Pool in Balluta, equivalent to swimming the length of Malta more than 15 times",
-    "redirectionUrl": "https://timesofmalta.com/article/neil-agius-300-swimmers-raise-26025-listrina.1139091"
+    "uid": "urn:uuid:c5a0ba12-7365-5353-b903-59f49b24db36",
+    "updateDate": "2026-12-27T06:49:00.0Z",
+    "titleText": "‘I still have three children’ - mother copes with double tragedy, five months on",
+    "mainText": "From Times of Malta: ‘I still have three children’ - mother copes with double tragedy, five months on. Pamela is still seeking answers after losing her husband and son when they were struck by a boat off Ġnejna",
+    "redirectionUrl": "https://timesofmalta.com/article/i-still-three-children.1139086"
   },
   {
-    "uid": "urn:uuid:8cfac097-da97-5321-b05e-e517f3912ea4",
-    "updateDate": "2026-12-27T05:26:00.0Z",
-    "titleText": "Global tycoons feature on Malta’s new citizens list",
-    "mainText": "From Times of Malta: Global tycoons feature on Malta’s new citizens list. Names associated with billion-dollar fortunes, international banking and gaming businesses feature on the latest citizenship list",
-    "redirectionUrl": "https://timesofmalta.com/article/global-tycoons-feature-malta-new-citizens-list.1139085"
+    "uid": "urn:uuid:0abc1135-d45f-5cae-8702-175c9b04cbb7",
+    "updateDate": "2026-12-27T06:43:00.0Z",
+    "titleText": "They said it in The Sunday Times of Malta",
+    "mainText": "From Times of Malta: They said it in The Sunday Times of Malta. Anthony Manduca lists some of the memorable comments made in The Sunday Times of Malta in 2026",
+    "redirectionUrl": "https://timesofmalta.com/article/said-sunday-times-malta.1138874"
+  },
+  {
+    "uid": "urn:uuid:1b4b7731-f943-5704-b451-30952d7aaec6",
+    "updateDate": "2026-12-27T06:30:00.0Z",
+    "titleText": "2026: The verdicts, the explosions and the election that shaped the year",
+    "mainText": "From The Malta Independent: 2026: The verdicts, the explosions and the election that shaped the year. Two of Malta's most closely followed murder trials ended in acquittals in 2026, the Labour Party secured a fourth consecutive term in government, and a series of explosions renewed concerns over public safety, in what proved to be another eventful year for the country.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-27/local-news/2026-The-verdicts-the-explosions-and-the-election-that-shaped-the-year-6736295764"
+  },
+  {
+    "uid": "urn:uuid:4365b3aa-4a3a-5d2a-b5ee-f9037729eff7",
+    "updateDate": "2026-12-27T05:58:00.0Z",
+    "titleText": "Pharmacies open today 9am to 12pm & 4 to 7pm",
+    "mainText": "From The Malta Independent: Pharmacies open today 9am to 12pm & 4 to 7pm. Valletta Empire Pharmacy, 77, Triq it-Teatru l-Antik; Ħamrun Remedies Pharmacy, 211, Triq il-Kbira San Ġużepp; Żebbuġ Plaza Pharmacy, 86, Triq il-Kbira; Birkirkara Brown's Quad Pharmacy, The Quad Q2, Unit 3, Level 00, Mrieħel Bypass Central Business District; Swatar Williams Pharmacy, Shop A, Triq…",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-27/local-news/Pharmacies-open-today-9am-to-12pm-4-to-7pm-6736295775"
   },
   {
     "uid": "urn:uuid:d96c6085-1ab0-50af-8191-e3be8147c15b",
@@ -19,19 +33,5 @@
     "titleText": "Johann Vella returns to running for Boxing Day charity event",
     "mainText": "From MaltaToday: Johann Vella returns to running for Boxing Day charity event. Special Intervention Unit Police officer Johann Vella has joined fellow officers on Boxing Day for the annual POLRUN in aid of L-Istrina “A powerful display of support, resilience and courage, values that truly define the Malta Police Force,” the force said in a Facebook post.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146539/johann_vella_returns_to_running_for_boxing_day_charity_event"
-  },
-  {
-    "uid": "urn:uuid:92698866-aef5-5118-98b5-3b9ce718e364",
-    "updateDate": "2026-12-26T10:10:00.0Z",
-    "titleText": "Updated: L-Istrina annual charity marathon collecting funds for people in need",
-    "mainText": "From The Malta Independent: Updated: L-Istrina annual charity marathon collecting funds for people in need. The annual Boxing Day charity telethon L-Istrinais raising funds in aid of the Malta Community Chest Fund.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-26/local-news/L-Istrina-returns-with-new-venue-and-earlier-start-for-12-hour-charity-marathon-6736295771"
-  },
-  {
-    "uid": "urn:uuid:0da43211-0e15-50ac-a8a1-8d69c45f4a4f",
-    "updateDate": "2026-12-26T10:05:00.0Z",
-    "titleText": "More than 200 swimmers join Neil Agius’ Boxing Day challenge",
-    "mainText": "From MaltaToday: More than 200 swimmers join Neil Agius’ Boxing Day challenge. More than 200 swimmers have signed up to join Maltese ultra-endurance swimmer Neil Agius in his Boxing Day swimming challenge at Neptunes in Balluta. Over €7,000 has already been collected in aid of the Malta Community Chest Fund Foundation.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146517/more_than_200_swimmers_join_neil_agius_boxing_day_challenge"
   }
 ]
