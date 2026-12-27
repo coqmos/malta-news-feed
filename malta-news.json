@@ -1,10 +1,17 @@
 [
   {
-    "uid": "urn:uuid:e1173b0d-7058-5fb6-a705-4431216fc3d4",
+    "uid": "urn:uuid:d96c6085-1ab0-50af-8191-e3be8147c15b",
+    "updateDate": "2026-12-26T16:49:00.0Z",
+    "titleText": "Johann Vella returns to running for Boxing Day charity event",
+    "mainText": "From MaltaToday: Johann Vella returns to running for Boxing Day charity event. Special Intervention Unit Police officer Johann Vella has joined fellow officers on Boxing Day for the annual POLRUN in aid of L-Istrina “A powerful display of support, resilience and courage, values that truly define the Malta Police Force,” the force said in a Facebook post.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146539/johann_vella_returns_to_running_for_boxing_day_charity_event"
+  },
+  {
+    "uid": "urn:uuid:e26ac57d-b433-583a-9b8f-248961a0ef78",
     "updateDate": "2026-12-26T13:41:00.0Z",
-    "titleText": "L-Istrina reaches €2 million in donations",
-    "mainText": "From MaltaToday: L-Istrina reaches €2 million in donations. The annual Boxing Day charity telethon L-Istrina has reached €2 million in donations by 5pm, raising funds for the Malta Community Chest Fund (MCCF). Donations reached €2 million at 5pm, with a further €300,200 collected in the following half hour.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146537/listrina_annual_charity_telethon_underway_1"
+    "titleText": "L-Istrina raises over €6.2 million for charity",
+    "mainText": "From Times of Malta: L-Istrina raises over €6.2 million for charity. Annual Boxing Day charity telethon tops 2025 haul",
+    "redirectionUrl": "https://timesofmalta.com/article/istrina-charity-tv-telethon-returns-2026-31-edition.1139074"
   },
   {
     "uid": "urn:uuid:cc8b006c-8a45-5c76-a6ca-4cd85619457d",
@@ -12,13 +19,6 @@
     "titleText": "Johann Vella joins police run for L-Istrina, months after being shot on duty",
     "mainText": "From Times of Malta: Johann Vella joins police run for L-Istrina, months after being shot on duty. Blinded police officer Johann Vella completes Boxing Day 5km POLRUN for l-Istrina",
     "redirectionUrl": "https://timesofmalta.com/article/johann-vella-blinded-officer-police-run-istrina.1139083"
-  },
-  {
-    "uid": "urn:uuid:1414f0ba-219d-5214-a7b3-d45d06ff36ab",
-    "updateDate": "2026-12-26T11:40:00.0Z",
-    "titleText": "From a pint among friends to a 65km trek across the Sahara",
-    "mainText": "From Times of Malta: From a pint among friends to a 65km trek across the Sahara. The trio completed a 65km trek in aid of the Children in Need Foundation",
-    "redirectionUrl": "https://timesofmalta.com/article/pint-among-friends-65km-trek-across-sahara.1139082"
   },
   {
     "uid": "urn:uuid:92698866-aef5-5118-98b5-3b9ce718e364",
