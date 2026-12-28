@@ -1,10 +1,24 @@
 [
   {
+    "uid": "urn:uuid:75d767ec-bc8c-5a2b-b90a-6ec1cd00a48a",
+    "updateDate": "2026-12-28T14:45:00.0Z",
+    "titleText": "Man accused of threatening to crash car into truck with children inside",
+    "mainText": "From Times of Malta: Man accused of threatening to crash car into truck with children inside. They were on holiday in Sicily",
+    "redirectionUrl": "https://timesofmalta.com/article/man-accused-threatening-crash-car-truck-children-inside.1139158"
+  },
+  {
     "uid": "urn:uuid:0bc7b0c0-d54d-5fb3-acbe-a4c6ce92a892",
     "updateDate": "2026-12-28T12:39:00.0Z",
     "titleText": "Long queues build up as Gozo Channel online ticketing system down",
     "mainText": "From The Malta Independent: Long queues build up as Gozo Channel online ticketing system down. Motorists travelling to and from Gozo are facing lengthy delays after the Gozo Channel's online ticketing system went down, leaving cars piling up in long queues at either end of the channel.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Long-queues-build-up-as-Gozo-Channel-online-ticketing-system-down-6736295800"
+  },
+  {
+    "uid": "urn:uuid:a36c7507-8e9b-5670-a58a-c4a08268ff20",
+    "updateDate": "2026-12-28T12:35:00.0Z",
+    "titleText": "Business activity remains strong but below historic average – Central Bank",
+    "mainText": "From The Malta Independent: Business activity remains strong but below historic average – Central Bank. The latest indicators suggest that economic activity continued to moderate in recent months, the Central Bank of Malta said Monday. However, most indicators continue to signal annual growth of over 4%.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Business-activity-remains-strong-but-below-historic-average-Central-Bank-6736295799"
   },
   {
     "uid": "urn:uuid:77c83e8a-cc4a-5ca8-a5f4-5868953c3317",
@@ -14,24 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/aps-halts-overseas-app-access-bill-payments-amid-cyberattack-threats.1139150"
   },
   {
-    "uid": "urn:uuid:9effd2c9-542d-5f0e-8f3d-f3b58b352009",
-    "updateDate": "2026-12-28T12:35:00.0Z",
-    "titleText": "APS overseas customers report service interruption",
-    "mainText": "From Times of Malta: APS overseas customers report service interruption. Customers report being told by the bank that the interruption was a 'precautionary measure' to protect against cyberattacks",
-    "redirectionUrl": "https://timesofmalta.com/article/aps-customers-outside-malta-report-service-interruption.1139150"
-  },
-  {
-    "uid": "urn:uuid:a36c7507-8e9b-5670-a58a-c4a08268ff20",
-    "updateDate": "2026-12-28T10:35:00.0Z",
-    "titleText": "Business activity remains strong but below historic average – Central Bank",
-    "mainText": "From The Malta Independent: Business activity remains strong but below historic average – Central Bank. The latest indicators suggest that economic activity continued to moderate in recent months, the Central Bank of Malta said Monday. However, most indicators continue to signal annual growth of over 4%.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Business-activity-remains-strong-but-below-historic-average-Central-Bank-6736295799"
-  },
-  {
-    "uid": "urn:uuid:6e1f07d8-8775-53bd-8c59-4a014d6bf012",
+    "uid": "urn:uuid:24e5d239-3203-51fd-8f20-576f70e17f34",
     "updateDate": "2026-12-28T09:19:00.0Z",
-    "titleText": "BOV suspends online, mobile banking again following suspicious activity",
-    "mainText": "From MaltaToday: BOV suspends online, mobile banking again following suspicious activity. Bank of Valletta has temporarily suspended its internet and mobile banking services after detecting suspicious activity potentially linked to a cybersecurity incident late on Sunday night.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146547/bov_suspends_online_mobile_banking_again_following_suspicious_activity"
+    "titleText": "BOV says customer information compromised in cyber attack",
+    "mainText": "From MaltaToday: BOV says customer information compromised in cyber attack. Some of Bank of Valletta’s customer information has been compromised, the Bank has announced. The announcement comes as BOV, APS, and other financial institutions temporarily suspended some of their digital services amid global cyber attacks.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146547/bov_suspends_online_mobile_banking_again_following_suspicious_activity1"
   }
 ]
