@@ -1,37 +1,37 @@
 [
   {
-    "uid": "urn:uuid:75d767ec-bc8c-5a2b-b90a-6ec1cd00a48a",
-    "updateDate": "2026-12-28T14:45:00.0Z",
-    "titleText": "Man accused of threatening to crash car into truck with children inside",
-    "mainText": "From Times of Malta: Man accused of threatening to crash car into truck with children inside. They were on holiday in Sicily",
-    "redirectionUrl": "https://timesofmalta.com/article/man-accused-threatening-crash-car-truck-children-inside.1139158"
+    "uid": "urn:uuid:9b018743-1044-508a-aea5-2d7959542d0a",
+    "updateDate": "2026-12-28T16:10:00.0Z",
+    "titleText": "Guest accused of injuring four police officers at host's home",
+    "mainText": "From Times of Malta: Guest accused of injuring four police officers at host's home. Court denies bail despite defence arguments that man has strong ties to Malta",
+    "redirectionUrl": "https://timesofmalta.com/article/guest-accused-injuring-four-police-officers-host-home.1139161"
   },
   {
-    "uid": "urn:uuid:0bc7b0c0-d54d-5fb3-acbe-a4c6ce92a892",
-    "updateDate": "2026-12-28T12:39:00.0Z",
-    "titleText": "Long queues build up as Gozo Channel online ticketing system down",
-    "mainText": "From The Malta Independent: Long queues build up as Gozo Channel online ticketing system down. Motorists travelling to and from Gozo are facing lengthy delays after the Gozo Channel's online ticketing system went down, leaving cars piling up in long queues at either end of the channel.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Long-queues-build-up-as-Gozo-Channel-online-ticketing-system-down-6736295800"
+    "uid": "urn:uuid:d5ed945e-a0e2-5744-a269-f0b8a6e08e68",
+    "updateDate": "2026-12-28T15:29:00.0Z",
+    "titleText": "BOV announces data breach after suspending services over cyberattack fears",
+    "mainText": "From Times of Malta: BOV announces data breach after suspending services over cyberattack fears. No evidence of unauthorised transactions, bank says",
+    "redirectionUrl": "https://timesofmalta.com/article/bov-announces-data-breach-suspending-services-cyberattack-fears.1139159"
   },
   {
-    "uid": "urn:uuid:a36c7507-8e9b-5670-a58a-c4a08268ff20",
-    "updateDate": "2026-12-28T12:35:00.0Z",
-    "titleText": "Business activity remains strong but below historic average – Central Bank",
-    "mainText": "From The Malta Independent: Business activity remains strong but below historic average – Central Bank. The latest indicators suggest that economic activity continued to moderate in recent months, the Central Bank of Malta said Monday. However, most indicators continue to signal annual growth of over 4%.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Business-activity-remains-strong-but-below-historic-average-Central-Bank-6736295799"
+    "uid": "urn:uuid:3937e910-8bba-5027-be7a-dc0c50a4e5f2",
+    "updateDate": "2026-12-28T14:25:00.0Z",
+    "titleText": "Government investing €84 million in more than 700 new social housing apartments",
+    "mainText": "From The Malta Independent: Government investing €84 million in more than 700 new social housing apartments. More than 700 social housing apartments are being developed through an investment of over €84 million, with construction progressing in seven localities during 2026 as the government seeks to expand housing provision for vulnerable families.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Government-investing-84-million-in-more-than-700-new-social-housing-apartments-6736295803"
   },
   {
-    "uid": "urn:uuid:77c83e8a-cc4a-5ca8-a5f4-5868953c3317",
-    "updateDate": "2026-12-28T12:35:00.0Z",
-    "titleText": "APS halts overseas app access, bill payments amid cyberattack threats",
-    "mainText": "From Times of Malta: APS halts overseas app access, bill payments amid cyberattack threats. Customers report being told by the bank that the interruption was a 'precautionary measure' to protect against cyberattacks",
-    "redirectionUrl": "https://timesofmalta.com/article/aps-halts-overseas-app-access-bill-payments-amid-cyberattack-threats.1139150"
+    "uid": "urn:uuid:a158170f-0aa2-5ec3-8324-1ad3308a1e1d",
+    "updateDate": "2026-12-28T13:54:00.0Z",
+    "titleText": "APS Bank temporarily restricts overseas myAPS access and suspends bill payments",
+    "mainText": "From The Malta Independent: APS Bank temporarily restricts overseas myAPS access and suspends bill payments. Amid heightened cyber threats targeting financial institutions, APS Bank said Monday has introduced temporary security precautions on its myAPS platform while stating that customer funds and data remain safe.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/APS-Bank-temporarily-restricts-overseas-myAPS-access-and-suspends-bill-payments-6736295802"
   },
   {
-    "uid": "urn:uuid:24e5d239-3203-51fd-8f20-576f70e17f34",
+    "uid": "urn:uuid:6e1f07d8-8775-53bd-8c59-4a014d6bf012",
     "updateDate": "2026-12-28T09:19:00.0Z",
     "titleText": "BOV says customer information compromised in cyber attack",
     "mainText": "From MaltaToday: BOV says customer information compromised in cyber attack. Some of Bank of Valletta’s customer information has been compromised, the Bank has announced. The announcement comes as BOV, APS, and other financial institutions temporarily suspended some of their digital services amid global cyber attacks.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146547/bov_suspends_online_mobile_banking_again_following_suspicious_activity1"
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146547/bov_suspends_online_mobile_banking_again_following_suspicious_activity"
   }
 ]
