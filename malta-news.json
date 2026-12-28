@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:ce42c27c-b23d-5b66-8597-a304a06adfb5",
+    "updateDate": "2026-12-28T19:24:00.0Z",
+    "titleText": "MFSA calls on financial institutions to be proactive on cybersecurity threats",
+    "mainText": "From The Malta Independent: MFSA calls on financial institutions to be proactive on cybersecurity threats. The Malta Financial Services Authority has said that it is closely monitoring the evolving cybersecurity landscape affecting the financial sector globally, as several local financial institutions have been forced to reduce services due to cyber attacks.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/MFSA-calls-on-financial-institutions-to-be-proactive-on-cybersecurity-threats-6736295804"
+  },
+  {
     "uid": "urn:uuid:441d2c30-0a5c-5dd7-9c57-428c5e26fcbc",
     "updateDate": "2026-12-28T18:25:00.0Z",
     "titleText": "Authorities on ' heightened alert' over cybersecurity threats: MFSA",
@@ -26,12 +33,5 @@
     "titleText": "Government investing €84 million in more than 700 new social housing apartments",
     "mainText": "From The Malta Independent: Government investing €84 million in more than 700 new social housing apartments. More than 700 social housing apartments are being developed through an investment of over €84 million, with construction progressing in seven localities during 2026 as the government seeks to expand housing provision for vulnerable families.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Government-investing-84-million-in-more-than-700-new-social-housing-apartments-6736295803"
-  },
-  {
-    "uid": "urn:uuid:48234d0e-e694-5741-9e1c-4f10b7ad8d95",
-    "updateDate": "2026-12-28T13:28:00.0Z",
-    "titleText": "APS restricts access to online banking from abroad as a precaution to cyber threats",
-    "mainText": "From MaltaToday: APS restricts access to online banking from abroad as a precaution to cyber threats. APS Bank has temporarily restricted access to its online banking platform, myAPS, from outside Malta as a precaution against the increased cyber threats targeting banks.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146555/aps_restricts_access_to_online_banking_from_abroad_as_a_precaution_to_cyber_threats"
   }
 ]
