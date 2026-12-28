@@ -1,24 +1,17 @@
 [
   {
+    "uid": "urn:uuid:0bb1ced3-1016-511f-ab37-227f7455d4bf",
+    "updateDate": "2026-12-28T12:04:00.0Z",
+    "titleText": "Panto dame swaps high heels for a protective boot after breaking a toe backstage",
+    "mainText": "From Times of Malta: Panto dame swaps high heels for a protective boot after breaking a toe backstage. Rodney Gauci made it through two performances on high heels despite his injury",
+    "redirectionUrl": "https://timesofmalta.com/article/panto-dame-swaps-high-heels-protective-boot-breaking-toe.1139146"
+  },
+  {
     "uid": "urn:uuid:f6c2a888-45db-593a-aa17-ecbaa6c48f6a",
     "updateDate": "2026-12-28T10:35:00.0Z",
     "titleText": "Business activity strong, but below historic average - Central Bank",
     "mainText": "From Times of Malta: Business activity strong, but below historic average - Central Bank. Most indicators continue to signal annual growth of over 4%",
     "redirectionUrl": "https://timesofmalta.com/article/business-activity-strong-historic-average-central-bank.1139140"
-  },
-  {
-    "uid": "urn:uuid:d0440907-9303-5d08-bb62-b120dadb56db",
-    "updateDate": "2026-12-28T10:09:00.0Z",
-    "titleText": "Drone show, entertainment and fireworks to usher in New Year in Cottonera",
-    "mainText": "From Times of Malta: Drone show, entertainment and fireworks to usher in New Year in Cottonera. Free New Year's Eve concert will feature local artists, live music and entertainment until 2am",
-    "redirectionUrl": "https://timesofmalta.com/article/drone-show-entertainment-fireworks-usher-new-year-cottonera.1139139"
-  },
-  {
-    "uid": "urn:uuid:cde6f8bd-9826-54a2-9f5d-551f22c96e10",
-    "updateDate": "2026-12-28T09:48:00.0Z",
-    "titleText": "David Bonello and Joseph Grech to run for president of PN general council",
-    "mainText": "From Times of Malta: David Bonello and Joseph Grech to run for president of PN general council. The election for new party roles will be held next month",
-    "redirectionUrl": "https://timesofmalta.com/article/david-bonello-joseph-grech-run-president-pn-general-council.1139127"
   },
   {
     "uid": "urn:uuid:60fe436c-3b7b-5e62-ac03-2987c9207d14",
@@ -33,5 +26,12 @@
     "titleText": "'I believe these documents can help': Dione Borg called to testify in Raymond Caruana inquiry",
     "mainText": "From The Malta Independent: 'I believe these documents can help': Dione Borg called to testify in Raymond Caruana inquiry. Four decades after Raymond Caruana was shot dead in a Nationalist Party club, Dione Borg this morning walked into a courthouse lulled by the Christmas holidays to give evidence in the inquiry into the killing.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/I-believe-these-documents-can-help-Dione-Borg-called-to-testify-in-Raymond-Caruana-inquiry-6736295797"
+  },
+  {
+    "uid": "urn:uuid:6e1f07d8-8775-53bd-8c59-4a014d6bf012",
+    "updateDate": "2026-12-28T09:19:00.0Z",
+    "titleText": "BOV suspends online, mobile banking again following suspicious activity",
+    "mainText": "From MaltaToday: BOV suspends online, mobile banking again following suspicious activity. Bank of Valletta has temporarily suspended its internet and mobile banking services after detecting suspicious activity potentially linked to a cybersecurity incident late on Sunday night.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146547/bov_suspends_online_mobile_banking_again_following_suspicious_activity"
   }
 ]
