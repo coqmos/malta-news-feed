@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:0bc7b0c0-d54d-5fb3-acbe-a4c6ce92a892",
+    "updateDate": "2026-12-28T12:39:00.0Z",
+    "titleText": "Long queues build up as Gozo Channel online ticketing system down",
+    "mainText": "From The Malta Independent: Long queues build up as Gozo Channel online ticketing system down. Motorists travelling to and from Gozo are facing lengthy delays after the Gozo Channel's online ticketing system went down, leaving cars piling up in long queues at either end of the channel.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Long-queues-build-up-as-Gozo-Channel-online-ticketing-system-down-6736295800"
+  },
+  {
+    "uid": "urn:uuid:9effd2c9-542d-5f0e-8f3d-f3b58b352009",
+    "updateDate": "2026-12-28T12:35:00.0Z",
+    "titleText": "APS overseas customers report service interruption",
+    "mainText": "From Times of Malta: APS overseas customers report service interruption. Customers report being told by the bank that the interruption was a 'precautionary measure' to protect against cyberattacks",
+    "redirectionUrl": "https://timesofmalta.com/article/aps-customers-outside-malta-report-service-interruption.1139150"
+  },
+  {
     "uid": "urn:uuid:0bb1ced3-1016-511f-ab37-227f7455d4bf",
     "updateDate": "2026-12-28T12:04:00.0Z",
     "titleText": "Panto dame swaps high heels for a protective boot after breaking a toe backstage",
@@ -7,25 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/panto-dame-swaps-high-heels-protective-boot-breaking-toe.1139146"
   },
   {
-    "uid": "urn:uuid:f6c2a888-45db-593a-aa17-ecbaa6c48f6a",
+    "uid": "urn:uuid:a36c7507-8e9b-5670-a58a-c4a08268ff20",
     "updateDate": "2026-12-28T10:35:00.0Z",
-    "titleText": "Business activity strong, but below historic average - Central Bank",
-    "mainText": "From Times of Malta: Business activity strong, but below historic average - Central Bank. Most indicators continue to signal annual growth of over 4%",
-    "redirectionUrl": "https://timesofmalta.com/article/business-activity-strong-historic-average-central-bank.1139140"
-  },
-  {
-    "uid": "urn:uuid:60fe436c-3b7b-5e62-ac03-2987c9207d14",
-    "updateDate": "2026-12-28T09:47:00.0Z",
-    "titleText": "KM Malta Airlines to launch direct flights between Malta and Nice in summer 2027",
-    "mainText": "From The Malta Independent: KM Malta Airlines to launch direct flights between Malta and Nice in summer 2027. KM Malta Airlines will introduce direct flights between Malta and Nice, France, from 31 May 2027, expanding its French network with a twice-weekly service to the French Riviera.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/KM-Malta-Airlines-to-launch-direct-flights-between-Malta-and-Nice-in-summer-2027-6736295796"
-  },
-  {
-    "uid": "urn:uuid:f24fcd26-3419-542c-a171-fc2b679f28f1",
-    "updateDate": "2026-12-28T09:47:00.0Z",
-    "titleText": "'I believe these documents can help': Dione Borg called to testify in Raymond Caruana inquiry",
-    "mainText": "From The Malta Independent: 'I believe these documents can help': Dione Borg called to testify in Raymond Caruana inquiry. Four decades after Raymond Caruana was shot dead in a Nationalist Party club, Dione Borg this morning walked into a courthouse lulled by the Christmas holidays to give evidence in the inquiry into the killing.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/I-believe-these-documents-can-help-Dione-Borg-called-to-testify-in-Raymond-Caruana-inquiry-6736295797"
+    "titleText": "Business activity remains strong but below historic average – Central Bank",
+    "mainText": "From The Malta Independent: Business activity remains strong but below historic average – Central Bank. The latest indicators suggest that economic activity continued to moderate in recent months, the Central Bank of Malta said Monday. However, most indicators continue to signal annual growth of over 4%.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Business-activity-remains-strong-but-below-historic-average-Central-Bank-6736295799"
   },
   {
     "uid": "urn:uuid:6e1f07d8-8775-53bd-8c59-4a014d6bf012",
