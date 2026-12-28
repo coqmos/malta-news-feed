@@ -14,6 +14,13 @@
     "redirectionUrl": "https://timesofmalta.com/article/bov-announces-data-breach-suspending-services-cyberattack-fears.1139159"
   },
   {
+    "uid": "urn:uuid:99d8ee26-faaf-5ad3-ad7d-cdb6d193f115",
+    "updateDate": "2026-12-28T14:26:00.0Z",
+    "titleText": "Authorities on alert as financial institutions push back against cyber attacks",
+    "mainText": "From MaltaToday: Authorities on alert as financial institutions push back against cyber attacks. Government is in contact with a number of local financial institutions and their service providers to address disruptions in their digital services.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146556/authorities_on_alert_as_financial_institutions_push_back_against_cyber_attacks"
+  },
+  {
     "uid": "urn:uuid:3937e910-8bba-5027-be7a-dc0c50a4e5f2",
     "updateDate": "2026-12-28T14:25:00.0Z",
     "titleText": "Government investing €84 million in more than 700 new social housing apartments",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Government-investing-84-million-in-more-than-700-new-social-housing-apartments-6736295803"
   },
   {
-    "uid": "urn:uuid:a158170f-0aa2-5ec3-8324-1ad3308a1e1d",
-    "updateDate": "2026-12-28T13:54:00.0Z",
-    "titleText": "APS Bank temporarily restricts overseas myAPS access and suspends bill payments",
-    "mainText": "From The Malta Independent: APS Bank temporarily restricts overseas myAPS access and suspends bill payments. Amid heightened cyber threats targeting financial institutions, APS Bank said Monday has introduced temporary security precautions on its myAPS platform while stating that customer funds and data remain safe.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/APS-Bank-temporarily-restricts-overseas-myAPS-access-and-suspends-bill-payments-6736295802"
-  },
-  {
-    "uid": "urn:uuid:6e1f07d8-8775-53bd-8c59-4a014d6bf012",
-    "updateDate": "2026-12-28T09:19:00.0Z",
-    "titleText": "BOV says customer information compromised in cyber attack",
-    "mainText": "From MaltaToday: BOV says customer information compromised in cyber attack. Some of Bank of Valletta’s customer information has been compromised, the Bank has announced. The announcement comes as BOV, APS, and other financial institutions temporarily suspended some of their digital services amid global cyber attacks.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146547/bov_suspends_online_mobile_banking_again_following_suspicious_activity"
+    "uid": "urn:uuid:48234d0e-e694-5741-9e1c-4f10b7ad8d95",
+    "updateDate": "2026-12-28T13:28:00.0Z",
+    "titleText": "APS restricts access to online banking from abroad as a precaution to cyber threats",
+    "mainText": "From MaltaToday: APS restricts access to online banking from abroad as a precaution to cyber threats. APS Bank has temporarily restricted access to its online banking platform, myAPS, from outside Malta as a precaution against the increased cyber threats targeting banks.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146555/aps_restricts_access_to_online_banking_from_abroad_as_a_precaution_to_cyber_threats"
   }
 ]
