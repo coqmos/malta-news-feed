@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:f6c2a888-45db-593a-aa17-ecbaa6c48f6a",
+    "updateDate": "2026-12-28T10:35:00.0Z",
+    "titleText": "Business activity strong, but below historic average - Central Bank",
+    "mainText": "From Times of Malta: Business activity strong, but below historic average - Central Bank. Most indicators continue to signal annual growth of over 4%",
+    "redirectionUrl": "https://timesofmalta.com/article/business-activity-strong-historic-average-central-bank.1139140"
+  },
+  {
     "uid": "urn:uuid:d0440907-9303-5d08-bb62-b120dadb56db",
     "updateDate": "2026-12-28T10:09:00.0Z",
     "titleText": "Drone show, entertainment and fireworks to usher in New Year in Cottonera",
@@ -26,12 +33,5 @@
     "titleText": "'I believe these documents can help': Dione Borg called to testify in Raymond Caruana inquiry",
     "mainText": "From The Malta Independent: 'I believe these documents can help': Dione Borg called to testify in Raymond Caruana inquiry. Four decades after Raymond Caruana was shot dead in a Nationalist Party club, Dione Borg this morning walked into a courthouse lulled by the Christmas holidays to give evidence in the inquiry into the killing.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/I-believe-these-documents-can-help-Dione-Borg-called-to-testify-in-Raymond-Caruana-inquiry-6736295797"
-  },
-  {
-    "uid": "urn:uuid:43c7f0cb-8328-5d9d-ab44-37fc5256c20f",
-    "updateDate": "2026-12-28T09:27:00.0Z",
-    "titleText": "KM Malta Airlines adds another French destination for summer 2027",
-    "mainText": "From Times of Malta: KM Malta Airlines adds another French destination for summer 2027. The national carrier adds Nice to Paris, Lyon and Bordeaux in its summer schedule",
-    "redirectionUrl": "https://timesofmalta.com/article/km-malta-airlines-adds-another-french-destination-summer-2027.1139137"
   }
 ]
