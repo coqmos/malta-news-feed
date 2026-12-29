@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:03829878-31f1-5190-bfa4-fa654c147974",
+    "updateDate": "2026-12-29T12:57:00.0Z",
+    "titleText": "More residents organising to defend their communities, Il-Kollettiv says",
+    "mainText": "From Times of Malta: More residents organising to defend their communities, Il-Kollettiv says. NGO highlights growing solidarity between resident groups campaigning against overdevelopment",
+    "redirectionUrl": "https://timesofmalta.com/article/residents-organising-defend-communities-ilkollettiv-says.1139199"
+  },
+  {
     "uid": "urn:uuid:efde7dc5-7dea-502b-a09c-a456c0845334",
     "updateDate": "2026-12-29T12:18:00.0Z",
     "titleText": "Two new magistrates appointed",
@@ -7,11 +14,18 @@
     "redirectionUrl": "https://timesofmalta.com/article/two-new-magistrates-appointed.1139197"
   },
   {
-    "uid": "urn:uuid:b0efd634-8139-5741-9270-ec96f2b47204",
-    "updateDate": "2026-12-29T11:53:00.0Z",
-    "titleText": "Tender dispute puts summer target for Gozo power cables in doubt",
-    "mainText": "From Times of Malta: Tender dispute puts summer target for Gozo power cables in doubt. Enemalta offers to reconsider bids for undersea cable contract, one day after objection filed",
-    "redirectionUrl": "https://timesofmalta.com/article/enemalta-gozo-power-cables-chinese-bid-appeal.1139189"
+    "uid": "urn:uuid:be8668aa-8066-5991-ae9d-298aa466b727",
+    "updateDate": "2026-12-29T12:08:00.0Z",
+    "titleText": "Claire Caruana and Nadia Attard Friggieri selected as new magistrates",
+    "mainText": "From The Malta Independent: Claire Caruana and Nadia Attard Friggieri selected as new magistrates. Two new magistrates have been selected by the President of the Republic after recommendations filed by the Judicial Appointments Committee.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/Claire-Caruana-and-Nadia-Attard-Friggieri-selected-as-new-magistrates-6736295817"
+  },
+  {
+    "uid": "urn:uuid:24f81269-64d5-5483-8bad-3b0a63102def",
+    "updateDate": "2026-12-29T10:55:00.0Z",
+    "titleText": "Government reassures pensioners as €92.5 million in payments set to reach beneficiaries this week",
+    "mainText": "From The Malta Independent: Government reassures pensioners as €92.5 million in payments set to reach beneficiaries this week. The Department of Social Security has reassured its pensioners and beneficiaries in a statement on Tuesday that there are no issues regarding the deposit of pension and benefit payments into their bank accounts.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/Government-reassures-pensioners-as-92-5-million-in-payments-set-to-reach-beneficiaries-this-week-6736295815"
   },
   {
     "uid": "urn:uuid:367ac432-1f25-5f1c-9604-c28bb52c01cf",
@@ -19,19 +33,5 @@
     "titleText": "New permanent secretaries appointed following Cabinet changes",
     "mainText": "From MaltaToday: New permanent secretaries appointed following Cabinet changes. The Office of the Principal Permanent Secretary has announced changes to permanent secretary roles at the ministries of tourism and sustainable mobility.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146570/new_permanent_secretaries_appointed_following_cabinet_changes_"
-  },
-  {
-    "uid": "urn:uuid:690e4df9-08bf-5c7a-a5eb-74a6e194aaef",
-    "updateDate": "2026-12-29T09:35:00.0Z",
-    "titleText": "Central Bank steps in to safeguard salaries and pensions as banks face disruptions",
-    "mainText": "From MaltaToday: Central Bank steps in to safeguard salaries and pensions as banks face disruptions. The Central Bank of Malta has stepped in to help local banks process critical payments, including salaries and pensions, following an increase in cybersecurity threats.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146566/central_bank_steps_in_to_safeguard_salaries_and_pensions_as_banks_face_disruptions"
-  },
-  {
-    "uid": "urn:uuid:644db9f9-1c31-5f63-8b2c-568f5a99b5e0",
-    "updateDate": "2026-12-29T09:26:00.0Z",
-    "titleText": "Government announces changes among Permanent Secretaries",
-    "mainText": "From The Malta Independent: Government announces changes among Permanent Secretaries. The Office of the Principal Permanent Secretary on Tuesday announced changes among Permanent Secretaries, following the Cabinet reshuffle of 22 December 2026.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/Government-announces-changes-among-Permanent-Secretaries-6736295814"
   }
 ]
