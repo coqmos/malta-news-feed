@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:86b32011-3423-5653-8405-378ec734c046",
+    "updateDate": "2026-12-29T05:12:00.0Z",
+    "titleText": "The PN’s year of hope gives way to a test of substance",
+    "mainText": "From Times of Malta: The PN’s year of hope gives way to a test of substance. When Alex Borg walked into the counting hall, he was greeted with the applause of a hero",
+    "redirectionUrl": "https://timesofmalta.com/article/pn-year-hope-gives-way-test-substance.1139167"
+  },
+  {
+    "uid": "urn:uuid:5e6e40bd-6eee-5e32-a394-f116f35a3693",
+    "updateDate": "2026-12-29T05:07:00.0Z",
+    "titleText": "Energy subsidy costs could almost triple in worst case 2027 scenario",
+    "mainText": "From Times of Malta: Energy subsidy costs could almost triple in worst case 2027 scenario. The government has set aside €400 million for energy subsidies in 2027",
+    "redirectionUrl": "https://timesofmalta.com/article/energy-subsidy-costs-triple-worst-case-2027-scenario.1139168"
+  },
+  {
     "uid": "urn:uuid:ce42c27c-b23d-5b66-8597-a304a06adfb5",
     "updateDate": "2026-12-28T19:24:00.0Z",
     "titleText": "MFSA calls on financial institutions to be proactive on cybersecurity threats",
@@ -7,25 +21,11 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/MFSA-calls-on-financial-institutions-to-be-proactive-on-cybersecurity-threats-6736295804"
   },
   {
-    "uid": "urn:uuid:441d2c30-0a5c-5dd7-9c57-428c5e26fcbc",
-    "updateDate": "2026-12-28T18:25:00.0Z",
-    "titleText": "Authorities on ' heightened alert' over cybersecurity threats: MFSA",
-    "mainText": "From Times of Malta: Authorities on ' heightened alert' over cybersecurity threats: MFSA. MFSA urges entities to prioritise customers' interests and minimise service disruptions",
-    "redirectionUrl": "https://timesofmalta.com/article/authorities-heightened-alert-cybersecurity-threats-mfsa.1139169"
-  },
-  {
-    "uid": "urn:uuid:9b018743-1044-508a-aea5-2d7959542d0a",
-    "updateDate": "2026-12-28T16:10:00.0Z",
-    "titleText": "Guest accused of injuring four police officers at host's home",
-    "mainText": "From Times of Malta: Guest accused of injuring four police officers at host's home. Court denies bail despite defence arguments that man has strong ties to Malta",
-    "redirectionUrl": "https://timesofmalta.com/article/guest-accused-injuring-four-police-officers-host-home.1139161"
-  },
-  {
-    "uid": "urn:uuid:99d8ee26-faaf-5ad3-ad7d-cdb6d193f115",
-    "updateDate": "2026-12-28T14:26:00.0Z",
-    "titleText": "Authorities on alert as financial institutions push back against cyber attacks",
-    "mainText": "From MaltaToday: Authorities on alert as financial institutions push back against cyber attacks. Government is in contact with a number of local financial institutions and their service providers to address disruptions in their digital services.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146556/authorities_on_alert_as_financial_institutions_push_back_against_cyber_attacks"
+    "uid": "urn:uuid:e0eb0614-67bf-5e9a-b1c0-2de7f008de5b",
+    "updateDate": "2026-12-28T15:16:00.0Z",
+    "titleText": "Festive demand causing queues for Gozo Channel",
+    "mainText": "From MaltaToday: Festive demand causing queues for Gozo Channel. Vehicle queues forming at Cirkewwa for the Gozo Channel were caused by high passenger demand during the festive season rather than technical issues with its ticketing system.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146557/festive_demand_causing_queues_for_gozo_channel"
   },
   {
     "uid": "urn:uuid:3937e910-8bba-5027-be7a-dc0c50a4e5f2",
