@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:5a87db6a-a85c-5220-8176-587e8721bbd3",
+    "updateDate": "2026-12-29T19:21:00.0Z",
+    "titleText": "BOV denies ransomware allegations circulating on social media",
+    "mainText": "From The Malta Independent: BOV denies ransomware allegations circulating on social media. Bank of Valletta has denied a ransomware attack as it deals with cybersecurity issues. In a statement, the bank said it is aware of recent online allegations and claims circulating on social media.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/BOV-denies-ransomware-allegations-circulating-on-social-media-6736295823"
+  },
+  {
     "uid": "urn:uuid:ecab6873-1f0d-57b4-9698-cb1eaa3e57a4",
     "updateDate": "2026-12-29T18:05:00.0Z",
     "titleText": "BOV strongly rebuts ransomware claim, says no customer accounts compromised",
@@ -19,13 +26,6 @@
     "titleText": "Government agencies, private companies announce measures to tackle banking disruptions",
     "mainText": "From MaltaToday: Government agencies, private companies announce measures to tackle banking disruptions. Government agencies and private companies have announced measures to address payment difficulties faced by customers following the temporary suspension of local banking services.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146578/government_agencies_private_companies_announce_measures_to_tackle_banking_disruptions"
-  },
-  {
-    "uid": "urn:uuid:1de2a3ab-7c0c-5d8c-9624-2d092d0eb6cf",
-    "updateDate": "2026-12-29T15:10:00.0Z",
-    "titleText": "Government expects private financial institutions to be prepared for cyber threats, Robert Abela says",
-    "mainText": "From MaltaToday: Government expects private financial institutions to be prepared for cyber threats, Robert Abela says. Government expects private financial institutions to be prepared for evolving cyber threats, an Office of the Prime Minister spokesperson told MaltaToday.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146579/government_expects_private_financial_institutions_to_be_prepared_for_cyber_threats_opm_says"
   },
   {
     "uid": "urn:uuid:de6dd856-790d-55bf-a416-7be22342e25b",
