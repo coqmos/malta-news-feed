@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:b080d95b-f2f4-5fe2-aca2-5bda1ff42dce",
-    "updateDate": "2026-12-29T17:06:00.0Z",
-    "titleText": "BOV extends open hours, prioritises salaries as cybersecurity incident continues",
-    "mainText": "From Times of Malta: BOV extends open hours, prioritises salaries as cybersecurity incident continues. The announcement comes as customers struggle to access some online banking services",
-    "redirectionUrl": "https://timesofmalta.com/article/bov-extends-open-hours-prioritises-salaries-cybersecurity-incident.1139216"
+    "uid": "urn:uuid:ecab6873-1f0d-57b4-9698-cb1eaa3e57a4",
+    "updateDate": "2026-12-29T18:05:00.0Z",
+    "titleText": "BoV strongly rebuts ransomware claim, says no customer accounts compromised",
+    "mainText": "From Times of Malta: BoV strongly rebuts ransomware claim, says no customer accounts compromised. Bank stresses importance of 'responsible communication'",
+    "redirectionUrl": "https://timesofmalta.com/article/bov-strongly-rebuts-ransomware-claim-says-no-customer-accounts.1139219"
   },
   {
-    "uid": "urn:uuid:d286a8ac-cae7-5887-898e-afb45c40eaed",
-    "updateDate": "2026-12-29T16:50:00.0Z",
-    "titleText": "Identità extends deadline for current residence permit fees amid disruptions",
-    "mainText": "From Times of Malta: Identità extends deadline for current residence permit fees amid disruptions. New fees will come into effect on January 9 following difficulties processing online payments",
-    "redirectionUrl": "https://timesofmalta.com/article/identita-extends-deadline-residence-permit-fees-amid-disruptions.1139214"
+    "uid": "urn:uuid:75a9a374-f25b-5e59-ac50-64c3b37d798a",
+    "updateDate": "2026-12-29T17:40:00.0Z",
+    "titleText": "No significant cyber incidents detected on government systems, MITA says",
+    "mainText": "From Times of Malta: No significant cyber incidents detected on government systems, MITA says. MITA warns the public to be vigilant against fraudulent messages exploiting the recent incidents",
+    "redirectionUrl": "https://timesofmalta.com/article/no-significant-cyber-incidents-detected-government-systems-mita-says.1139213"
+  },
+  {
+    "uid": "urn:uuid:1de2a3ab-7c0c-5d8c-9624-2d092d0eb6cf",
+    "updateDate": "2026-12-29T15:10:00.0Z",
+    "titleText": "Government expects private financial institutions to be prepared for cyber threats, Robert Abela says",
+    "mainText": "From MaltaToday: Government expects private financial institutions to be prepared for cyber threats, Robert Abela says. Government expects private financial institutions to be prepared for evolving cyber threats, an Office of the Prime Minister spokesperson told MaltaToday.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146579/government_expects_private_financial_institutions_to_be_prepared_for_cyber_threats_opm_says"
+  },
+  {
+    "uid": "urn:uuid:65788f96-a9c2-5b9f-90c9-ca613bb688ce",
+    "updateDate": "2026-12-29T14:45:00.0Z",
+    "titleText": "Chamber of SMEs wants suspension of new cheque fees amid digital banking outages",
+    "mainText": "From MaltaToday: Chamber of SMEs wants suspension of new cheque fees amid digital banking outages. The Malta Chamber of SMEs has called for the suspension of new tariffs and fees by commercial banks related to the use of cheques as its members struggle with the ongoing digital banking service outage.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146576/chamber_of_smes_wants_suspension_of_new_cheque_fees_amid_digital_banking_outages"
   },
   {
     "uid": "urn:uuid:de6dd856-790d-55bf-a416-7be22342e25b",
@@ -19,19 +33,5 @@
     "titleText": "Farmers and livestock breeders receive €26.29 million in agricultural aid during 2026",
     "mainText": "From The Malta Independent: Farmers and livestock breeders receive €26.29 million in agricultural aid during 2026. During 2026, the Agriculture and Rural Payments Agency (ARPA) continued to issue payments under various European and national aid schemes, with the aim of strengthening and sustaining the agricultural sector in Malta and Gozo, the Ministry for Agriculture said in a statement.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/Farmers-and-livestock-breeders-receive-26-29-million-in-agricultural-aid-during-2026-6736295821"
-  },
-  {
-    "uid": "urn:uuid:9b3fa516-dc0a-592d-a839-3e8ae448f025",
-    "updateDate": "2026-12-29T14:22:00.0Z",
-    "titleText": "SME Chambers calls for banking fee changes to be suspended amid recurring service disruptions",
-    "mainText": "From The Malta Independent: SME Chambers calls for banking fee changes to be suspended amid recurring service disruptions. The Malta Chamber of SMEs has called on the government, regulators and commercial banks to address recurring disruptions to banking services, warning that businesses across different sectors are struggling to carry out essential transactions.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/SME-Chambers-calls-for-banking-fee-changes-to-be-suspended-amid-recurring-service-disruptions-6736295820"
-  },
-  {
-    "uid": "urn:uuid:367ac432-1f25-5f1c-9604-c28bb52c01cf",
-    "updateDate": "2026-12-29T10:26:00.0Z",
-    "titleText": "New permanent secretaries appointed following Cabinet changes",
-    "mainText": "From MaltaToday: New permanent secretaries appointed following Cabinet changes. The Office of the Principal Permanent Secretary has announced changes to permanent secretary roles at the ministries of tourism and sustainable mobility.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146570/new_permanent_secretaries_appointed_following_cabinet_changes_"
   }
 ]
