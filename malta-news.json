@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:375f4b7d-3b11-5859-a162-9c29d8fcdca2",
+    "updateDate": "2026-12-29T08:31:00.0Z",
+    "titleText": "PN calls for government action and reassurance amid cyberattacks on banks",
+    "mainText": "From Times of Malta: PN calls for government action and reassurance amid cyberattacks on banks. Opposition to request parliamentary committee meeting and urges government to provide regular public updates",
+    "redirectionUrl": "https://timesofmalta.com/article/pn-calls-government-action-reassurance-amid-cyberattacks-banks.1139180"
+  },
+  {
     "uid": "urn:uuid:6f389605-25f9-5ea5-99cc-c218e4d6567d",
     "updateDate": "2026-12-29T07:23:00.0Z",
     "titleText": "BOV mobile app down for second day following customer data breach",
@@ -7,11 +14,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/bov-mobile-app-second-day-following-customer-data-breach.1139177"
   },
   {
-    "uid": "urn:uuid:6e6cd4f6-51b3-5d5c-bdb4-2bd16250d3da",
-    "updateDate": "2026-12-29T05:42:00.0Z",
-    "titleText": "Yorgen Fenech’s acquittal and the unfinished business of Daphne’s case",
-    "mainText": "From Times of Malta: Yorgen Fenech’s acquittal and the unfinished business of Daphne’s case. Investigators poring over testimony of key witnesses as part of ongoing probe",
-    "redirectionUrl": "https://timesofmalta.com/article/yorgen-fenech-acquittal-unfinished-business-daphne-case.1139079"
+    "uid": "urn:uuid:a59bcdd6-ca4c-5a26-b4b2-02497ce1ea5e",
+    "updateDate": "2026-12-29T05:00:00.0Z",
+    "titleText": "Looking back 2026 | Yorgen Fenech trial: The summer Malta could not look away",
+    "mainText": "From MaltaToday: Looking back 2026 | Yorgen Fenech trial: The summer Malta could not look away. Every year has its defining stories. Some disappear from the national conversation almost as quickly as they enter it.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146519/looking_back_2026__yorgen_fenech_trial_the_summer_malta_could_not_look_away"
   },
   {
     "uid": "urn:uuid:ce42c27c-b23d-5b66-8597-a304a06adfb5",
@@ -26,12 +33,5 @@
     "titleText": "Festive demand causing queues for Gozo Channel",
     "mainText": "From MaltaToday: Festive demand causing queues for Gozo Channel. Vehicle queues forming at Cirkewwa for the Gozo Channel were caused by high passenger demand during the festive season rather than technical issues with its ticketing system.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146557/festive_demand_causing_queues_for_gozo_channel"
-  },
-  {
-    "uid": "urn:uuid:3937e910-8bba-5027-be7a-dc0c50a4e5f2",
-    "updateDate": "2026-12-28T14:25:00.0Z",
-    "titleText": "Government investing €84 million in more than 700 new social housing apartments",
-    "mainText": "From The Malta Independent: Government investing €84 million in more than 700 new social housing apartments. More than 700 social housing apartments are being developed through an investment of over €84 million, with construction progressing in seven localities during 2026 as the government seeks to expand housing provision for vulnerable families.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-28/local-news/Government-investing-84-million-in-more-than-700-new-social-housing-apartments-6736295803"
   }
 ]
