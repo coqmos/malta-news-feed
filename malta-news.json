@@ -1,17 +1,31 @@
 [
   {
-    "uid": "urn:uuid:6c08becd-f0ba-56b9-8903-87bf15705fed",
-    "updateDate": "2026-12-29T11:11:00.0Z",
-    "titleText": "Momentum condemns US attack on Cuba, calls on government to speak out",
-    "mainText": "From Times of Malta: Momentum condemns US attack on Cuba, calls on government to speak out. Żminijietna also condemns military action as GWU calls for peace and dialogue",
-    "redirectionUrl": "https://timesofmalta.com/article/momentum-condemns-us-attack-cuba-calls-government-speak.1139190"
+    "uid": "urn:uuid:efde7dc5-7dea-502b-a09c-a456c0845334",
+    "updateDate": "2026-12-29T12:18:00.0Z",
+    "titleText": "Two new magistrates appointed",
+    "mainText": "From Times of Malta: Two new magistrates appointed. Claire Caruana and Nadia Attard Friggieri selected from short list",
+    "redirectionUrl": "https://timesofmalta.com/article/two-new-magistrates-appointed.1139197"
   },
   {
-    "uid": "urn:uuid:8e1f73e0-5a04-58f1-9647-37bac250f878",
-    "updateDate": "2026-12-29T10:36:00.0Z",
-    "titleText": "Too tired for sex, too busy scrolling: A therapist warns of an intimacy crisis",
-    "mainText": "From Times of Malta: Too tired for sex, too busy scrolling: A therapist warns of an intimacy crisis. Sex and relationship psychotherapist Matthew Bartolo says that today 'we see more sex, we talk more about sex, yet we seem to be having less of it'",
-    "redirectionUrl": "https://timesofmalta.com/article/losing-interest-sex-ability-intimate.1139111"
+    "uid": "urn:uuid:b0efd634-8139-5741-9270-ec96f2b47204",
+    "updateDate": "2026-12-29T11:53:00.0Z",
+    "titleText": "Tender dispute puts summer target for Gozo power cables in doubt",
+    "mainText": "From Times of Malta: Tender dispute puts summer target for Gozo power cables in doubt. Enemalta offers to reconsider bids for undersea cable contract, one day after objection filed",
+    "redirectionUrl": "https://timesofmalta.com/article/enemalta-gozo-power-cables-chinese-bid-appeal.1139189"
+  },
+  {
+    "uid": "urn:uuid:367ac432-1f25-5f1c-9604-c28bb52c01cf",
+    "updateDate": "2026-12-29T10:26:00.0Z",
+    "titleText": "New permanent secretaries appointed following Cabinet changes",
+    "mainText": "From MaltaToday: New permanent secretaries appointed following Cabinet changes. The Office of the Principal Permanent Secretary has announced changes to permanent secretary roles at the ministries of tourism and sustainable mobility.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146570/new_permanent_secretaries_appointed_following_cabinet_changes_"
+  },
+  {
+    "uid": "urn:uuid:690e4df9-08bf-5c7a-a5eb-74a6e194aaef",
+    "updateDate": "2026-12-29T09:35:00.0Z",
+    "titleText": "Central Bank steps in to safeguard salaries and pensions as banks face disruptions",
+    "mainText": "From MaltaToday: Central Bank steps in to safeguard salaries and pensions as banks face disruptions. The Central Bank of Malta has stepped in to help local banks process critical payments, including salaries and pensions, following an increase in cybersecurity threats.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146566/central_bank_steps_in_to_safeguard_salaries_and_pensions_as_banks_face_disruptions"
   },
   {
     "uid": "urn:uuid:644db9f9-1c31-5f63-8b2c-568f5a99b5e0",
@@ -19,19 +33,5 @@
     "titleText": "Government announces changes among Permanent Secretaries",
     "mainText": "From The Malta Independent: Government announces changes among Permanent Secretaries. The Office of the Principal Permanent Secretary on Tuesday announced changes among Permanent Secretaries, following the Cabinet reshuffle of 22 December 2026.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/Government-announces-changes-among-Permanent-Secretaries-6736295814"
-  },
-  {
-    "uid": "urn:uuid:73675a66-7992-54ba-8f02-f17d3ae41bbc",
-    "updateDate": "2026-12-29T09:23:00.0Z",
-    "titleText": "CBM 'assisting banking system in critical payments and operational resiliency'",
-    "mainText": "From The Malta Independent: CBM 'assisting banking system in critical payments and operational resiliency'. The Central Bank of Malta said Tuesday it is assisting the banking system as it faces cyberattacks.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/CBM-assisting-banking-system-in-critical-payments-and-operational-resiliency-6736295813"
-  },
-  {
-    "uid": "urn:uuid:a59bcdd6-ca4c-5a26-b4b2-02497ce1ea5e",
-    "updateDate": "2026-12-29T05:00:00.0Z",
-    "titleText": "Looking back 2026 | Yorgen Fenech trial: The summer Malta could not look away",
-    "mainText": "From MaltaToday: Looking back 2026 | Yorgen Fenech trial: The summer Malta could not look away. Every year has its defining stories. Some disappear from the national conversation almost as quickly as they enter it.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146519/looking_back_2026__yorgen_fenech_trial_the_summer_malta_could_not_look_away"
   }
 ]
