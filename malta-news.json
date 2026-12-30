@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:b3c094e7-d659-5b52-bd3e-ff06a89c53f0",
+    "updateDate": "2026-12-30T12:26:00.0Z",
+    "titleText": "Lombard Bank denies coordinating third-party acquisition of NDSF stake",
+    "mainText": "From The Malta Independent: Lombard Bank denies coordinating third-party acquisition of NDSF stake. Lombard Bank Malta on Wednesday denied reports that it or its Chief Executive Officer are coordinating the acquisition by third parties of the 49.01% shareholding held by the National Development and Social Fund (NDSF) in the bank.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/Lombard-Bank-denies-coordinating-third-party-acquisition-of-NDSF-stake-6736295851"
+  },
+  {
     "uid": "urn:uuid:93733971-9e91-5ebf-b705-0e066f1265a1",
     "updateDate": "2026-12-30T11:38:00.0Z",
     "titleText": "Watch: One snap vote, two verdicts - and the 2026 stories you may have missed",
@@ -14,18 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/growing-majority-supports-sustainable-hunting-fknk.1139235"
   },
   {
-    "uid": "urn:uuid:04a3571b-a074-575d-92a1-bcb5b4d76ace",
-    "updateDate": "2026-12-30T09:39:00.0Z",
-    "titleText": "BOV ‘making progress’ in processing of payments after cyber attack",
-    "mainText": "From The Malta Independent: BOV ‘making progress’ in processing of payments after cyber attack. Bank of Valletta said Wednesday it has made further progress in the processing of payments and continues to introduce measures to minimise disruption to customers following the recent cybersecurity incident.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/BOV-making-progress-in-processing-of-payments-after-cyber-attack-6736295847"
-  },
-  {
-    "uid": "urn:uuid:fb963a77-dd7a-5a24-a4ba-de8b46896485",
-    "updateDate": "2026-12-30T09:22:00.0Z",
-    "titleText": "CrediaBank plans to extend ERGO insurance partnership to Malta following HSBC acquisition",
-    "mainText": "From The Malta Independent: CrediaBank plans to extend ERGO insurance partnership to Malta following HSBC acquisition. CrediaBank plans to extend its new ten-year exclusive insurance partnership with ERGO Insurance to Malta following the completion of its acquisition of HSBC Malta, broadening the range of financial services offered to local customers.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/CrediaBank-plans-to-extend-ERGO-insurance-partnership-to-Malta-following-HSBC-acquisition-6736295844"
+    "uid": "urn:uuid:79a1cebd-255e-5d35-bc9e-4f76da7f47a1",
+    "updateDate": "2026-12-30T10:20:00.0Z",
+    "titleText": "Frank Fabri’s appointment raises serious questions about governance, PN says",
+    "mainText": "From The Malta Independent: Frank Fabri’s appointment raises serious questions about governance, PN says. The Nationalist Party is calling on the Government to explain why Frank Fabri has been reappointed as Permanent Secretary, despite the serious findings made by the Commissioner for Standards in Public Life regarding his role in the case concerning the €15,000 contract awarded to Danijel Bogdanovic.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/Frank-Fabri-s-appointment-raises-serious-questions-about-governance-PN-says-6736295849"
   },
   {
     "uid": "urn:uuid:6fa671b4-c129-5995-9d8b-04e0643dc81a",
