@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:dd7e14df-971f-5206-ad95-1062be86e2e7",
+    "updateDate": "2026-12-30T14:45:00.0Z",
+    "titleText": "'Customers' money and data are safe': APS Bank",
+    "mainText": "From Times of Malta: 'Customers' money and data are safe': APS Bank. MyAPS remains inaccessible for those outside of Malta",
+    "redirectionUrl": "https://timesofmalta.com/article/customers-money-data-safe-aps-bank.1139242"
+  },
+  {
     "uid": "urn:uuid:b3c094e7-d659-5b52-bd3e-ff06a89c53f0",
     "updateDate": "2026-12-30T12:26:00.0Z",
     "titleText": "Lombard Bank denies coordinating third-party acquisition of NDSF stake",
@@ -14,11 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/watch-one-snap-vote-two-verdicts-2026-stories-missed.1139237"
   },
   {
-    "uid": "urn:uuid:35875f24-f732-5295-ab76-061bdf22dd92",
-    "updateDate": "2026-12-30T10:34:00.0Z",
-    "titleText": "A growing majority supports sustainable hunting - FKNK",
-    "mainText": "From Times of Malta: A growing majority supports sustainable hunting - FKNK. Survey shows 57.2% would back retaining hunting under current rules, hunters say",
-    "redirectionUrl": "https://timesofmalta.com/article/growing-majority-supports-sustainable-hunting-fknk.1139235"
+    "uid": "urn:uuid:6115a05e-f11e-5a58-941b-c4ca3688b486",
+    "updateDate": "2026-12-30T11:10:00.0Z",
+    "titleText": "What we know so far about the cyber threats closing down digital banking services",
+    "mainText": "From MaltaToday: What we know so far about the cyber threats closing down digital banking services. Tens of thousands of clients of some of Malta’s biggest banks are facing disruptions after cyber threats forced the banks to suspend their digital services.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146588/what_we_know_so_far_about_the_cyber_threats_closing_down_digital_banking_services"
   },
   {
     "uid": "urn:uuid:79a1cebd-255e-5d35-bc9e-4f76da7f47a1",
@@ -26,12 +33,5 @@
     "titleText": "Frank Fabri’s appointment raises serious questions about governance, PN says",
     "mainText": "From The Malta Independent: Frank Fabri’s appointment raises serious questions about governance, PN says. The Nationalist Party is calling on the Government to explain why Frank Fabri has been reappointed as Permanent Secretary, despite the serious findings made by the Commissioner for Standards in Public Life regarding his role in the case concerning the €15,000 contract awarded to Danijel Bogdanovic.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/Frank-Fabri-s-appointment-raises-serious-questions-about-governance-PN-says-6736295849"
-  },
-  {
-    "uid": "urn:uuid:6fa671b4-c129-5995-9d8b-04e0643dc81a",
-    "updateDate": "2026-12-30T05:30:00.0Z",
-    "titleText": "Looking back 2026 | What creatives think about AI",
-    "mainText": "From MaltaToday: Looking back 2026 | What creatives think about AI. Our 7 Questions For series in the culture section asked creatives from different disciplines throughout 2026 whether they considered AI a threat to their career, or an opportunity. Their answers revealed a complex picture of fear, resignation, opportunity and disregard.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146516/looking_back_2026__what_creatives_think_about_ai"
   }
 ]
