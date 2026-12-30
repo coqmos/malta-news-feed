@@ -1,5 +1,26 @@
 [
   {
+    "uid": "urn:uuid:04a3571b-a074-575d-92a1-bcb5b4d76ace",
+    "updateDate": "2026-12-30T09:39:00.0Z",
+    "titleText": "BOV ‘making progress’ in processing of payments after cyber attack",
+    "mainText": "From The Malta Independent: BOV ‘making progress’ in processing of payments after cyber attack. Bank of Valletta said Wednesday it has made further progress in the processing of payments and continues to introduce measures to minimise disruption to customers following the recent cybersecurity incident.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/BOV-making-progress-in-processing-of-payments-after-cyber-attack-6736295847"
+  },
+  {
+    "uid": "urn:uuid:514dd18c-85fe-5d13-894a-5413123fd1ec",
+    "updateDate": "2026-12-30T09:34:00.0Z",
+    "titleText": "Bank of Valletta processes payrolls, but internet banking services still down",
+    "mainText": "From Times of Malta: Bank of Valletta processes payrolls, but internet banking services still down. Bank introducing measures to minimise disruption to customers following cyberattack.",
+    "redirectionUrl": "https://timesofmalta.com/article/bank-valletta-processes-payrolls-internet-banking-services-still.1139231"
+  },
+  {
+    "uid": "urn:uuid:4b32dc32-fb7c-5525-93e2-701d462ace08",
+    "updateDate": "2026-12-30T09:22:00.0Z",
+    "titleText": "Gozo Channel ferry travel to become free for Maltese and Gozitan residents from Friday",
+    "mainText": "From The Malta Independent: Gozo Channel ferry travel to become free for Maltese and Gozitan residents from Friday. As of 1 January 2027, Maltese and Gozitan residents travelling on Gozo Channel ferries-whether on foot, by bicycle, or as passengers in a vehicle-will travel free of charge between Malta and Gozo, the Ministry for Gozo said in a statement.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/Gozo-Channel-ferry-travel-to-become-free-for-Maltese-and-Gozitan-residents-from-January-2027-6736295845"
+  },
+  {
     "uid": "urn:uuid:d115f1d0-52bb-5723-9408-f33d38fe21da",
     "updateDate": "2026-12-30T09:00:00.0Z",
     "titleText": "From ġuri to irmied u ġebel: The 10 Maltese words that defined 2026",
@@ -7,31 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/guri-barja-10-words-defined-maltese-2026.1139172"
   },
   {
-    "uid": "urn:uuid:cd3bd05f-1c19-5140-af82-f5915d833ad5",
-    "updateDate": "2026-12-30T07:55:00.0Z",
-    "titleText": "Cocaine shipment worth up to €7m intercepted on its way to the local market",
-    "mainText": "From Times of Malta: Cocaine shipment worth up to €7m intercepted on its way to the local market. The drug was hidden in a container containing fruit at Malta Freeport",
-    "redirectionUrl": "https://timesofmalta.com/article/cocaine-shipment-worth-7m-intercepted-way-local-market.1139227"
-  },
-  {
-    "uid": "urn:uuid:5a87db6a-a85c-5220-8176-587e8721bbd3",
-    "updateDate": "2026-12-29T19:21:00.0Z",
-    "titleText": "BOV denies ransomware allegations circulating on social media",
-    "mainText": "From The Malta Independent: BOV denies ransomware allegations circulating on social media. Bank of Valletta has denied a ransomware attack as it deals with cybersecurity issues. In a statement, the bank said it is aware of recent online allegations and claims circulating on social media.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/BOV-denies-ransomware-allegations-circulating-on-social-media-6736295823"
-  },
-  {
     "uid": "urn:uuid:7eea5f87-eedb-5555-914e-2fe225da3014",
     "updateDate": "2026-12-29T18:06:00.0Z",
     "titleText": "Public sector employees' salaries to be paid by Wednesday, government confirms",
     "mainText": "From MaltaToday: Public sector employees' salaries to be paid by Wednesday, government confirms. Government ensured public sector employees that their salaries will be deposited normally despite online banking outages affecting several services.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146581/public_sector_employees_salaries_to_be_paid_by_wednesday_government_confirms"
-  },
-  {
-    "uid": "urn:uuid:de6dd856-790d-55bf-a416-7be22342e25b",
-    "updateDate": "2026-12-29T14:23:00.0Z",
-    "titleText": "Farmers and livestock breeders receive €26.29 million in agricultural aid during 2026",
-    "mainText": "From The Malta Independent: Farmers and livestock breeders receive €26.29 million in agricultural aid during 2026. During 2026, the Agriculture and Rural Payments Agency (ARPA) continued to issue payments under various European and national aid schemes, with the aim of strengthening and sustaining the agricultural sector in Malta and Gozo, the Ministry for Agriculture said in a statement.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/Farmers-and-livestock-breeders-receive-26-29-million-in-agricultural-aid-during-2026-6736295821"
   }
 ]
