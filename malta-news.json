@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:be7c981d-9f4b-5570-bcc3-663f53f8c56a",
+    "updateDate": "2026-12-30T05:47:00.0Z",
+    "titleText": "Bryan Adams becomes a Maltese citizen through family roots",
+    "mainText": "From Times of Malta: Bryan Adams becomes a Maltese citizen through family roots. Ancestor helped build Valletta port",
+    "redirectionUrl": "https://timesofmalta.com/article/bryan-adams-becomes-maltese-citizen-family-roots.1139217"
+  },
+  {
+    "uid": "urn:uuid:e3e66a7d-5346-5e58-a9d8-0109195f6e75",
+    "updateDate": "2026-12-30T05:16:00.0Z",
+    "titleText": "BOV clients receive an update, but still no news on restoration of services",
+    "mainText": "From Times of Malta: BOV clients receive an update, but still no news on restoration of services. BOV Internet Banking and BOV Mobile Banking remain unavailable",
+    "redirectionUrl": "https://timesofmalta.com/article/bov-clients-receive-update-still-no-news-restoration-services.1139223"
+  },
+  {
     "uid": "urn:uuid:5a87db6a-a85c-5220-8176-587e8721bbd3",
     "updateDate": "2026-12-29T19:21:00.0Z",
     "titleText": "BOV denies ransomware allegations circulating on social media",
@@ -7,25 +21,11 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-29/local-news/BOV-denies-ransomware-allegations-circulating-on-social-media-6736295823"
   },
   {
-    "uid": "urn:uuid:ecab6873-1f0d-57b4-9698-cb1eaa3e57a4",
-    "updateDate": "2026-12-29T18:05:00.0Z",
-    "titleText": "BOV strongly rebuts ransomware claim, says no customer accounts compromised",
-    "mainText": "From Times of Malta: BOV strongly rebuts ransomware claim, says no customer accounts compromised. Bank stresses importance of 'responsible communication'",
-    "redirectionUrl": "https://timesofmalta.com/article/bov-strongly-rebuts-ransomware-claim-says-no-customer-accounts.1139219"
-  },
-  {
-    "uid": "urn:uuid:b080d95b-f2f4-5fe2-aca2-5bda1ff42dce",
-    "updateDate": "2026-12-29T17:49:00.0Z",
-    "titleText": "BOV extends open hours, prioritises salaries as cybersecurity incident continues",
-    "mainText": "From Times of Malta: BOV extends open hours, prioritises salaries as cybersecurity incident continues. The announcement comes as customers struggle to access some online banking services",
-    "redirectionUrl": "https://timesofmalta.com/article/bov-extends-open-hours-prioritises-salaries-cybersecurity-incident.1139216"
-  },
-  {
-    "uid": "urn:uuid:a187c9c1-1e4d-59a7-a01a-3eb27a892a79",
-    "updateDate": "2026-12-29T15:15:00.0Z",
-    "titleText": "Government agencies, private companies announce measures to tackle banking disruptions",
-    "mainText": "From MaltaToday: Government agencies, private companies announce measures to tackle banking disruptions. Government agencies and private companies have announced measures to address payment difficulties faced by customers following the temporary suspension of local banking services.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146578/government_agencies_private_companies_announce_measures_to_tackle_banking_disruptions"
+    "uid": "urn:uuid:7eea5f87-eedb-5555-914e-2fe225da3014",
+    "updateDate": "2026-12-29T18:06:00.0Z",
+    "titleText": "Public sector employees' salaries to be paid by Wednesday, government confirms",
+    "mainText": "From MaltaToday: Public sector employees' salaries to be paid by Wednesday, government confirms. Government ensured public sector employees that their salaries will be deposited normally despite online banking outages affecting several services.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146581/public_sector_employees_salaries_to_be_paid_by_wednesday_government_confirms"
   },
   {
     "uid": "urn:uuid:de6dd856-790d-55bf-a416-7be22342e25b",
