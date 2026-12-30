@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:c40ff63f-d4e7-534c-80ed-1b7b2a189ce2",
+    "updateDate": "2026-12-30T18:45:00.0Z",
+    "titleText": "'Banking client funds adequately safeguarded': MFSA, Central Bank",
+    "mainText": "From Times of Malta: 'Banking client funds adequately safeguarded': MFSA, Central Bank. MFSA and CBM said they were still closely monitoring the situation amid cyberattacks",
+    "redirectionUrl": "https://timesofmalta.com/article/banking-client-funds-adequately-safeguarded-mfsa-central-bank.1139257"
+  },
+  {
     "uid": "urn:uuid:c1bf7d94-66c5-5853-8df0-9b51b66a8b9c",
     "updateDate": "2026-12-30T17:01:00.0Z",
     "titleText": "Another bank suspends its online services",
@@ -7,25 +14,18 @@
     "redirectionUrl": "https://timesofmalta.com/article/izola-bank-suspends-online-services-cyberattack.1139255"
   },
   {
-    "uid": "urn:uuid:75ea603b-433f-5157-b2bf-1d4e6d2b7f8a",
-    "updateDate": "2026-12-30T16:55:00.0Z",
-    "titleText": "Pensions, social benefit payments deposited one day ahead of schedule",
-    "mainText": "From Times of Malta: Pensions, social benefit payments deposited one day ahead of schedule. Nearly 111,000 payments were processed on Wednesday",
-    "redirectionUrl": "https://timesofmalta.com/article/pensions-social-benefit-payments-deposited-one-day-ahead-schedule.1139254"
+    "uid": "urn:uuid:6d86336a-5b29-55c6-8f2b-4d0c11e35a81",
+    "updateDate": "2026-12-30T16:56:00.0Z",
+    "titleText": "BOV branches to retain extended opening hours for tomorrow, final day of 2026",
+    "mainText": "From The Malta Independent: BOV branches to retain extended opening hours for tomorrow, final day of 2026. Bank of Valletta announced that its branches will retain their extended opening hours for the final day of 2026 as well, Thursday, 31 December 2026, in light of its recent cyber attack. 15 BOV branches across Malta and Gozo remained open till 6pm on Wednesday in light of this situation.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/BOV-branches-to-retain-extended-opening-hours-for-tomorrow-final-day-of-2026-6736295857"
   },
   {
-    "uid": "urn:uuid:ec63210b-b0df-51a3-ac03-93df4cdc4f7f",
-    "updateDate": "2026-12-30T15:02:00.0Z",
-    "titleText": "Online banking had to be suspended as internet is a point of vulnerability – BOV chairman",
-    "mainText": "From The Malta Independent: Online banking had to be suspended as internet is a point of vulnerability – BOV chairman. Bank of Valletta's online banking system had to be suspended because the internet remains a point of vulnerability, the bank's chairman said on Wednesday, as he reassured customers that no customer funds or bank capital had been lost in the cyberattacks that the bank has been facing.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/Online-banking-had-to-be-suspended-as-internet-is-a-point-of-vulnerability-BOV-chairman-6736295854"
-  },
-  {
-    "uid": "urn:uuid:700ceb3e-5a54-5dd2-b47a-78658fb13683",
-    "updateDate": "2026-12-30T13:47:00.0Z",
-    "titleText": "APS Bank maintains temporary online banking restrictions as cyber threats continue",
-    "mainText": "From The Malta Independent: APS Bank maintains temporary online banking restrictions as cyber threats continue. APS Bank has confirmed that its services remain largely operational despite the ongoing wave of cyber threats, while maintaining temporary restrictions on some online banking functions as a precaution.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/APS-Bank-maintains-temporary-online-banking-restrictions-as-cyber-threats-continue-6736295853"
+    "uid": "urn:uuid:84ad3f1d-2d5e-5d64-9766-00f7bacc4aa9",
+    "updateDate": "2026-12-30T16:36:00.0Z",
+    "titleText": "Nearly 111,000 pension and social benefit payments credited to beneficiaries ahead of schedule",
+    "mainText": "From The Malta Independent: Nearly 111,000 pension and social benefit payments credited to beneficiaries ahead of schedule. Nearly 111,000 pension and social benefit payments, amounting to more than €90 million, were credited to beneficiaries' bank accounts on Wednesday, a day earlier than normally scheduled.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/Nearly-111-000-pension-and-social-benefit-payments-credited-to-beneficiaries-ahead-of-schedule-6736295856"
   },
   {
     "uid": "urn:uuid:6115a05e-f11e-5a58-941b-c4ca3688b486",
