@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:93733971-9e91-5ebf-b705-0e066f1265a1",
+    "updateDate": "2026-12-30T11:38:00.0Z",
+    "titleText": "Watch: One snap vote, two verdicts - and the 2026 stories you may have missed",
+    "mainText": "From Times of Malta: Watch: One snap vote, two verdicts - and the 2026 stories you may have missed. This is the 2026 news year, captured in three minutes of video",
+    "redirectionUrl": "https://timesofmalta.com/article/watch-one-snap-vote-two-verdicts-2026-stories-missed.1139237"
+  },
+  {
     "uid": "urn:uuid:35875f24-f732-5295-ab76-061bdf22dd92",
     "updateDate": "2026-12-30T10:34:00.0Z",
     "titleText": "A growing majority supports sustainable hunting - FKNK",
     "mainText": "From Times of Malta: A growing majority supports sustainable hunting - FKNK. Survey shows 57.2% would back retaining hunting under current rules, hunters say",
     "redirectionUrl": "https://timesofmalta.com/article/growing-majority-supports-sustainable-hunting-fknk.1139235"
-  },
-  {
-    "uid": "urn:uuid:0a830e2c-176b-5ac1-a0ec-8bde92ebcd1e",
-    "updateDate": "2026-12-30T10:13:00.0Z",
-    "titleText": "Government must explain reappointment of Frank Fabri as permanent secretary - PN",
-    "mainText": "From Times of Malta: Government must explain reappointment of Frank Fabri as permanent secretary - PN. Standards Commissioner's findings 'cannot be ignored'",
-    "redirectionUrl": "https://timesofmalta.com/article/government-explain-reappointment-frank-fabri-permanent-secretary-pn.1139233"
   },
   {
     "uid": "urn:uuid:04a3571b-a074-575d-92a1-bcb5b4d76ace",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/CrediaBank-plans-to-extend-ERGO-insurance-partnership-to-Malta-following-HSBC-acquisition-6736295844"
   },
   {
-    "uid": "urn:uuid:7eea5f87-eedb-5555-914e-2fe225da3014",
-    "updateDate": "2026-12-29T18:06:00.0Z",
-    "titleText": "Public sector employees' salaries to be paid by Wednesday, government confirms",
-    "mainText": "From MaltaToday: Public sector employees' salaries to be paid by Wednesday, government confirms. Government ensured public sector employees that their salaries will be deposited normally despite online banking outages affecting several services.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146581/public_sector_employees_salaries_to_be_paid_by_wednesday_government_confirms"
+    "uid": "urn:uuid:6fa671b4-c129-5995-9d8b-04e0643dc81a",
+    "updateDate": "2026-12-30T05:30:00.0Z",
+    "titleText": "Looking back 2026 | What creatives think about AI",
+    "mainText": "From MaltaToday: Looking back 2026 | What creatives think about AI. Our 7 Questions For series in the culture section asked creatives from different disciplines throughout 2026 whether they considered AI a threat to their career, or an opportunity. Their answers revealed a complex picture of fear, resignation, opportunity and disregard.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146516/looking_back_2026__what_creatives_think_about_ai"
   }
 ]
