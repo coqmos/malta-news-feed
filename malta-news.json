@@ -1,9 +1,16 @@
 [
   {
+    "uid": "urn:uuid:4c76d495-43ee-5ca5-8010-72706354ed32",
+    "updateDate": "2026-12-31T10:30:00.0Z",
+    "titleText": "Traffic changes announced as Enemalta to resume works on Gżira and Sliema electricity network",
+    "mainText": "From The Malta Independent: Traffic changes announced as Enemalta to resume works on Gżira and Sliema electricity network. Enemalta announced new traffic arrangements as its project to strengthen the electricity network serving Gżira and Sliema will enter its next phase on January 4, with a further 2.5 kilometres of new electricity cables to be laid.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Traffic-changes-announced-as-Enemalta-to-resume-works-on-Gzira-and-Sliema-electricity-network-6736295867"
+  },
+  {
     "uid": "urn:uuid:c1112885-f7bc-5a3d-be04-4d1b7d7f86ae",
     "updateDate": "2026-12-31T10:00:00.0Z",
     "titleText": "Farewell to those who died in 2026",
-    "mainText": "From Times of Malta: Farewell to those who died in 2026. A tribute to some of the prominent Maltese people who died in 2026",
+    "mainText": "From Times of Malta: Farewell to those who died in 2026. A tribute to some of the prominent Maltese people who died this year",
     "redirectionUrl": "https://timesofmalta.com/article/farewell-died-2026.1139145"
   },
   {
@@ -12,13 +19,6 @@
     "titleText": "Transport watchdog extends renewal window for vehicle road licenses",
     "mainText": "From Times of Malta: Transport watchdog extends renewal window for vehicle road licenses. Vehicles must still be covered by a valid insurance policy until the end of December 2027",
     "redirectionUrl": "https://timesofmalta.com/article/transport-watchdog-extends-renewal-window-vehicle-road-licenses.1139266"
-  },
-  {
-    "uid": "urn:uuid:4c76d495-43ee-5ca5-8010-72706354ed32",
-    "updateDate": "2026-12-31T08:39:00.0Z",
-    "titleText": "Traffic changes announced as Enemalta to resume works on Gżira and Sliema electricity network",
-    "mainText": "From The Malta Independent: Traffic changes announced as Enemalta to resume works on Gżira and Sliema electricity network. Enemalta announced new traffic arrangements as its project to strengthen the electricity network serving Gżira and Sliema will enter its next phase on January 4, with a further 2.5 kilometres of new electricity cables to be laid.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Traffic-changes-announced-as-Enemalta-to-resume-works-on-Gzira-and-Sliema-electricity-network-6736295867"
   },
   {
     "uid": "urn:uuid:21b530aa-74f4-558b-b407-aafc99b8a90b",
