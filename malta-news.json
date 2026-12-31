@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:8bb2a1a6-4917-53da-a65e-62ef2ed1a154",
+    "updateDate": "2026-12-31T15:46:00.0Z",
+    "titleText": "Food authority issues recall of Twistees cheese snacks over unauthorised food colourings",
+    "mainText": "From The Malta Independent: Food authority issues recall of Twistees cheese snacks over unauthorised food colourings. The Food Safety and Security Authority has warned consumers not to consume a specific batch of Twistees after additional tests indicated the possible presence of unauthorised and undeclared food colourings.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Food-authority-issues-recall-of-Twistees-cheese-snacks-over-unauthorised-food-colourings-6736295877"
+  },
+  {
     "uid": "urn:uuid:f293cd13-e747-537e-b616-e82cdedfcf06",
     "updateDate": "2026-12-31T14:26:00.0Z",
     "titleText": "Do not consume these nuts",
@@ -14,18 +21,11 @@
     "redirectionUrl": "https://timesofmalta.com/article/bov-aps-ai-bank-hack-threat.1139246"
   },
   {
-    "uid": "urn:uuid:4c76d495-43ee-5ca5-8010-72706354ed32",
-    "updateDate": "2026-12-31T10:30:00.0Z",
-    "titleText": "Traffic changes announced as Enemalta to resume works on Gżira and Sliema electricity network",
-    "mainText": "From The Malta Independent: Traffic changes announced as Enemalta to resume works on Gżira and Sliema electricity network. Enemalta announced new traffic arrangements as its project to strengthen the electricity network serving Gżira and Sliema will enter its next phase on January 4, with a further 2.5 kilometres of new electricity cables to be laid.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Traffic-changes-announced-as-Enemalta-to-resume-works-on-Gzira-and-Sliema-electricity-network-6736295867"
-  },
-  {
-    "uid": "urn:uuid:21b530aa-74f4-558b-b407-aafc99b8a90b",
-    "updateDate": "2026-12-31T07:36:00.0Z",
-    "titleText": "Vehicle licence renewal deadline extended to January 10 amid bank cyberattacks",
-    "mainText": "From The Malta Independent: Vehicle licence renewal deadline extended to January 10 amid bank cyberattacks. Mobility Minister Chris Bonett has announced an extension for the renewal of vehicle licences expiring in December 2026, pushing the deadline to January 10, 2027, in response to widespread disruptions affecting Malta's banking sector.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Vehicle-licence-renewal-deadline-extended-to-January-10-amid-Malta-bank-cyberattacks-6736295866"
+    "uid": "urn:uuid:c3979311-23e9-5300-8a5e-f6b4b74c85f1",
+    "updateDate": "2026-12-31T13:25:00.0Z",
+    "titleText": "In message for New Year, EP President Metsola speaks of a safer, fairer and simpler Europe",
+    "mainText": "From The Malta Independent: In message for New Year, EP President Metsola speaks of a safer, fairer and simpler Europe. In her New Year's message, European Parliament President Roberta Metsola outlined her ambitions for a Europe that offers greater stability and security to its citizens, makes life easier for families and businesses, and enables young people to fulfil their aspirations.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/In-message-for-New-Year-EP-President-Metsola-speaks-of-a-safer-fairer-and-simpler-Europe-6736295875"
   },
   {
     "uid": "urn:uuid:bda14841-839b-5c56-8283-0842907c854a",
