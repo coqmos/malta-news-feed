@@ -1,24 +1,24 @@
 [
   {
+    "uid": "urn:uuid:e6b3dced-7101-5f6e-9c21-1854ebe37c0b",
+    "updateDate": "2026-12-31T12:14:00.0Z",
+    "titleText": "Gozo's theft rate falls to 25-year low, minister says",
+    "mainText": "From Times of Malta: Gozo's theft rate falls to 25-year low, minister says. Thefts from beaches down 85% compared to 2025",
+    "redirectionUrl": "https://timesofmalta.com/article/gozo-theft-rate-falls-25year-low-minister-says.1139280"
+  },
+  {
+    "uid": "urn:uuid:7d946e3c-be01-5a5c-98b0-eee4faf7048a",
+    "updateDate": "2026-12-31T12:05:00.0Z",
+    "titleText": "'Malta needs a plan B': credit management association amid cyber attacks",
+    "mainText": "From Times of Malta: 'Malta needs a plan B': credit management association amid cyber attacks. MACM worried about consequential restrictions of measures to protect customers",
+    "redirectionUrl": "https://timesofmalta.com/article/malta-needs-plan-b-credit-management-association-amid-cyber-attacks.1139279"
+  },
+  {
     "uid": "urn:uuid:4c76d495-43ee-5ca5-8010-72706354ed32",
     "updateDate": "2026-12-31T10:30:00.0Z",
     "titleText": "Traffic changes announced as Enemalta to resume works on Gżira and Sliema electricity network",
     "mainText": "From The Malta Independent: Traffic changes announced as Enemalta to resume works on Gżira and Sliema electricity network. Enemalta announced new traffic arrangements as its project to strengthen the electricity network serving Gżira and Sliema will enter its next phase on January 4, with a further 2.5 kilometres of new electricity cables to be laid.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Traffic-changes-announced-as-Enemalta-to-resume-works-on-Gzira-and-Sliema-electricity-network-6736295867"
-  },
-  {
-    "uid": "urn:uuid:c1112885-f7bc-5a3d-be04-4d1b7d7f86ae",
-    "updateDate": "2026-12-31T10:00:00.0Z",
-    "titleText": "Farewell to those who died in 2026",
-    "mainText": "From Times of Malta: Farewell to those who died in 2026. A tribute to some of the prominent Maltese people who died this year",
-    "redirectionUrl": "https://timesofmalta.com/article/farewell-died-2026.1139145"
-  },
-  {
-    "uid": "urn:uuid:985a8911-5354-5f05-b05d-7d8751f20603",
-    "updateDate": "2026-12-31T08:50:00.0Z",
-    "titleText": "Transport watchdog extends renewal window for vehicle road licenses",
-    "mainText": "From Times of Malta: Transport watchdog extends renewal window for vehicle road licenses. Vehicles must still be covered by a valid insurance policy until the end of December 2027",
-    "redirectionUrl": "https://timesofmalta.com/article/transport-watchdog-extends-renewal-window-vehicle-road-licenses.1139266"
   },
   {
     "uid": "urn:uuid:21b530aa-74f4-558b-b407-aafc99b8a90b",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Vehicle-licence-renewal-deadline-extended-to-January-10-amid-Malta-bank-cyberattacks-6736295866"
   },
   {
-    "uid": "urn:uuid:55288c76-f6a3-531d-8dd7-d65c9c9f9fe0",
-    "updateDate": "2026-12-30T17:35:00.0Z",
-    "titleText": "Izola Bank suspends mobile and online banking services amid wave of cyberattacks",
-    "mainText": "From MaltaToday: Izola Bank suspends mobile and online banking services amid wave of cyberattacks. Izola Bank is the fourth Maltese bank to suspend its mobile and online banking services amid an onslaught of cyberattacks targeting financial institutions. The bank informed customers on Wednesday the suspension was a precautionary security measure and will not affect the safety of customer funds.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146594/izola_bank_suspends_mobile_and_online_banking_services_amid_wave_of_cyberattacks"
+    "uid": "urn:uuid:bf639ae9-8cc9-5adb-a85f-9bde6c818321",
+    "updateDate": "2026-12-31T04:59:00.0Z",
+    "titleText": "Looking back 2026 | How the narrative on foreign workers changed",
+    "mainText": "From MaltaToday: Looking back 2026 | How the narrative on foreign workers changed. Malta’s growing population of foreign workers continued to dominate public discourse, political speeches, and policy throughout 2026. But this year, the narrative shifted from one framing foreign workers as a necessary evil to one that reflects the ugliest prejudices out there.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146525/looking_back_2026__how_the_narrative_on_foreign_workers_changed"
   }
 ]
