@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:c1112885-f7bc-5a3d-be04-4d1b7d7f86ae",
+    "updateDate": "2026-12-31T10:00:00.0Z",
+    "titleText": "Farewell to those who died in 2026",
+    "mainText": "From Times of Malta: Farewell to those who died in 2026. A tribute to some of the prominent Maltese people who died in 2026",
+    "redirectionUrl": "https://timesofmalta.com/article/farewell-died-2026.1139145"
+  },
+  {
     "uid": "urn:uuid:985a8911-5354-5f05-b05d-7d8751f20603",
     "updateDate": "2026-12-31T08:50:00.0Z",
     "titleText": "Transport watchdog extends renewal window for vehicle road licenses",
@@ -7,25 +14,18 @@
     "redirectionUrl": "https://timesofmalta.com/article/transport-watchdog-extends-renewal-window-vehicle-road-licenses.1139266"
   },
   {
-    "uid": "urn:uuid:84421735-4023-5648-a1da-726c4b82c259",
-    "updateDate": "2026-12-31T08:20:00.0Z",
-    "titleText": "BOV online banking down for fourth consecutive day",
-    "mainText": "From Times of Malta: BOV online banking down for fourth consecutive day. The cut-off time for cash transactions from all branches has been extended to 1.30pm",
-    "redirectionUrl": "https://timesofmalta.com/article/bov-online-banking-fourth-consecutive-day.1139265"
+    "uid": "urn:uuid:4c76d495-43ee-5ca5-8010-72706354ed32",
+    "updateDate": "2026-12-31T08:39:00.0Z",
+    "titleText": "Traffic changes announced as Enemalta to resume works on Gżira and Sliema electricity network",
+    "mainText": "From The Malta Independent: Traffic changes announced as Enemalta to resume works on Gżira and Sliema electricity network. Enemalta announced new traffic arrangements as its project to strengthen the electricity network serving Gżira and Sliema will enter its next phase on January 4, with a further 2.5 kilometres of new electricity cables to be laid.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Traffic-changes-announced-as-Enemalta-to-resume-works-on-Gzira-and-Sliema-electricity-network-6736295867"
   },
   {
-    "uid": "urn:uuid:e9278b64-6053-5c33-967e-6a0423c6a42a",
-    "updateDate": "2026-12-31T02:47:00.0Z",
-    "titleText": "Malta Bankers’ Association calls for responsible public discourse, reaffirms confidence in sector",
-    "mainText": "From The Malta Independent: Malta Bankers’ Association calls for responsible public discourse, reaffirms confidence in sector. In light of recent developments and against the backdrop of increasing cybersecurity threats affecting organisations and financial institutions around the world, the Malta Bankers' Association (MBA) reaffirmed its confidence in the Malta banking sector and appeal for sensitivity and responsibility…",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Malta-Bankers-Association-calls-for-responsible-public-discourse-reaffirms-confidence-in-sector-6736295860"
-  },
-  {
-    "uid": "urn:uuid:2311509a-9531-5d25-afde-2d911cf054f0",
-    "updateDate": "2026-12-31T02:39:00.0Z",
-    "titleText": "Mild temperatures and windy conditions to usher in 2027",
-    "mainText": "From The Malta Independent: Mild temperatures and windy conditions to usher in 2027. Cloudy skies interrupted by sunny intervals and the possibility of isolated light showers are expected as Malta prepares to welcome the New Year, with overnight temperatures remaining above the seasonal average as 2027 gets underway, the Met Office said.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Mild-temperatures-and-windy-conditions-to-usher-in-2027-6736295859"
+    "uid": "urn:uuid:21b530aa-74f4-558b-b407-aafc99b8a90b",
+    "updateDate": "2026-12-31T07:36:00.0Z",
+    "titleText": "Vehicle licence renewal deadline extended to January 10 amid bank cyberattacks",
+    "mainText": "From The Malta Independent: Vehicle licence renewal deadline extended to January 10 amid bank cyberattacks. Mobility Minister Chris Bonett has announced an extension for the renewal of vehicle licences expiring in December 2026, pushing the deadline to January 10, 2027, in response to widespread disruptions affecting Malta's banking sector.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Vehicle-licence-renewal-deadline-extended-to-January-10-amid-Malta-bank-cyberattacks-6736295866"
   },
   {
     "uid": "urn:uuid:55288c76-f6a3-531d-8dd7-d65c9c9f9fe0",
