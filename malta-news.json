@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:e9278b64-6053-5c33-967e-6a0423c6a42a",
+    "updateDate": "2026-12-31T02:47:00.0Z",
+    "titleText": "Malta Bankers’ Association calls for responsible public discourse, reaffirms confidence in sector",
+    "mainText": "From The Malta Independent: Malta Bankers’ Association calls for responsible public discourse, reaffirms confidence in sector. In light of recent developments and against the backdrop of increasing cybersecurity threats affecting organisations and financial institutions around the world, the Malta Bankers' Association (MBA) reaffirmed its confidence in the Malta banking sector and appeal for sensitivity and responsibility…",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Malta-Bankers-Association-calls-for-responsible-public-discourse-reaffirms-confidence-in-sector-6736295860"
+  },
+  {
+    "uid": "urn:uuid:2311509a-9531-5d25-afde-2d911cf054f0",
+    "updateDate": "2026-12-31T02:39:00.0Z",
+    "titleText": "Mild temperatures and windy conditions to usher in 2027",
+    "mainText": "From The Malta Independent: Mild temperatures and windy conditions to usher in 2027. Cloudy skies interrupted by sunny intervals and the possibility of isolated light showers are expected as Malta prepares to welcome the New Year, with overnight temperatures remaining above the seasonal average as 2027 gets underway, the Met Office said.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Mild-temperatures-and-windy-conditions-to-usher-in-2027-6736295859"
+  },
+  {
     "uid": "urn:uuid:1527ddf2-f89d-50d0-bcea-f253cebc1831",
     "updateDate": "2026-12-30T19:30:00.0Z",
     "titleText": "Puppy rescued from well in Mtaħleb field",
@@ -14,24 +28,10 @@
     "redirectionUrl": "https://timesofmalta.com/article/banking-client-funds-adequately-safeguarded-mfsa-central-bank.1139257"
   },
   {
-    "uid": "urn:uuid:6d86336a-5b29-55c6-8f2b-4d0c11e35a81",
-    "updateDate": "2026-12-30T16:56:00.0Z",
-    "titleText": "BOV branches to retain extended opening hours for tomorrow, final day of 2026",
-    "mainText": "From The Malta Independent: BOV branches to retain extended opening hours for tomorrow, final day of 2026. Bank of Valletta announced that its branches will retain their extended opening hours for the final day of 2026 as well, Thursday, 31 December 2026, in light of its recent cyber attack. 15 BOV branches across Malta and Gozo remained open till 6pm on Wednesday in light of this situation.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/BOV-branches-to-retain-extended-opening-hours-for-tomorrow-final-day-of-2026-6736295857"
-  },
-  {
-    "uid": "urn:uuid:84ad3f1d-2d5e-5d64-9766-00f7bacc4aa9",
-    "updateDate": "2026-12-30T16:36:00.0Z",
-    "titleText": "Nearly 111,000 pension and social benefit payments credited to beneficiaries ahead of schedule",
-    "mainText": "From The Malta Independent: Nearly 111,000 pension and social benefit payments credited to beneficiaries ahead of schedule. Nearly 111,000 pension and social benefit payments, amounting to more than €90 million, were credited to beneficiaries' bank accounts on Wednesday, a day earlier than normally scheduled.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-30/local-news/Nearly-111-000-pension-and-social-benefit-payments-credited-to-beneficiaries-ahead-of-schedule-6736295856"
-  },
-  {
-    "uid": "urn:uuid:9c99b11e-3a99-5d84-9141-841cabffa25c",
-    "updateDate": "2026-12-30T14:09:00.0Z",
-    "titleText": "APS Bank says some online functions remain suspended amid ongoing cyber threats",
-    "mainText": "From MaltaToday: APS Bank says some online functions remain suspended amid ongoing cyber threats. APS Bank customers’ money and data are safe but certain online banking functions remain suspended amid ongoing cyber threats, the bank said in an update on Wednesday afternoon.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146592/aps_bank_says_some_online_functions_remain_suspended_amid_ongoing_cyber_threats"
+    "uid": "urn:uuid:94fa2350-c938-516b-addd-0475910ee272",
+    "updateDate": "2026-12-30T14:51:00.0Z",
+    "titleText": "WATCH | BOV bosses say no customer deposits lost, payment systems restored",
+    "mainText": "From MaltaToday: WATCH | BOV bosses say no customer deposits lost, payment systems restored. Bank of Valletta has re-activated its payment systems overnight, CEO Kenneth Farrugia said on Wednesday as the bank’s leadership reassured customers no deposits were lost. In a video comment, Farrugia said the bank’s customers could now receive and make payments to and from third parties.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146593/watch__bov_bosses_say_no_customer_deposits_lost_payment_systems_restored"
   }
 ]
