@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:2e11f6b0-2aae-50bc-8ae6-c2ab41b7ce0b",
+    "updateDate": "2026-12-31T05:45:00.0Z",
+    "titleText": "‘It was a moment I will never forget’: The stories that stayed with us in 2026",
+    "mainText": "From Times of Malta: ‘It was a moment I will never forget’: The stories that stayed with us in 2026. Times of Malta journalists choose a story that impacted them and share what actually went on",
+    "redirectionUrl": "https://timesofmalta.com/article/it-moment-never-forget-stories-stayed-us-2026.1139201"
+  },
+  {
+    "uid": "urn:uuid:0e78859f-8baa-58fc-b8c6-98dd89c93bc9",
+    "updateDate": "2026-12-31T05:30:00.0Z",
+    "titleText": "TCNs are Times of Malta’s Persons of the Year",
+    "mainText": "From Times of Malta: TCNs are Times of Malta’s Persons of the Year. In a year marked by two massive criminal trials, a general election and a devastating storm, Times of Malta has selected the people it believes made the biggest impact in 2026",
+    "redirectionUrl": "https://timesofmalta.com/article/tcns-times-malta-persons-year.1139243"
+  },
+  {
     "uid": "urn:uuid:e9278b64-6053-5c33-967e-6a0423c6a42a",
     "updateDate": "2026-12-31T02:47:00.0Z",
     "titleText": "Malta Bankers’ Association calls for responsible public discourse, reaffirms confidence in sector",
@@ -14,24 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Mild-temperatures-and-windy-conditions-to-usher-in-2027-6736295859"
   },
   {
-    "uid": "urn:uuid:1527ddf2-f89d-50d0-bcea-f253cebc1831",
-    "updateDate": "2026-12-30T19:30:00.0Z",
-    "titleText": "Puppy rescued from well in Mtaħleb field",
-    "mainText": "From Times of Malta: Puppy rescued from well in Mtaħleb field. Springer Spaniel puppy taken to a veterinary clinic for a precautionary examination",
-    "redirectionUrl": "https://timesofmalta.com/article/puppy-rescued-well-mtahleb-field.1139258"
-  },
-  {
-    "uid": "urn:uuid:c40ff63f-d4e7-534c-80ed-1b7b2a189ce2",
-    "updateDate": "2026-12-30T18:45:00.0Z",
-    "titleText": "'Banking client funds adequately safeguarded': MFSA, Central Bank",
-    "mainText": "From Times of Malta: 'Banking client funds adequately safeguarded': MFSA, Central Bank. MFSA and CBM said they were still closely monitoring the situation amid cyberattacks",
-    "redirectionUrl": "https://timesofmalta.com/article/banking-client-funds-adequately-safeguarded-mfsa-central-bank.1139257"
-  },
-  {
-    "uid": "urn:uuid:94fa2350-c938-516b-addd-0475910ee272",
-    "updateDate": "2026-12-30T14:51:00.0Z",
-    "titleText": "WATCH | BOV bosses say no customer deposits lost, payment systems restored",
-    "mainText": "From MaltaToday: WATCH | BOV bosses say no customer deposits lost, payment systems restored. Bank of Valletta has re-activated its payment systems overnight, CEO Kenneth Farrugia said on Wednesday as the bank’s leadership reassured customers no deposits were lost. In a video comment, Farrugia said the bank’s customers could now receive and make payments to and from third parties.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146593/watch__bov_bosses_say_no_customer_deposits_lost_payment_systems_restored"
+    "uid": "urn:uuid:55288c76-f6a3-531d-8dd7-d65c9c9f9fe0",
+    "updateDate": "2026-12-30T17:35:00.0Z",
+    "titleText": "Izola Bank suspends mobile and online banking services amid wave of cyberattacks",
+    "mainText": "From MaltaToday: Izola Bank suspends mobile and online banking services amid wave of cyberattacks. Izola Bank is the fourth Maltese bank to suspend its mobile and online banking services amid an onslaught of cyberattacks targeting financial institutions. The bank informed customers on Wednesday the suspension was a precautionary security measure and will not affect the safety of customer funds.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146594/izola_bank_suspends_mobile_and_online_banking_services_amid_wave_of_cyberattacks"
   }
 ]
