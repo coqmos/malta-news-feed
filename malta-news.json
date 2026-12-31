@@ -7,6 +7,20 @@
     "redirectionUrl": "https://timesofmalta.com/article/let-us-put-national-interest-else-says-alex-borg.1139322"
   },
   {
+    "uid": "urn:uuid:f702d587-9be8-506c-be2a-6fe1d47f3a23",
+    "updateDate": "2026-12-31T19:08:00.0Z",
+    "titleText": "Alex Borg calls for national unity and long-term vision in 2027 New Year message",
+    "mainText": "From The Malta Independent: Alex Borg calls for national unity and long-term vision in 2027 New Year message. Opposition Leader Alex Borg has called for greater national unity and long-term political planning in 2027, saying the country's progress should be measured by how effectively people's everyday aspirations are turned into reality.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Alex-Borg-calls-for-national-unity-and-long-term-vision-in-2027-New-Year-message-6736295879"
+  },
+  {
+    "uid": "urn:uuid:7901b13b-26d6-5e74-acab-780ef9008000",
+    "updateDate": "2026-12-31T18:50:00.0Z",
+    "titleText": "New Year message: Abela pledges €400m energy subsidies and three new schools in 2027",
+    "mainText": "From The Malta Independent: New Year message: Abela pledges €400m energy subsidies and three new schools in 2027. Prime Minister Robert Abela has pledged further financial assistance for families and businesses, expanded social benefits and major investments in infrastructure, education and healthcare in his New Year message, promising that the government will continue working towards an easier and better…",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/New-Year-message-Abela-pledges-400m-energy-subsidies-and-three-new-schools-in-2027-6736295876"
+  },
+  {
     "uid": "urn:uuid:6db94984-11e2-53b3-ae32-ac2cb55bcc8e",
     "updateDate": "2026-12-31T18:50:00.0Z",
     "titleText": "‘Our country's best years are still ahead of us,’ says Abela",
@@ -19,19 +33,5 @@
     "titleText": "Strand Palace recalls all Twistees Cheese packets",
     "mainText": "From MaltaToday: Strand Palace recalls all Twistees Cheese packets. Strand Palace Agencies has recalled all Twistees Cheese packets and temporarily suspended their sale after further tests revealed more batches with undeclared food colourings. In a statement on Facebook, the company said it was taking the unprecedented step as a precautionary measure.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146599/strand_palace_recalls_all_twistees_cheese_packets"
-  },
-  {
-    "uid": "urn:uuid:8bb2a1a6-4917-53da-a65e-62ef2ed1a154",
-    "updateDate": "2026-12-31T15:46:00.0Z",
-    "titleText": "Food authority issues recall of Twistees cheese snacks over unauthorised food colourings",
-    "mainText": "From The Malta Independent: Food authority issues recall of Twistees cheese snacks over unauthorised food colourings. The Food Safety and Security Authority has warned consumers not to consume a specific batch of Twistees after additional tests indicated the possible presence of unauthorised and undeclared food colourings.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Food-authority-issues-recall-of-Twistees-cheese-snacks-over-unauthorised-food-colourings-6736295877"
-  },
-  {
-    "uid": "urn:uuid:9fac5478-2dad-50d1-a285-9f153e48e6ad",
-    "updateDate": "2026-12-31T13:15:00.0Z",
-    "titleText": "WATCH | BOV says no card PIN numbers, passwords compromised, in cyberattack",
-    "mainText": "From MaltaToday: WATCH | BOV says no card PIN numbers, passwords compromised, in cyberattack. Key points • Suspicious activity noticed on Sunday evening (27 December) • Attack is contained, investigation underway to determine level of penetration • No timeline yet for switching internet and mobile banking systems back on • Internet and mobile banking switched off as a precautionary measure…",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146596/bov_says_no_card_pin_numbers_passwords_compromised_in_cyberattack"
   }
 ]
