@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:262e0ced-24ec-5f26-8687-4502f4a9a6ae",
+    "updateDate": "2027-01-01T14:02:00.0Z",
+    "titleText": "BOV cautions customers against SMS phishing links following cyberattack",
+    "mainText": "From The Malta Independent: BOV cautions customers against SMS phishing links following cyberattack. Bank of Valletta has alerted customers to scam text messages carrying links designed to harvest personal data. In a Facebook update, the bank emphasized that it never sends links by SMS or asks for passwords, PINs, security codes, or remote access to phones or computers.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2027-01-01/local-news/BOV-cautions-customers-against-SMS-phishing-links-following-cyberattack-6736295887"
+  },
+  {
+    "uid": "urn:uuid:b6f2d1be-e278-52f4-b69b-c05810f8b157",
+    "updateDate": "2027-01-01T13:54:00.0Z",
+    "titleText": "BOV extends branch opening hours again as it continues recovery from cyber incident",
+    "mainText": "From The Malta Independent: BOV extends branch opening hours again as it continues recovery from cyber incident. Bank of Valletta will extend the opening hours of 15 branches on Monday to provide customers with greater access to banking services, as the bank continues to deal with the disruption to its digital services following a cyber incident earlier this week.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2027-01-01/local-news/BOV-extends-branch-opening-hours-again-as-it-continues-recovery-from-cyber-incident-6736295886"
+  },
+  {
     "uid": "urn:uuid:f040e9e9-9f9f-50ae-a707-9a72f39cd2af",
     "updateDate": "2027-01-01T12:41:00.0Z",
     "titleText": "Archbishop calls for respect for human dignity in New Year’s message",
@@ -19,19 +33,5 @@
     "titleText": "Some BOV card payments reversed, bank says no action needed",
     "mainText": "From Times of Malta: Some BOV card payments reversed, bank says no action needed. Bank of Valletta confirms reports of transactions being reversed",
     "redirectionUrl": "https://timesofmalta.com/article/bov-card-payments-reversed.1139340"
-  },
-  {
-    "uid": "urn:uuid:5e7dde56-ca11-5020-83d3-6cf66860cede",
-    "updateDate": "2027-01-01T12:10:00.0Z",
-    "titleText": "Six babies born on New Year's Day",
-    "mainText": "From Times of Malta: Six babies born on New Year's Day. Four boys and two girls were the first newborns of 2027",
-    "redirectionUrl": "https://timesofmalta.com/article/six-babies-born-new-year-day.1139339"
-  },
-  {
-    "uid": "urn:uuid:940c309d-97a8-5293-b014-5f774870fbfe",
-    "updateDate": "2027-01-01T11:18:00.0Z",
-    "titleText": "Nine test positive or refuse tests as police stop 668 vehicles in New Year’s Eve road checks",
-    "mainText": "From The Malta Independent: Nine test positive or refuse tests as police stop 668 vehicles in New Year’s Eve road checks. Police stopped 668 vehicles during 23 traffic road checks carried out across Malta and Gozo on New Year's Eve, with several drivers testing positive for alcohol or drugs or refusing to take the tests.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2027-01-01/local-news/Nine-test-positive-or-refuse-tests-as-police-stop-668-vehicles-in-New-Year-s-Eve-road-checks-6736295885"
   }
 ]
