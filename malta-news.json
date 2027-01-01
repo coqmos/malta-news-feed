@@ -1,17 +1,24 @@
 [
   {
-    "uid": "urn:uuid:00ae7e47-2389-546c-851a-233832653b3e",
-    "updateDate": "2027-01-01T11:15:00.0Z",
-    "titleText": "18 fines, four charges issued to motorists by police on New Year's Eve",
-    "mainText": "From Times of Malta: 18 fines, four charges issued to motorists by police on New Year's Eve. No major accidents reported",
-    "redirectionUrl": "https://timesofmalta.com/article/18-fines-four-charges-issued-motorists-police-new-year-eve.1139336"
+    "uid": "urn:uuid:0d2e1c22-cc3a-567c-971e-f5948b7c71c6",
+    "updateDate": "2027-01-01T12:15:00.0Z",
+    "titleText": "Some BOV card payments reversed",
+    "mainText": "From Times of Malta: Some BOV card payments reversed. Bank of Valletta confirms reports of transactions being reversed, says customers need do nothing",
+    "redirectionUrl": "https://timesofmalta.com/article/bov-card-payments-reversed.1139340"
   },
   {
-    "uid": "urn:uuid:837159f5-4f24-529e-9c0c-a2fac9c4b8eb",
-    "updateDate": "2027-01-01T11:00:00.0Z",
-    "titleText": "Do not click fraudulent links that can steal your data, BOV warns",
-    "mainText": "From Times of Malta: Do not click fraudulent links that can steal your data, BOV warns. The bank's mobile and online services went offline five days ago",
-    "redirectionUrl": "https://timesofmalta.com/article/click-fraudulent-links-steal-data-bov-warns.1139334"
+    "uid": "urn:uuid:5e7dde56-ca11-5020-83d3-6cf66860cede",
+    "updateDate": "2027-01-01T12:10:00.0Z",
+    "titleText": "Six babies born on New Year's Day",
+    "mainText": "From Times of Malta: Six babies born on New Year's Day. Four boys and two girls were the first newborns of 2027",
+    "redirectionUrl": "https://timesofmalta.com/article/six-babies-born-new-year-day.1139339"
+  },
+  {
+    "uid": "urn:uuid:940c309d-97a8-5293-b014-5f774870fbfe",
+    "updateDate": "2027-01-01T11:18:00.0Z",
+    "titleText": "Nine test positive or refuse tests as police stop 668 vehicles in New Year’s Eve road checks",
+    "mainText": "From The Malta Independent: Nine test positive or refuse tests as police stop 668 vehicles in New Year’s Eve road checks. Police stopped 668 vehicles during 23 traffic road checks carried out across Malta and Gozo on New Year's Eve, with several drivers testing positive for alcohol or drugs or refusing to take the tests.",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2027-01-01/local-news/Nine-test-positive-or-refuse-tests-as-police-stop-668-vehicles-in-New-Year-s-Eve-road-checks-6736295885"
   },
   {
     "uid": "urn:uuid:fe8758cd-a418-56c9-a42e-15a3852261d7",
@@ -26,12 +33,5 @@
     "titleText": "WATCH | New year, new me? Malta’s public figures reveal their New Year resolutions",
     "mainText": "From MaltaToday: WATCH | New year, new me? Malta’s public figures reveal their New Year resolutions. A new year, a fresh start and another promise to finally make use of that gym membership. Every January, many of us make New Year’s resolutions.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146558/watch__new_year_new_me_maltas_public_figures_reveal_their_new_year_resolutions"
-  },
-  {
-    "uid": "urn:uuid:f702d587-9be8-506c-be2a-6fe1d47f3a23",
-    "updateDate": "2026-12-31T19:08:00.0Z",
-    "titleText": "Alex Borg calls for national unity and long-term vision in 2027 New Year message",
-    "mainText": "From The Malta Independent: Alex Borg calls for national unity and long-term vision in 2027 New Year message. Opposition Leader Alex Borg has called for greater national unity and long-term political planning in 2027, saying the country's progress should be measured by how effectively people's everyday aspirations are turned into reality.",
-    "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Alex-Borg-calls-for-national-unity-and-long-term-vision-in-2027-New-Year-message-6736295879"
   }
 ]
