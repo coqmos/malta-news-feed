@@ -1,17 +1,24 @@
 [
   {
     "uid": "urn:uuid:736ff5a4-41d6-5aa7-b8a9-f2c0a7aa6516",
-    "updateDate": "2027-01-01T08:15:00.0Z",
-    "titleText": "In pictures: 'Tens of thousands' usher in new year in Valletta",
-    "mainText": "From Times of Malta: In pictures: 'Tens of thousands' usher in new year in Valletta. The annual national event was held in St George's Square",
+    "updateDate": "2027-01-01T09:43:00.0Z",
+    "titleText": "In pictures: VCA says 70,000 people usher in new year in Valletta",
+    "mainText": "From Times of Malta: In pictures: VCA says 70,000 people usher in new year in Valletta. The annual national event was held in St George's Square",
     "redirectionUrl": "https://timesofmalta.com/article/pictures-tens-thousands-usher-new-year-valletta.1139326"
   },
   {
     "uid": "urn:uuid:da325477-d271-5df7-8098-657c65213cac",
     "updateDate": "2027-01-01T08:00:00.0Z",
-    "titleText": "Sharing their loves, lessons and wishes for 2027",
-    "mainText": "From Times of Malta: Sharing their loves, lessons and wishes for 2027. Times of Malta posed six questions to six personalities, asking them to look back on their year",
+    "titleText": "Six familiar faces on what 2026 taught them and what they hope for in 2027",
+    "mainText": "From Times of Malta: Six familiar faces on what 2026 taught them and what they hope for in 2027. Times of Malta posed six questions to six personalities, asking them to look back on their year",
     "redirectionUrl": "https://timesofmalta.com/article/sharing-loves-lessons-wishes.1139313"
+  },
+  {
+    "uid": "urn:uuid:fe8758cd-a418-56c9-a42e-15a3852261d7",
+    "updateDate": "2027-01-01T06:59:00.0Z",
+    "titleText": "Pharmacies open today 9am to 12pm & 4 to 7pm",
+    "mainText": "From The Malta Independent: Pharmacies open today 9am to 12pm & 4 to 7pm. Floriana Dispensary, 29, Vincenzo Dimech Street; Marsa Vivien Pharmacy, Patri Magri Street; Qormi Brown's Pinto Pharmacy, 43, St Sebastian Street; Birkirkara Pharmaplus, Ganu Street; Gżira D'Argen's Pharmacy, 330, Rue D'Argens; St Julian's Brown's Pharmacy, Retail Outlet, Level 0, 135, Central…",
+    "redirectionUrl": "https://www.independent.com.mt/articles/2027-01-01/local-news/Pharmacies-open-today-9am-to-12pm-4-to-7pm-6736295883"
   },
   {
     "uid": "urn:uuid:0b1701f4-32a0-5700-9570-36b52f659ef0",
@@ -26,12 +33,5 @@
     "titleText": "Alex Borg calls for national unity and long-term vision in 2027 New Year message",
     "mainText": "From The Malta Independent: Alex Borg calls for national unity and long-term vision in 2027 New Year message. Opposition Leader Alex Borg has called for greater national unity and long-term political planning in 2027, saying the country's progress should be measured by how effectively people's everyday aspirations are turned into reality.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/Alex-Borg-calls-for-national-unity-and-long-term-vision-in-2027-New-Year-message-6736295879"
-  },
-  {
-    "uid": "urn:uuid:1053d9a9-4aa3-58c3-bde0-60601cfccf0b",
-    "updateDate": "2026-12-31T16:58:00.0Z",
-    "titleText": "Lombard Bank restricts online services in precautionary move",
-    "mainText": "From MaltaToday: Lombard Bank restricts online services in precautionary move. Lombard Bank has stopped access to its internet banking from outside Malta and warned online services may be suspended “during certain periods of the day”.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146600/lombard_bank_restricts_online_services_in_precautionary_move"
   }
 ]
