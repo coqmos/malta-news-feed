@@ -1,10 +1,17 @@
 [
   {
-    "uid": "urn:uuid:052d1e4d-e17a-5674-90f2-7ccfeb071ab5",
-    "updateDate": "2026-12-31T19:12:00.0Z",
-    "titleText": "‘Let us put the national interest above all else,’ says Alex Borg",
-    "mainText": "From Times of Malta: ‘Let us put the national interest above all else,’ says Alex Borg. In New Year message, Opposition leader pledges to support good ideas irrespective of where they come from",
-    "redirectionUrl": "https://timesofmalta.com/article/let-us-put-national-interest-else-says-alex-borg.1139322"
+    "uid": "urn:uuid:a925d1ec-ef43-5e65-91fd-9f9d3e4c0e4b",
+    "updateDate": "2027-01-01T06:00:00.0Z",
+    "titleText": "These are the buildings Malta lost in 2026 and what it could still save",
+    "mainText": "From Times of Malta: These are the buildings Malta lost in 2026 and what it could still save. A farmhouse, a modernist factory and an old shopfront were among the casualties",
+    "redirectionUrl": "https://timesofmalta.com/article/buildings-malta-lost-2026-still-save.1139317"
+  },
+  {
+    "uid": "urn:uuid:e0d90a0d-fc82-5fc5-b365-6fd36534a153",
+    "updateDate": "2027-01-01T05:30:00.0Z",
+    "titleText": "Gozo tourism operators 'worried' as eco-tax cap resets at each property",
+    "mainText": "From Times of Malta: Gozo tourism operators 'worried' as eco-tax cap resets at each property. Half of Gozo's foreign tourists split their holidays between the two islands",
+    "redirectionUrl": "https://timesofmalta.com/article/gozo-tourism-operators-worried-ecotax-cap-resets-every-accommodation.1139284"
   },
   {
     "uid": "urn:uuid:f702d587-9be8-506c-be2a-6fe1d47f3a23",
@@ -21,17 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2026-12-31/local-news/New-Year-message-Abela-pledges-400m-energy-subsidies-and-three-new-schools-in-2027-6736295876"
   },
   {
-    "uid": "urn:uuid:6db94984-11e2-53b3-ae32-ac2cb55bcc8e",
-    "updateDate": "2026-12-31T18:50:00.0Z",
-    "titleText": "‘Our country's best years are still ahead of us,’ says Abela",
-    "mainText": "From Times of Malta: ‘Our country's best years are still ahead of us,’ says Abela. Prime minister uses New Year's address to defend government's record and outline plans for 2027",
-    "redirectionUrl": "https://timesofmalta.com/article/our-country-best-years-still-ahead-us-says-abela.1139295"
-  },
-  {
-    "uid": "urn:uuid:d69972b1-fe70-5cd7-aae2-18bddb019fab",
-    "updateDate": "2026-12-31T16:41:00.0Z",
-    "titleText": "Strand Palace recalls all Twistees Cheese packets",
-    "mainText": "From MaltaToday: Strand Palace recalls all Twistees Cheese packets. Strand Palace Agencies has recalled all Twistees Cheese packets and temporarily suspended their sale after further tests revealed more batches with undeclared food colourings. In a statement on Facebook, the company said it was taking the unprecedented step as a precautionary measure.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146599/strand_palace_recalls_all_twistees_cheese_packets"
+    "uid": "urn:uuid:1053d9a9-4aa3-58c3-bde0-60601cfccf0b",
+    "updateDate": "2026-12-31T16:58:00.0Z",
+    "titleText": "Lombard Bank restricts online services in precautionary move",
+    "mainText": "From MaltaToday: Lombard Bank restricts online services in precautionary move. Lombard Bank has stopped access to its internet banking from outside Malta and warned online services may be suspended “during certain periods of the day”.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146600/lombard_bank_restricts_online_services_in_precautionary_move"
   }
 ]
