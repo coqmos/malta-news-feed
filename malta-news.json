@@ -1,17 +1,17 @@
 [
   {
+    "uid": "urn:uuid:2acddfa8-916e-5b87-89fa-f70fa7bdf339",
+    "updateDate": "2027-01-02T11:12:00.0Z",
+    "titleText": "Two arrested after suspected drugs and €2,000 in cash found in car",
+    "mainText": "From Times of Malta: Two arrested after suspected drugs and €2,000 in cash found in car. Police make New Year's Day arrests following search in Paola",
+    "redirectionUrl": "https://timesofmalta.com/article/two-arrested-suspected-drugs-2000-cash-found-car.1139362"
+  },
+  {
     "uid": "urn:uuid:a3f3519e-f626-50af-b2ad-9ba6d78477f6",
     "updateDate": "2027-01-02T11:01:00.0Z",
     "titleText": "Salesians of Don Bosco to get €1.36 million in government aid",
     "mainText": "From Times of Malta: Salesians of Don Bosco to get €1.36 million in government aid. Congregation to use renewed funding programme to accommodate vulnerable young men",
     "redirectionUrl": "https://timesofmalta.com/article/salesians-don-bosco-get-136-million-government-aid.1139360"
-  },
-  {
-    "uid": "urn:uuid:40cad750-7545-5ce1-b6e1-db818bfda99c",
-    "updateDate": "2027-01-02T07:45:00.0Z",
-    "titleText": "'I used AI to check my dad's banking records and saw something I can't unsee'",
-    "mainText": "From Times of Malta: 'I used AI to check my dad's banking records and saw something I can't unsee'. A daughter worried about her father digs into his personal financial affairs without his knowledge",
-    "redirectionUrl": "https://timesofmalta.com/article/i-used-ai-check-dad-banking-records-saw-something-cant-unsee.1139356"
   },
   {
     "uid": "urn:uuid:588a0dea-feda-5c30-a41a-84680363b629",
@@ -28,10 +28,10 @@
     "redirectionUrl": "https://www.independent.com.mt/articles/2027-01-02/local-news/Record-1-647-773-collected-for-Id-Dar-tal-Providenza-in-New-Year-telethon-6736295889"
   },
   {
-    "uid": "urn:uuid:e6919ff7-9ca2-5864-a177-a010a65ca96f",
-    "updateDate": "2027-01-01T13:07:00.0Z",
-    "titleText": "BOV ATMs operating normally again after digital banking disruption",
-    "mainText": "From MaltaToday: BOV ATMs operating normally again after digital banking disruption. Bank of Valletta has confirmed that all 94 ATMs across Malta and Gozo are operating normally following the disruption to its digital banking services.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146606/bov_atms_operating_normally_again_after_digital_banking_disruption"
+    "uid": "urn:uuid:de6a5564-542a-5133-aeaa-59ccd11c9b6a",
+    "updateDate": "2027-01-01T13:37:00.0Z",
+    "titleText": "Six babies born at Mater Dei Hospital on New Year’s Day",
+    "mainText": "From MaltaToday: Six babies born at Mater Dei Hospital on New Year’s Day. Six babies, four boys and two girls, have been born at Mater Dei Hospital since midnight on New Year’s Day. “A heartfelt thank you to our dedicated midwifery and obstetric teams for helping bring these little ones safely into 2027,” the hospital said in a Facebook post on Friday.",
+    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146607/six_babies_born_at_mater_dei_hospital_on_new_years_day"
   }
 ]
