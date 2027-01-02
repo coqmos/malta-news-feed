@@ -1,5 +1,12 @@
 [
   {
+    "uid": "urn:uuid:a3f3519e-f626-50af-b2ad-9ba6d78477f6",
+    "updateDate": "2027-01-02T11:01:00.0Z",
+    "titleText": "Salesians of Don Bosco to get €1.36 million in government aid",
+    "mainText": "From Times of Malta: Salesians of Don Bosco to get €1.36 million in government aid. Congregation to use renewed funding programme to accommodate vulnerable young men",
+    "redirectionUrl": "https://timesofmalta.com/article/salesians-don-bosco-get-136-million-government-aid.1139360"
+  },
+  {
     "uid": "urn:uuid:40cad750-7545-5ce1-b6e1-db818bfda99c",
     "updateDate": "2027-01-02T07:45:00.0Z",
     "titleText": "'I used AI to check my dad's banking records and saw something I can't unsee'",
@@ -12,13 +19,6 @@
     "titleText": "MV Malita to undergo month-long dry-dock maintenance",
     "mainText": "From The Malta Independent: MV Malita to undergo month-long dry-dock maintenance. Gozo Channel has announced that the MV Malita will be taken out of service for scheduled dry-dock maintenance starting Monday, January 4, 2027. The vessel is expected to remain out of operation until Wednesday, February 3, 2027.",
     "redirectionUrl": "https://www.independent.com.mt/articles/2027-01-02/local-news/MV-Malita-to-undergo-month-long-dry-dock-maintenance-6736295893"
-  },
-  {
-    "uid": "urn:uuid:e0916dd0-a731-5da2-933f-7a958d2b0294",
-    "updateDate": "2027-01-02T07:23:00.0Z",
-    "titleText": "Publisher defends using AI to alter photos of old Malta in €160 book",
-    "mainText": "From Times of Malta: Publisher defends using AI to alter photos of old Malta in €160 book. Miranda Publishers says Echoes of Malta was never intended to serve as a historical reference",
-    "redirectionUrl": "https://timesofmalta.com/article/book-miranda-publishers-defends-ai-use-old-malta-book.1139349"
   },
   {
     "uid": "urn:uuid:1ca97a8d-a66f-5145-b53a-dc4d146a6b58",
