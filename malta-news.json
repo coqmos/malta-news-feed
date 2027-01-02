@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:6d6174bf-82bf-55fc-b9c1-9007cea5c0ce",
+    "updateDate": "2027-01-02T13:52:00.0Z",
+    "titleText": "Momentum warns of wider war in letter to US ambassador",
+    "mainText": "From Times of Malta: Momentum warns of wider war in letter to US ambassador. Party warns further escalation could have economic consequences for US allies",
+    "redirectionUrl": "https://timesofmalta.com/article/momentum-urges-us-ambassador-relay-concerns-iran-strikes-trump.1139370"
+  },
+  {
+    "uid": "urn:uuid:576fe960-5926-5eef-9c80-2400de5aa7fb",
+    "updateDate": "2027-01-02T13:34:00.0Z",
+    "titleText": "Five years after a murder that shocked Malta, Paulina’s sister awaits justice",
+    "mainText": "From Times of Malta: Five years after a murder that shocked Malta, Paulina’s sister awaits justice. Murder victim’s sister hopes 2027 will finally be the year the court proceedings come to a conclusion",
+    "redirectionUrl": "https://timesofmalta.com/article/five-years-murder-shocked-malta-paulina-sister-awaits-justice.1139367"
+  },
+  {
     "uid": "urn:uuid:bfb2355e-6ee1-56af-b39a-4b7f8fcb14fc",
     "updateDate": "2027-01-02T12:29:00.0Z",
     "titleText": "Government postpones public transport measures related to TCNs, PN says",
@@ -19,19 +33,5 @@
     "titleText": "Salesians of Don Bosco to get €1.36 million in government aid",
     "mainText": "From Times of Malta: Salesians of Don Bosco to get €1.36 million in government aid. Congregation to use renewed funding programme to accommodate vulnerable young men",
     "redirectionUrl": "https://timesofmalta.com/article/salesians-don-bosco-get-136-million-government-aid.1139360"
-  },
-  {
-    "uid": "urn:uuid:e573ad3b-c34f-53ea-bfd1-833c03235fed",
-    "updateDate": "2027-01-02T12:24:00.0Z",
-    "titleText": "PN MP questions government over delay to TCN bus charges",
-    "mainText": "From Times of Malta: PN MP questions government over delay to TCN bus charges. Ivan Castillo says public transport 'is not a viable alternative' for local families",
-    "redirectionUrl": "https://timesofmalta.com/article/pn-mp-questions-government-delay-tcn-bus-charges.1139364"
-  },
-  {
-    "uid": "urn:uuid:de6a5564-542a-5133-aeaa-59ccd11c9b6a",
-    "updateDate": "2027-01-01T13:37:00.0Z",
-    "titleText": "Six babies born at Mater Dei Hospital on New Year’s Day",
-    "mainText": "From MaltaToday: Six babies born at Mater Dei Hospital on New Year’s Day. Six babies, four boys and two girls, have been born at Mater Dei Hospital since midnight on New Year’s Day. “A heartfelt thank you to our dedicated midwifery and obstetric teams for helping bring these little ones safely into 2027,” the hospital said in a Facebook post on Friday.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146607/six_babies_born_at_mater_dei_hospital_on_new_years_day"
   }
 ]
