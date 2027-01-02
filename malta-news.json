@@ -1,5 +1,19 @@
 [
   {
+    "uid": "urn:uuid:ff37a2e0-1ad5-570d-9125-f618876a3a26",
+    "updateDate": "2027-01-02T05:33:00.0Z",
+    "titleText": "Festa ta’ Ġenerożità raises record sum for Id-Dar tal-Providenza",
+    "mainText": "From Times of Malta: Festa ta’ Ġenerożità raises record sum for Id-Dar tal-Providenza. New Year's Day charity fundraiser celebrates a record €1.65m in donations",
+    "redirectionUrl": "https://timesofmalta.com/article/festa-ta-generozita-raises-record-money-dar-providenza.1139355"
+  },
+  {
+    "uid": "urn:uuid:32f3491c-e6af-5b1d-a4fe-685043dace29",
+    "updateDate": "2027-01-02T05:18:00.0Z",
+    "titleText": "Malta one of only two EU states facing fall in real pay in 2027",
+    "mainText": "From Times of Malta: Malta one of only two EU states facing fall in real pay in 2027. While Malta's GDP growth is booming, the same cannot be said for the average worker's real pay",
+    "redirectionUrl": "https://timesofmalta.com/article/malta-real-pay-drop-2027-eu-economy.1139351"
+  },
+  {
     "uid": "urn:uuid:262e0ced-24ec-5f26-8687-4502f4a9a6ae",
     "updateDate": "2027-01-01T14:02:00.0Z",
     "titleText": "BOV cautions customers against SMS phishing links following cyberattack",
@@ -19,19 +33,5 @@
     "titleText": "BOV ATMs operating normally again after digital banking disruption",
     "mainText": "From MaltaToday: BOV ATMs operating normally again after digital banking disruption. Bank of Valletta has confirmed that all 94 ATMs across Malta and Gozo are operating normally following the disruption to its digital banking services.",
     "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146606/bov_atms_operating_normally_again_after_digital_banking_disruption"
-  },
-  {
-    "uid": "urn:uuid:f040e9e9-9f9f-50ae-a707-9a72f39cd2af",
-    "updateDate": "2027-01-01T12:41:00.0Z",
-    "titleText": "Archbishop calls for respect for human dignity in New Year’s message",
-    "mainText": "From MaltaToday: Archbishop calls for respect for human dignity in New Year’s message. Archbishop Charles Scicluna has called for greater respect for human dignity during New Year's Day Mass at the House of Providence in Siġġiewi. \"We respect you and love you, not because of your abilities, but because you are a human being,\" Scicluna said.",
-    "redirectionUrl": "https://www.maltatoday.com.mt/news/national/146605/archbishop_calls_for_respect_for_human_dignity_in_new_years_message"
-  },
-  {
-    "uid": "urn:uuid:0d2e1c22-cc3a-567c-971e-f5948b7c71c6",
-    "updateDate": "2027-01-01T12:15:00.0Z",
-    "titleText": "Some BOV card payments reversed, bank says no action needed",
-    "mainText": "From Times of Malta: Some BOV card payments reversed, bank says no action needed. Bank of Valletta confirms reports of transactions being reversed",
-    "redirectionUrl": "https://timesofmalta.com/article/bov-card-payments-reversed.1139340"
   }
 ]
